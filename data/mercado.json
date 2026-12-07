@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-07T19:48:11-03:00",
+  "atualizado_em": "2026-12-07T19:54:25-03:00",
   "clubes": [
     "amazonas",
     "corinthians",
@@ -29,7 +29,8 @@
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdXl0SGY0dVlUeVdRanVVWnZsekt1dEtGMlp2cTM4UkEtNm9rdkIta2xBZXBLclRrMlhiUGZNdlk2WlFIY2JtalFYMmtmaUpEWE5FVHZBTTFZa1B0X19Ram9TWUFLSXdBMTMtRjQzQUt6N0JNS1Mxcmh1aFVneUo4LXY2ckkxcGJ2WHgySjZUY1k4UDNmS09VcnlEWXhtQm1GRmVtQmNjNm5kTG1zZFp0b2JMaVB4LUgtdlpHUGhRVk9Edl9GMllaeDZjZENmeWRoS1Z5SkotWdIB5gFBVV95cUxOT01oZ3p0QTZQRExHLU1HVHdobEZzT1FlendlSUczdzgyd1Rqa3Z3aXM0X0lZQUNGU0pyUHk3Z01TbFpTVWt0Y1VsZGRCWWJTMDlMc2pjSVBsZjgtaGtaTGI5Ri1aZGdQTU9HWFVzSDBoQVpiQnAzbXlsQ0hzTmw0b2JHYk5yTzZ6N0xpNTZWMFAwYmVRU1NUU1FycE5qUWQteWgwdTFGYVg5SVhQVHpiYmlSb3hGT1B5Wi1kRWJjN3dISmc2WmZ1aDA5c0RlNUtmckJsNWJIcmNtZDFKdEt1bFIwVjJldw",
       "tipo": "punicao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "amazonas",
@@ -40,7 +41,8 @@
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVk01VkhNbmJtQ3FYYVRtN2RTNlZDaTJ3R2FOUVBGVFFsMVhvdmZsU3RVRi1mdjdKRUdIem1BcS1haXZzdVBnai1TWFdrelZjSjdTRVVWejdHNzJGRFotNEFLdDZoSVZKQUh1UHpuUUJaUl82YVp2NW9JakFadTRJaGp2al9HNjZLOW92N2JLb0l3cWYxN3JXekpValRHOThfX1J4VklpZjVZLVo2MDJFQUJ2dmdZcFRlbU4tbU9FckNVZ2FpcjI4TkRWaXkwaXpqVVNBamxjeUVVb2lCb0hTUktrOTZaS0hISmtkRHA5T1J2d9IBgAJBVV95cUxQTzE4QlZCbUZ3NlV1eFBkeEttWW56d1NNN05udkhpTnZuTER5dmpRWHJ0VDNkbnZSWk1ZVkw2a2F5dFNfVzVyb2hReXg0UVRmckRaVXB5VUdGNUNSNnpVeHF3d1dqX0xWdVlYUWdzdHpOekhDT2E2c2lZbGlHMXdNbExxLVY2dlVsUDUycGJJS2FUVGRoRWloYWRjSDRZV0tMblBzTGRaMVhXQ1pwWEtGNU9ocFRfQW9oN1V3TzAwQ1NXVlhQNEV4RmNyUW11UjVSakdSRjBjUDVtdTI4SnAwMGluUWFzUW5mRGZvbUp3SHZQMnVuVHZleTB6bVVjNHFw",
       "tipo": "saida",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "atletico-go",
@@ -51,7 +53,8 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xM083Wlo3bHJTVEtnNUYwejlvdy1mYTQ1SGIxX1kxMHc0cUY2UVBQNDBGQUhuQTdsRXN3TTdUc3NGMlhJRWZQcmRjZUVpZW1xRTZMbDhJdDVSdk05M2VMQkFyZ2FDOUpVUTNKYzZTLThZYlV4UlduQkpB",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "ceara",
@@ -62,7 +65,8 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSzJTYXRLQVN5TkxBSGR0eVpJNFpQdHBXeFRYRXZScEVOU3NyR2lXd1lLaF9JSGVWckxuNFVvcUtJMnFWbVRSa3FPeVpFRDJ3LUllU3NRR2dnQmhrdVhUV3FCSDc4ZHd1bWRMRUNJT3V6Vm9qN3hYbmJiQVNvRVA3dXZzTWNNQlUtcnYxUnE2QmpNU09abFl3UkprMEdCZ2hMQmNzSmQ2S0FpZEdWQVB0NFdsRV95RlJL",
       "tipo": "chegada",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 2
     },
     {
       "id": "ceara",
@@ -73,29 +77,8 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSG1yUGEwZVROdUR5UjRpTWUwc0ZTVnlfU1pjYjdaekFXMC1Pa2dzSlliTEZ2eW9qQzdMLUViTTNOZmRqSnMzbVVVbjZNRmxPQldfalpCaTJNX3p3X3FSNUZpdi1MajFQMWdzblhSeEVsS3VwTUUwUjZZUmVFNTNpTG5JWHpWT3ZSRFVXZXdvZ25neFNfR1RHUUptNEdUOXJxTTh2VDZONFNKLTl4WGxoNdIBvwFBVV95cUxNdlJrRXEwcFlLVFE2UkVrdlkxdWxZcFhiVzZ5Z0NHc3VpT0FLcjF5UmdXRTR5aV80c0NYQV9kR0d4cl9vdW5nY2dqekE1Mi12VW1NQmh3VVBBSjJqOU9sRHYyWGNZOFhEQVpOdkxuRmRuRTZ1UmlVdGpRaWJpRldsckVMUXFkOXA2NGpLTnBYUFlqWXdiMTlEM1E1WDFReVFXRWozYVNDWVVXYnRjMnE3Nk5kZVJiLUs1cEVDTVZaYw",
       "tipo": "saida",
       "sujeito": true,
-      "comissao": false
-    },
-    {
-      "id": "ceara",
-      "nome": "Ceará",
-      "data": "2026-12-07",
-      "titulo": "Ceará anuncia atacante cabo-verdiano Berto para temporada de 2027",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeWk5dFZKQUdfVUVRRFUyUnJZckRJYzNRSUk5UW9rdFdZbTR6bGpQdzRMMDRtYW9wbnFfNlE2cHd5QmU2UW9fdDM0RmZMUzg0cTBHYXhUTExMX203emQyazRCcEdGREZtSXlNc0VjYjR2YnRnYmVVVERWaU9hN1E3ZS1DbzgzWmNIY1Y1MWV2ajJVcnhsOWJ2YkFSYURhazByemVNanViMXJlUEg2Uy1FSE9aXzltZV9KZWZ2UjVfMnpJaC1YRWpncWhNR2t4RkHSAd4BQVVfeXFMUFlhaXZfWmZxdURBMDYyRDNrcUtVY215ZFhVbVh2UUhtWDE0R1lqdGhQZ2dmWXBBVUhYWFNsTklJekpBZkxGdFd6WVFEb0p3SzA3bFNfdC1EZ0JHcnVPbGhjTnZXdWc1enc4WmkwM29QZkN1X25YeG5oSFMyOWU4WEZnOGw3V3ZlU2QzSWkzNGVraTliNlQ3dzl2SDFGMnM0ZDRNWDBzRW1aMEMzRUpXTFlVOFd2czBzOTFZb2lxVVVtMmhNLVZ6WjhRMERMd1BMOF9VV19Bd19ZODZvQzln",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false
-    },
-    {
-      "id": "ceara",
-      "nome": "Ceará",
-      "data": "2026-12-07",
-      "titulo": "Ceará anuncia contratação do atacante cabo-verdiano Berto, ex-Operário, para 2027",
-      "fonte": "O POVO",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNN2drNl9uMC10Nzh1QTlSb2dweFJEWGxxRnVoU2x2aFA1Z3FDb2tDRy03d2dTV01YUi1RSDZ0ZTVqUmhfMkg5X1VpNHZYZ3BNbzg3SWtRZjNCeGxTak9qLTBiU2ItUDBlOU8tSXRxUDFTd0hteFV4dUQ1V3VtS0JpRWVpb3d4bUlRZ0EtdXUxcURqYTlWVVkza29zWU5jN2hlQ2txSXlWTVFJYUlTY3pKY0xYbkRjRkNRd1FqY09QMzdNRDFqUXJPdWlDNjBuYlZfeEtCeGxxWjNlUGxGX0NReEIySQ",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 1
     },
     {
       "id": "ceara",
@@ -106,7 +89,8 @@
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FejYwZWQ2VVBPYk10TDhWVktVekpYUnVIdFFJWkhiS3lwYXVfVVUzY3BTYUhGVXVmMmlPNHFNbE83bXM1aktCaTQzQy1kM041bjBKUmJNdEhlWUo3QXhKS1ZXYWVsRGhaajJqcVlEb0RQOEE",
       "tipo": "chegada",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "ceara",
@@ -117,7 +101,20 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWEFsOUozTXBEZEhlV3NZOGRTTEJOWVpRXzJzcUlzVEQ5UERSWUtKQ1cxVUNFbFZmQmxQQ3pwYkE0TU1heXZoS25sWURHYTYxcDZDQlBqeUEzekVxZ3REQVZBTXdjckpaMV82N19RcFNHYTNweUxpVmpVdXUwTlktUmpsS0F4emZXWnB2X0FXX1ZNQ2l2eTRFYW81VlBuRFBMYlFZVTNWTFpwOG5pRzMwNDBEdWF3MWdwVXY3anpCb0JlRDBKMW5ROXpwbGc2WEU",
       "tipo": "chegada",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 1
+    },
+    {
+      "id": "ceara",
+      "nome": "Ceará",
+      "data": "2026-12-07",
+      "titulo": "Atlético-PI contrata atacante com passagem por Bahia, Fortaleza e Ceará para 2027",
+      "fonte": "Portal Lupa1",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ3FFQi1RYldHZXJjenBrMk5pakFiZ3dPSkpNd2xSVk9EUXVCbWNYNHFiSkhyU0pmejdrT1BsYmk4NUhsR0JUR2lzUnFKWkIweWYxd1NPaUhrUy0xRUx5WWNITTVjVkVDSWRUTHZwS3VLNjF4aGpJdER0NVEyZnpuWlhfOGg2N0RiYlJPNko2WFBvLVZ4Vk5LYmNTYmhHUng5SGt4LTNuTTd1Mi0xZ2xyX0h0R1R2d0ktckNPV09VZGtEMjlRS3fSAc4BQVVfeXFMTW1xUUJ0QlFOYmVBTVZvUWpWNkRORXFLZUgtekhfMW9SS0ROUmJXNlBQWDNNQXRoaHhWZnF0Zk1MQ2pWNVNWazZFX1B3bWZFUUtGMlBYR3c0TjBmTXhyZVphTkVYRmg2Y0FYd2hIZGlPSF9ZaDFrbDZueTFOeFBFY3lsa0RMcUoyZ2NyMlRHYWdXYzlfcy1ncXR2TVRCTFhRMTFySXJYYUwyRktESjZsN2oyQjRxMWhPNDhiSlk3d25BRzNyTzdYOXNUOVN2anc",
+      "tipo": "saida",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "corinthians",
@@ -128,7 +125,8 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSnFzSDNVRHVORHhXWks0emZTVXQ4aWFkSHFfdkJQb3RiNlJtZmlsbmpNdmRUVlhjZFhSczZ0RE9NQnVMXzJpWEVFVW9Gak1YYWVWZXRmcFd1OEFxR19pSUJYSlhRQWtpX0s0UE1kS0JSRjRPcXFpc1p0OERyQUlRd0xKMzU2RmxmZ3hyWDB1UVJXd2pkWV9nclVMV1dUYlpNUkNRZE9Uak1haEpmX2pVVGJlU3BhakpiRG1xWVlLY3BMSEFrRmRUTnBNMkc5bjZ5VFNpZw",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "corinthians",
@@ -139,7 +137,20 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcDRUdERpTFNpXzl0Ty1Cc1ZlYjJWc3pDUmtEQ3g1RlROVWRCbHdGelhNOVRNNWJzakFIRTEzMzd5Q2dvX0hNYktyZUdacjJHM0R3aGdQbzcwbUstaExOb1hTak5zZTNOazlfdHBubGpzUVlmbHBOYXJXRHZOM1F2NldQQWI5cDhZSjh1UVdNbnpHMFpwVzNndzE2Z1k",
       "tipo": "saida",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "data": "2026-12-07",
+      "titulo": "Yuri Alberto está disposto a fazer acordo; Corinthians vai propor venda",
+      "fonte": "Gazeta Esportiva",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0xvbjdSV21QS3VfSDlFOHlUVHJNSUlyTUpQTGZRaG5VSmgzV0dtVVRnMU9LYVlwcEFfdjVZS3EwX1ZGUmRyUTM0c2VnUGZRX2NYNnVxRmp2M0FsY21Scl9WWTg3TldxdC1JelZROVJ4SjY3ZDJzRFpqWU5va0JzSEVVdHlpaTZWeGNySDc1aTZCdmNKdUZuWFhCekE2Qk5oWEdQaURVSE4xZ9IBrwFBVV95cUxNYTlNandWcWlaWUJUNjEtLTkxS3hmck9MOUJaMlhmLWJnTzhaYUgwNVlNT0IyT2QydW95MFdiYXBWdWFlcFh0V0ZORF9QN2xDNnZwS1RQbk54MDZPM3JlY1NlZGZHUW1WaU1nQk9rdEU3djNJTVpZalhhalRodDZyMEFGb0U4RkRsZUFEc2hBQm1ocWE4MWhOdTRtX0hZTVFiSUM1TlZCUWk5TXZnN25N",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "corinthians",
@@ -150,7 +161,8 @@
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS2JWUk0tRURta0NwMWQ5RXJxSjJMcW0tbjNva1dvZzdaMm9XdUd4WDQyYkRFQjJZb0NLR1UwZ3JUSXVoMnNOSGZuS09OZXlGeTVTMkJHUDRsYXdrZ1JjTGVrRXdQZ3Atd0NkanhNV3JvTXVhUUg3X1pZb3R0YXRKV2pXUGtLcUpPVEhTQk5QeDlPUS1SeVZVSXlyRVRWdGh6cngxUjgyZGlncWNMRGppMXlEdlJrYVlYaGxleVhwNVBwdWhET0k4d01WWlI5MzFfcnQwZ0NkSmZ6eHNmWFFn",
       "tipo": "saida",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "fortaleza",
@@ -161,7 +173,8 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaHFncTFQcXlJZlZ5NFBRY1NwdlBaQ05TbGN0YlNkMzlyYjVVY3NXWVA5QnZOejAzeWxrekZZVUFRamh0ZHY1cXVtSl9Vd3k5bFpYOXBnbE8xM2lQS1Q3aU1heVpPVlVzdFpxNG9ubHZhVnU3Vmx0bVZ5SGFEQUhudFg3YkszNmZ0Z0ZsRlBDTFVhcjVzbzZYZkxOMkJWQzJ1M2gxb1FOLWxxU2hqckF5cVJQY294SnNQZmhQNkFBQ3o4MEEzX3RJU1ZObEctd0YwSmZfSHVR",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "fortaleza",
@@ -172,7 +185,8 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoZG5aRTVmWkJ4YjkxdWJqNUVBdi1GaGgxR3FxQkNadjUwLWtPQTFrb2h6cDVydVBuZVFQWlVEZmhmdmdidXhrdDZsN1Bvc2ZFcXREQUxPSjJGTjM3aDVJUnlubU9vYkU2X1g2MTZUTnVrUmszeTNfM3NkZWYxZXM",
       "tipo": "negociacao",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "gremio",
@@ -183,7 +197,8 @@
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd254RmptcnphX3JPVjhkSXlxSDNnZlkyMDk4VDdXbkV6YmtTVUM0RFRUaThva1RRQzNSMWtXenJ4Q1BnMTNxVXN2cFdWc2lZX0Z1amlFeElvdkJfeXo4UjhUZFRmdmxqdjFJUGlBMy1RRVRNZnh4VlhMc0VwdUtrNERpU2FQaXFMdGpzU0hnR3RjelVvQi0xcWtqb3BpRU1Eb19ONEFfZDRkV3JaQU84VlBnZThyczAzakM5NGJ6RExoZVgxemVwYVBCUnEycWd0VjBidVFIY2F0RExQamhoaDd6aFdzQVRRcVJtRNIB-wFBVV95cUxQQ3lMZlpWR05Wd2ljTGRfQ0lSTnBzeklMejV2NE9HTXFVUDB1VTJjM094UWQ3dTlKbHFhNTVHR1hoUXlhclBKcUlpUnNNN1pNdVNGd3FqYUF5WHFlbTVRb2Jlb3ZqR2JCU2VsMFJ5dkxkekFvZmNVWVBreVJkM0NOM3hrVl9OSm1PWHZFMGxFNE9yaEJSb2xfdGJTUUJ0N1M4WGphVE1OLUpkSWlvaUhERzRRSzB0V3JUTmlGQktNSG5VUkZUSjFibG5fSkoyWGNQeUQyMXp6NzdWbjBIN18xSFRBd21JREdoaU50RXJnN1dXNm81SEcwNGNyNA",
       "tipo": "negociacao",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "gremio",
@@ -194,7 +209,8 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNS1NTlBNWkRkS0dWRWk0NkRHVGF2X0RWLW9OS0Y0QTYtU1RfRGhzOVgwbHBDVmk0aXpheU53VHV1ZGRsd19reUcxRXBoOG9CVjJzMEpaSG9WNWZIb19wMnhhTXEzdjlvblZITGo0bm9HNzg3YXZ1bWx4TW1ILXNxU2tTX0x1OTJkQV96NXJRQTZYYmx4blpGVzhzZEQ4TlZYOFJMbUZaT1Z1djhjanU4MFQ5aHNqOV9h",
       "tipo": "negociacao",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "gremio",
@@ -205,7 +221,8 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMTAtMWdjSUNsdGliczQ1SlRPSk1JekNvYlMzVWVkSFFfYThIRDZvV0NoZnQzRGJWN0pXSnlLR3pDSzg3S0ROTTVtcG42UGJWUGNEZnNtWHRvM0E2VXFReXhRdzZqUFpyQmhqb3pPbzgyT0JzcnF2OFhGZ1NSN3VRT1dyeEZoUjdQTGpBSmJRZG5wRDlGZktMblFPZ2VyMTFlVnhKcGJGUHhFZFN2dHA4d0FKaHBkQWpQOHpHVEx6U1YtNWRNN2dvWHNMdzM5cF9YajFr",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "gremio",
@@ -216,7 +233,8 @@
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQnBGRVhMcHJ3dGZoRjB6dzBUYm5HVzZVNHRKd1NWc1VqcVdxTkhXXzZ2UFd0SmhyZHRlZzFZdG40blh4MWZsek50UTJDcnRQY28yZ25fMmFaYk80bkx2TWIydFBxZFBYVVM0RG1UT3RzU2JqaFNlak9Xdy04R19Wa21weG5ZSzJ2Tk9tQzBqMUpoUDd1WC1QeTduVTFkUk5GMmFnQm9ad1JlNW5DTlZnZlVIdGNDdXJUMUoyNzZJV2tqU3JUd3Jlb3B1M0J6Y1ZrbUlBVVpLR2tEaUxqcWUw",
       "tipo": "negociacao",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "internacional",
@@ -227,7 +245,8 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNlNkRzdsNVVUVGNNZ1JEYlpDTUFaaHlSU1dVTjNiZVZnTDhscG9Oek1DTDRzZzNkd3FlSHBBMV9QMDJKYmE4VmQ0Z3ZOakJ4XzFkOUg4bUFORklZN2hYb0xGRDRhSUdQSVRsNWo5bS0wX1NrZFlTSXJXa3hVMzNkOU4xRnE5bElmRUlnTDhIWS1rZl8wckE",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "nautico",
@@ -238,7 +257,8 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLVpVWVlIWnFjVHE4a3NfTVN6Yjg0Q0dJY0VFUzEzR3NJb2g2TWRCWkNfNEhBTjl0R2c0LVJqTUYxT0xVa29LYjh4ZG5RQmdQaENmSENsNHhIZElPM214b1FfVUlGOGlMWXNEdGw4TFpjeUl4Z2gxWm53by0xSE9wVkJyTWJSeVA3MlBRSnVyN0pzV25KZE05dGRVWWRmczlJUnE2SFRfc2FFcDVncnp1aGRkYVk",
       "tipo": "chegada",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "nautico",
@@ -249,7 +269,8 @@
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS2kwQmM1ZTZSN0tsT1JfN242UWx4X2VtdEZ6Nk9POXY5bFFJT3d5YzJycGRCbVJXS3RDMUlNdWFWRzhaNV9UYzRISjFfNDNaQUlaVXF2TTZlX1AxSUZrS2h4TlVLci1xU1NucmlPdDJkWVR6YmV0bThwV0NRaXJlZWlpb0s0R3FVYnhoVDVmdFdzUHlNa01OSjFxVHlZSkpjaGs3VW1udGVheTk0NnFueUJrTzJOS2pvdFZxOXpnQ00yUmMtcjVMczl0aExfWXNPeVRmSlMwZzVoODc1dTdvS9IB4AFBVV95cUxQS2kwQmM1ZTZSN0tsT1JfN242UWx4X2VtdEZ6Nk9POXY5bFFJT3d5YzJycGRCbVJXS3RDMUlNdWFWRzhaNV9UYzRISjFfNDNaQUlaVXF2TTZlX1AxSUZrS2h4TlVLci1xU1NucmlPdDJkWVR6YmV0bThwV0NRaXJlZWlpb0s0R3FVYnhoVDVmdFdzUHlNa01OSjFxVHlZSkpjaGs3VW1udGVheTk0NnFueUJrTzJOS2pvdFZxOXpnQ00yUmMtcjVMczl0aExfWXNPeVRmSlMwZzVoODc1dTdvSw",
       "tipo": "resumo",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "nautico",
@@ -260,7 +281,8 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnBJU0N0WE5ETEt1TzRzM2JXcUdGaVQyRE9Id2tGakRDVkpKVlg1Nkg5aE9HLW1vYm1KUlV4ZjF1WTVKVkFpaHNEVGVrbmF5YkliNzNNVDlUS0RhaFJSQ2x0U0lqXzJXWjNid181aUtibVJIbjhOdS1BTzNIVmp1ejJzalhGTGcxWF92U3FUT2l0al8tRW1DWEY0NUVPVFhWSTRpNnp4VTcydVZGT0FtZXY4U25TMFVQcUpFd2lEaVIyMjh1NDZYLUNnS2h5bFNMZ1RnTG9n0gHbAUFVX3lxTFB0bHlQUzI0RjhsNVJGRlRfSFJheHpzS25acERRTWlvZTZwVEVuM28yR0hSTm9acFl2dzgxdC03QUowYUR6aGFORG1YeTdwZFFRb2czSXpQd1JsTDVqQUwtQnU3czNQTzRFSmFMSm8zY1V0SW5ZSzRUWG92bm9wOVJkNUJpYWxMcy1QZmVlWFppWXZpejNsRzhKVHRGTlVzSHFuc2JCc0EyYVZTWUJUVXBOaU93NmJLNkwxNVZMOThYLVRmVmNlNDNRWkZBNzFqb2FNY0o3Vjc0d2VXRQ",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "santos",
@@ -271,7 +293,8 @@
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaFpDdGkwRFJlMUliQXNoQTlMTkZRUW5ub3NheVhVWkc3d0FEdUJqSDdfd1hyaFRLNDlJRXlMaUJHNmRRbzc0S0hWdU5rN3BNOVc3NkpMLV96dmRvbzk5WkJRd0Z0b29SLVA3aHdjOTRyVWZBbGd5SHZRZHFwVnRKM3I2SUF5NE9rSTluUm5Eb1VmWXEyYkhMdm5udk9Wc3EybFd0UHhTNEdwMnR6UVBveW44T284bU8tempsd0pMUzZMNGJLNlVJNm9GMzJmQdIB0wFBVV95cUxPQlEzeFVDV0ZYdm1NRDNrNjBRVEcyeUlXN3kzYzQ5UExlcW4yRV9SUXFqLU8yN3BCcURLSXlFQnd5a3NNRHJoN2JhY2VNVGdyRFJ5cUNKcm9NZkF1STZIOHNNckhkek1wRTlPLTBpQ3Via0xJM1VfMkEzLUJuLUNDX3VlTmtJQmppcVl0aEg0UFBfQ3E5UHV0NnY3YlNuVkMtYWpEQjFNOFVYYVEwQjdzOUdsUFJZOGtwQ0ZJNmdvMXFfLU9pQmc5QzV5TDhFMTE0YWY0",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "santos",
@@ -282,7 +305,8 @@
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZ2NjN184SmtZVWhBOGhIUkFlVW9QSkVjNFdGSUhmbFFpN0pzNVlvc1dCTUp2NTZEaTNnOEd0UTYyMnAwY1VrYWpEay1EUl8waS1pMERGc2M3VF9TSW5BYVZLaHRBMk5Ba2ZtR1dqd19pNkNFWmFpcEs2ZU9sTzZKMzRjUnFHZVhpTWtFQm4xcmJDWlhlZ3VkVklqRWpJU3pQQUZMcVhwZXRidnlfNDdKUVV3X2g4dFBZcVBQZmZmQjJPZDNJb25HTlM2c0dxQ055aDJzR3YtdVpQdnkxYTNZMktqbDRHbENWQTk4STlIakU0dnd5eTZ6NWhn",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "santos",
@@ -293,7 +317,8 @@
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNV204TUZIb2swQ0xNdy0tRTdQV1ZXS2NhLV9mZE44LWlxdXlfLUFVYXlUM0MwejdKd0toMVRwZGl6ZjNUbmRHSG53UXBPcFpkRDJtUnJEUnZPMDRFeGhzSElLbkc4a3hpbzdQQlE1MHc0cEhHdVBTbmk3NkFJODJYeGZ6bFJfSS1ZbEs5OGM5WmFpeUF2cjBHSnhGRC1xMDZ3U2l6LXh0V1hvS196X0NyQ1RYSmpZUmxKSXUxT2E4RExLYzZIZFdROERuVU5MclQteTJUNWtoV2NkYjlpM0Y4RHVlVQ",
       "tipo": "negociacao",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "santos",
@@ -304,7 +329,8 @@
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWldrVjR6bFprWVU5dmJMSTFCNEZ1alYweGNheXNHSDNENERTc01nX0syaXljbThNcmtpNHdEUmY2c0l3dVdMUlBqN0VPckhpQllvUXNIbVRoR2JLZHZhdkFrcExxYjdjLUVDal9JdnJMLURfOEYxU3lRb2hFeFZiOUl1QVlZVFk",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "santos",
@@ -315,7 +341,8 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYTNhZ1lQcHdPWmNWdERvV0U0bERWVEJRb2JxdU5wc0hfaUNDWGpZUmh6MUlTLWUtMnpHemN0V0ZwVDBnemFmZ3JXbjBwZ0x3MnVkNEplNWQ2bXNHdnItOGJ3SDJhVTJLaGNkc2hnZ2ZWaVdiejJnRjFQM3RXZENwWWE4UF93REV4dVdaU2NMVGZxTl9MOG4wWXZsUTlsc3JCN1RlZkxWOVFvWlM3elpNY250OA",
       "tipo": "negociacao",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "atletico-go",
@@ -326,7 +353,8 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84RmE2bUU4NS1mbmNXYm5jc3RONjZieEJhZFFWajJDS0VaelBMZXJyc0U2ZEVNV1JMbFRJZU9RN3NuWFJPMmM4dHBHZnlfOG1OVE8wWWhRSzJyYXhxVXRIbHpxdHYxeUQtU3FCR3ptSGxJckYzN0FMX1YyQmQ",
       "tipo": "punicao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "corinthians",
@@ -337,18 +365,8 @@
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtM3REazBXd3llUXZjQVJPMC1BdjVUSlZTbm5JT0s3U0ZCUXB3UUwwWlo5akJmYjRxVFFZMW1HeTZteGV2OGpwRHpia2g1UWpRcVFQN291SzhGMUV2cEdreThsX1VtNWdYZ0lxZlFGNnJQWDFvTEdB",
       "tipo": "saida",
       "sujeito": true,
-      "comissao": false
-    },
-    {
-      "id": "internacional",
-      "nome": "Internacional",
-      "data": "2026-12-06",
-      "titulo": "Inter pode negociar quatro jogadores antes da saída de Barcellos para aliviar crise financeira",
-      "fonte": "Portal Somos Colorados",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRm9BN0w4TlFOZnhhYmlSeVU0enZzWnBLVEpYaC0ybWpDQ3VxYmphUmtjaDNBZmw0QWFvZWM4V2QzT3dxTlAyVHFfS2RONENNWC1IaHpYdS1SeWhiaGFqdnBna2xsWmhyQVBtS3JqdTRNdENpbGJfcldTSGFPWXc2TDd0RkJOVlE4alFKVFVmRTAtaGdoTEliQ3JSdy16OGJvVUVxbjJWaWZNdXFLR01oYnFlbXBJRGJXRThNeWFn",
-      "tipo": "saida",
-      "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "internacional",
@@ -359,7 +377,8 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2UjNyajFyVERKQzVmTEJoMnRSX3huOS1ZaWVKMUZFSzlBZllPUmdHZWNoNHpEOEY1LURUQVo3QkdyYm42QkpkQy1HcEdpRlBqM3NGWjBUVzBEVDlHVllmdFhNMDFrU0RodVJBOW5JdnltYnM1OTJSZnJzNHg",
       "tipo": "saida",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "internacional",
@@ -370,7 +389,8 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SWHY5S2NzNWwwWWF4bFRSbXMwZVBVSUFOZ1lRWWd1REpZa0ZBUlJiMUxLOG91MV95aUJKRGZrNFNlTFBTSmRrSUFPbjd5Z3ZXRm1WWktNaDZXVFJtS3l1ZzU4MlpCZU15QXpXTkY1VDdpeC1lazlOanEwUEs",
       "tipo": "punicao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "internacional",
@@ -381,7 +401,8 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1oxMUFGY05RZHBYclEtaU12LXdyRTYxSU5uQWt1ZHV3WlA3VTZHVEdFLThsNTdmUXZpNXVrc3ZsaU9BR2M5TW5Gcm5MNXQzVzJRZUdxb25VQ09EYWNhNmZsRDdyOG5yal9wblBEVGZyaXR0eFBURERuUVVMN3BWTA",
       "tipo": "punicao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "nautico",
@@ -392,7 +413,8 @@
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSWJMSnk4LU5CQVV3eE1VMWVnb0pNTFpidFdKcHJZc0owb1RZbjY1OExXN3l3TkpGWGJUYXRJNWJ6ekRSOGxUYWswVnQ1dXdoX0czLXJzMFkydGZVWmlrX3ZKbm9wd2VxY2tLTGxjNzNPSHE3WUM3UlgtbWpyNnY5VUNpWHB4WTd0b1FOb1BBc0FvNWlLX1VLaGV1eFRFWk1UaVdpOHdJMGxBWVpwTHhINlI2SGxuMjBPSGwtem1aNUJUeWhpcDlkRUdSMmhnb3p5LWfSAeABQVVfeXFMTndERFFhbDNWRmMzb0kyYk5WbFBWZnVsdlNhTW11SGVFQ3dOWlVnRlVhZm56MjJocGFta01lc3VMVDd3QUliQ3Rza2xiMkFPc2dHd2RSdUlfTDBMNklCWUFvdGg4WDlzNW90eEc2SWgzT2xsU1ZIQ25QSDQwNGt0N3dPVmJvVlI5QWdNeFdKSVVFR0tidHJMdlJQNnpnRU4zQTQySDROTlM1YUNGMWN2SmdxQXF0elM5QXNWU2NYT2gxdWNIb2w3UWhVckpaTWdOSm81TllGQldqVkpJMjhES2I",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 2
     },
     {
       "id": "nautico",
@@ -403,18 +425,8 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeF9tMlZ4cGxhRGpQVzRKN2FBcG9xNm9wZ0lURnctcmN4UnZDVU0zdmFKbF9McWxob1YzbndwM2UzOXByOXkxUm9IREVfZWgxRUZkSkhjbkZGQzVQVkUxZkVuaDlkUTdoQTVzTEZtdEJvZUpDM1BXUS0wLVRYVHg2Y0hkQmZvOE1xSHlhNnhJcVJTTlAtUV83Z2JJczZsYUlPeEJGRzd4dk5lcUXSAasBQVVfeXFMUHhfbTJWeHBsYURqUFc0SjdhQXBvcTZvcGdJVEZ3LXJjeFJ2Q1VNM3ZhSmxfTHFsaG9WM253cDNlMzlwcjl5MVJvSERFX2VoMUVGZEpIY25GRkM1UFZFMWZFbmg5ZFE3aEE1c0xGbXRCb2VKQzNQV1EtMC1UWFR4NmNIZEJmbzhNcUh5YTZ4SXFSU05QLVFfN2diSXM2bGFJT3hCRkc3eHZOZXFF",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
-    },
-    {
-      "id": "nautico",
-      "nome": "Náutico",
-      "data": "2026-12-06",
-      "titulo": "Náutico encaminha contratação do zagueiro Anderson Jesus, ex-Vila Nova",
-      "fonte": "Diario de Pernambuco",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUjI3QnRjSjdsNkFmU3dEV2VyNkJ1c1JCRFFub1U3YmxRa2RLOW1QcVpsYXZiZHhFQ19YeDNfbE1iUFhNR1pqMVFIZ0RyS3QwNFNQdEpYTGV6b2l5aFNWb1hOdW9EckhjSGVIOF96NjhDVm5fc0tIOXF1cGQ3T1hLSURCMU1oTWtneUxlaE9LZjlteW4wdXd0TnU1QzRXbkNZRmhEYmo5bXZGWnFET2RtX1Bicmk1anVDLVNLMW45elBaTDFqNlZCcmQ5d191LWtvRklVS0I3UVRxYUEtRk1WZDBLMNIB6AFBVV95cUxQSEhOZTFGbWJOOGpNRmMxZ0xrU0ZZNDlrMldqcGMycEx5RnNQWk94blFONkxvLWV6LTRRWk5VZ0dxcjlxMDVfa0ZWakpmOGpldmpyWVpXM0NXTDgtYS1XZEZ4OG54SEZYcmFwaGtUY2ZTT1RjZUR6T2pBNWx5eDdYZWZPWTdFSnNUNExva2RlcDVLc09EdERQRGNhZ0M5WUw0UHJvYUNsLUVMQ1lSbmR5Y1F4XzZFQy1YcGMxYVd2aGFvOGhQaUJmUmR6S01GVHFwOFJoWXZFSHE2V2xhRC1UTkctNmVLc0RX",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 1
     },
     {
       "id": "santos",
@@ -425,7 +437,20 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUhELUlPOUJNTFZzMEVTNmh2eFNvNU9SQW0tVGhhSlVSYk53WThodEdPb2x3SW5pZjE3U1VpTHFxY2UzSWsxUG84RmRlWWRzbER1TTdCN19Fc0VyTUNTV0J3RTBieF9mMEljVHktT3F0X2lNbVMyS2VqeDRtcW90bXJDaG5oS25zR3J3S2tHR0JlSXZUZmhwN0x4ZjBkMTFEWHZTMWx1STFkTHl6",
       "tipo": "punicao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "ceara",
+      "nome": "Ceará",
+      "data": "2026-12-05",
+      "titulo": "Ceará anuncia atacante Nicolas Careca como primeiro reforço para a temporada 2027",
+      "fonte": "Mais FM Iguatu",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMFZqUHZHVDVUUHp4ZGhUd2UxblNPWU5rMDB2SUZyV044V1ROd1hZYnZKdXJUd3ppTXRQenpubkdRTUJfa2h3bEgzTUlOdmFhbVNrRGJrV2J6a2RodjFnY0xNbU1VUGhPVnhHSmpXVjRrSUdyajhBOEhWeGpkaklnMWRBMVJOdlhSZlQzUS1jSXd4NFlOX0JhV2JQWHZha1dDZDJr0gGjAUFVX3lxTE8wVmpQdkdUNVRQenhkaFR3ZTFuU09ZTmswMHZJRnJXTjhXVE53WFlidkp1clR3emlNdFB6em5uR1FNQl9raHdsSDNNSU52YWFtU2tEYmtXYnprZGh2MWdjTE1tTVVQaE9WeEdKaldWNGtJR3JqOEE4SFZ4amRqSWcxZEExUk52WFJmVDNRLWNJd3g0WU5fQmFXYlBYdmFrV0NkMms",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 3
     },
     {
       "id": "corinthians",
@@ -436,18 +461,20 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEUwcWR2bkNlYld0OTMzNUxiOXZhall2cWJhZzg1S280OFJaUjJZSnVpa2lXWlo3QWdQaEEwX1NvNHhGaURQVWxQN1diRlYtVFpDcUtoMFU0V3ZWNFN0UlBfQy14UXc0a0FkdXlBcDloaVlUeU5nUU1LTTVCR3FxNnlGU2VMNkRGMmUyVk4xWEViWEtBLU9UdFVSNUdXbEdBR000QWlOSHc5MmczeF9nQjUwRzl4NkVvUkxrZGJzOG1NMloyc1BUTk5fdHhWNUk",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 13
     },
     {
-      "id": "corinthians",
-      "nome": "Corinthians",
+      "id": "gremio",
+      "nome": "Grêmio",
       "data": "2026-12-05",
-      "titulo": "Corinthians recebe proposta de 15 milhões de euros do Napoli por André",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVks1RTJnOW1LNjRvclktX05GN2RJSEtSX1BnUlJTWnNXVEMwVW4weWZ4cm5jblpzM0F5MkE5Wm1sRkdHcDRkYTdmbnN0TXVxYmpTSmNEck5DV2p2ZzBqYWNOTkFDSnQxa2xVeGZGR3BjVlpPZ0hWd0tUZnVyRjMwU1c4MEJ1bEFjUDRDaGxLbGJfUUNKY0JLSVJqMFczaU9pcEF5blowTk4teHhwUXBwazM0NWR6NnBPZms2ZkRFeUZTc3J6WlB2YXV0d0hjd0dyVjlXaU5LMGE4d9IB6AFBVV95cUxOLVlXY3Jvd2lzUVJRYzZYc09xRlZwOVNQUFR0ejM3Z3lxbHZGVXNJdEZER1BGd2doam1HYU1kYU1pUEFkdlFabEFERXQ4azQwYzhHZU9IdkVtdi1EMFlyU0VOVlZlV01QNkdXbHpKOEZaaTJxVk9NOHJ3SWluNExMOHdGLWthelF3eFJXV3ZwUXVWMDRWM1VWU1BTaGpVek5mQzhES3hxM3BjR1lOLTVPR2FPLXFGUzluOWswbmNkQ0tnVy1jRXBfT0tpeWFTN2xDZTQ2VVdHZlFJNnliOWxiM1FJWUZrUFRQ",
-      "tipo": "negociacao",
+      "titulo": "Grêmio quita dívidas e paga todos os transfer bans da Fifa",
+      "fonte": "TV Sim Brasil",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUY5blpiWjZaS3lHWFBuT1lNaDI1bjFwWFZlODFZaVB3aDNQay1kWGprSVFjMVZ4dF91SnBMbHl4dVBRRGZBZXVDY1lCQldIeWEzYWlJTmhWakZzOTZfc2tmbE42dm01cVZ6NmRwSmV3Z0RETk5qeWVsc1hsLUFNQXY1eVRMQmNUVmRTUm40Q1FTeVY3Zmx6NWZJckoxOEtVcll6SG83eTF1QzJlVG1vNmxJTTVCQQ",
+      "tipo": "punicao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "internacional",
@@ -458,7 +485,20 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREU0VHBzbDNBQktPM0ZiRHQwWFdubFM3b1Q0UFI1WkltcS12ZXFnT0NKVHh5c2FxWTZydURpRkxjS2R3STB2dlk4bmhuWElBOUNLa1J2aXdGUFRjbU41aVdrVU1vMVhmUHlPWjBrUm95UlRMUE1Sc19wS253Rm91akd3MjB3SFBQbGxOWmhqeUR4djR4N3Bj",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "nautico",
+      "nome": "Náutico",
+      "data": "2026-12-05",
+      "titulo": "Náutico acerta retorno do volante Marco Antônio",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGtfWi0tWGFPcTluQ3d0VTc3cVhRQ05LXzh6WVZCRHdxV2RYUnRwZlBvN0dTVXpUTTZjNlpPWjNJMHVuTHRGSEhkemNpQlBLeV9jRmtIanF6YkZWWFVaeHVRQV9QMFNtUmoyQnU5UVlwaThpSlI1NkhWRnM5U2RtZmxJSy0yNXBoNV9zejlpNjdxazB2NnlLdjFpaVllb1ltOFBmbVJ5dVRNcFZIblZFaDU4eHp2UklRMUHSAcgBQVVfeXFMUDRodE9SOXVaUVZmc0VYeTJNWHZZUjQwZkUwVHBFeDFGRkEwaXlnNXMxTmNUR0ZzUUV5eVd1eWg0ZEk1d282elZoMld3WU00TEg0WDFwWnA1Sm01dVNwVXJlRVEwMVZpSWgyZVFtSWczOVVSNFdPaWtvNU94d3VFQlZvYi11aUVqWWdTYjlZLUtYTEdEeURNbi03NEtEVV9RaDExcV9rSncxdU1pMU1ybHFLNDFrUjFPQkprU3RTVExKbU5nVlNwSU8",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 2
     },
     {
       "id": "sport",
@@ -469,40 +509,8 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemxFcE1rTktHYk95RlJsZXpFc3RSd1dRRWRkQlJYd2FrSGljT282eV9UZGpHQ0g2LVFQLXpRekZwem5SZ3NZSmNqVTdCYkRfMnJIMWVmNXZpbTVMcG14c3N6aENIbzlTNUFDUkpRQWl6RHFxNzRLVkR0Q3d3MkVBSDROQ1lpam1EdHRjZTQ3STF1NDBoXzB1b1NtcVVSU3hnaVFXUnMwcHNNREpkUGNtS1lyRlRBR2FMck5QRDBJdm0zMEE",
       "tipo": "punicao",
       "sujeito": true,
-      "comissao": false
-    },
-    {
-      "id": "sport",
-      "nome": "Sport",
-      "data": "2026-12-05",
-      "titulo": "Sport sofre transfer ban da Fifa por dívida com o meia Titi Ortiz e afirma trabalhar para quitação",
-      "fonte": "Folha PE",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHJBVk5KeFJodzl6RjJ3RWE3elAtNUZoU1FxMlloTVhNWnJpNFRkNUVZcDY4clY5Mm9scW1GSXlqekNHRkI1bEFmbFJJWTRBNVFKaHNKbmF2dk5pZExOZ05YakU3N0pkZW4xR1RXYzlLX0VPa2RNT2NpZ2FDZ1o2WV9IV1JuVTFhVG4tdGlIRVpoYkVXeGpsdjJHN3hjTjNnNC02RXdNNXNMTUk3SWFWaXRR0gGyAUFVX3lxTE54ckFWTkp4Umh3OXpGMndFYTd6UC01RmhTUXEyWWhNWE1acmk0VGQ1RVlwNjhyVjkyb2xxbUZJeWp6Q0dGQjVsQWZsUklZNEE1UUpoc0puYXZ2TmlkTE5nTlhqRTc3SmRlbjFHVFdjOUtfRU9rZE1PY2lnYUNnWjZZX0hXUm5VMWFUbi10aUhFWmhiRVd4amx2Mkc3eGNOM2c0LTZFd001c0xNSTdJYVZpdFE",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false
-    },
-    {
-      "id": "sport",
-      "nome": "Sport",
-      "data": "2026-12-05",
-      "titulo": "Sport sofre transfer ban da FIFA por dívida de meio milhão com Titi Ortíz",
-      "fonte": "LeiaJá",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzliWmVkQi1BMjRtWHJiS19FY1htZEdwdGZJSEF4LWtrNlM2ZmRDSDZWR2ZMcUU2R1NKeFFzZW83ZkR4VUJBQVBHY3dKcGpXLWs2alVOWWM5ZUZLTHdsdDlxNWJ0U2RiV2pwZ0VxVHRyM0ZNVExlenQ2bHY2SUxDTExzZWFwd2xTUlVrakVLeGhFdThzTlJrYkY0ZERpNFAxODlCTW95Z3ZDXzI1a2NINGRkQkVzM2V3",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false
-    },
-    {
-      "id": "sport",
-      "nome": "Sport",
-      "data": "2026-12-05",
-      "titulo": "Sport sofre transfer ban da Fifa por dívida de R$ 500 mil com o meia Titi Ortíz",
-      "fonte": "Diario de Pernambuco",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN1NTWlVFVFc1TVBkUzFjSkZzeDVFVUhJTk1QU0pIU1d2VFZxTVdmYWlaQWtINnhnRV8tNDhPOGdLR21nczVTZkpMTl9aUThCQUREQTJVamhGaEZPbTNDTXRNWW9GUW9sTEZmd3dvQld6ckJVMTFkdXlsdjc1YmlERmI4NnVJd0w3b182a0YzaHpMZ2tUSVZwV2g0ZW41anJiTkpSdUxaLWUtc0MxSmFyV3VQTlFjUUFpV043MDlDYU5Yem54WEJSNDBXdkw0OHA2U3NIWjBjV1QwTE9NeUdZVzJpT2tiSXpFLTkxeGVB0gHzAUFVX3lxTE1MaUJsSE85WU16OG1vLVhYV3dzSGlwcjVvdm1vS3VEZk5qcnFYN204TkItQUsxem1lSk44dXJBREIwY2pPZTJ6VHp3WFNfWU9tMG5QOUsycVBfanJqbW54M3UwYmdWelZsWU82azMyeEhiVnBxVHBIakdDMWFVWVY3OHlIMlYzeXFSTXNLRFg1Zmx0OVJjelY4Q2hKeThTNnM0dlZXQVF5TUR4dGJaQ2FQWmE4SXl0SXl4WG1RMEFtZVFyTzVFYzY0ZmRrNXVObFhEZGMwbEVvVTNxVDc2UjJ0MDczUlhSSENfWDhpdEZXZ1J5MA",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 3
     },
     {
       "id": "sport",
@@ -513,7 +521,8 @@
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LY3BXaG5TdDM2ZU1uVkFmbnhpSUJ0V1FmTVo5WjkwVUVsWnhza08yR2RHZDJZR3pPZlJBbVRNUjBvQnl6bVU4VE15cGozVFlqNWRvRkZRclNIZW9iazFXWFotVnY0SzI1VlhuRDQ1RncxRWt1VnM1WEZDdXlnZw",
       "tipo": "punicao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "amazonas",
@@ -524,7 +533,8 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb25rRzJfWThvYnBucTJKSEJ0ZkQ3WjJyUWVNLWxTaTdwcWpUMDBoZm5yU3kxU0gzQXBVTkNhTXBRSTZMLTFvTFUwdkRNaldlTnlHaTBQX2RuMEdlUnpPMlU2VkFSeFAxMFFneDljeXBHcHZxeS1SVDk4ZkhDN3luSEZ1RmgtN2pnVk5wVWg2Rk5wN2xyQjVLM1BCNHZtS3lNaHIza1ZfUlFOcF9SNjM3ZVViY3B1WHVxQjRfYU9mSm9vQdIBwgFBVV95cUxQb25rRzJfWThvYnBucTJKSEJ0ZkQ3WjJyUWVNLWxTaTdwcWpUMDBoZm5yU3kxU0gzQXBVTkNhTXBRSTZMLTFvTFUwdkRNaldlTnlHaTBQX2RuMEdlUnpPMlU2VkFSeFAxMFFneDljeXBHcHZxeS1SVDk4ZkhDN3luSEZ1RmgtN2pnVk5wVWg2Rk5wN2xyQjVLM1BCNHZtS3lNaHIza1ZfUlFOcF9SNjM3ZVViY3B1WHVxQjRfYU9mSm9vQQ",
       "tipo": "chegada",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "atletico-go",
@@ -535,7 +545,8 @@
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY2xidFMwNG90SXh2d0NRaGRfMlgxeXprVWdVRGJ5VkJpd3c3M0s3Ynl0OVNoNl9yenB4S3NnWmkzQmRQS2VyR3NObDVWdi1ldU9Qb1RHYXM3aldYOFdlVXFfczRzVXM5UmZobzg4dlg5M2FlNGh3bjhXUTF5UER4ZmZmN2ZDSFRxclBFWXVueGxCYng5Tkw0TlB5TGdBUXhQVHBqcFZvMkdkTzRmMFkzRjI2eXljdEZtRkl1ZldmQS1GR3ZrQUpENUVjTUhTdEZ5dWF5Tldud3FCLXFjdmh4SUx30gHwAUFVX3lxTFBTVC1MaEZ5cGQ5WmRRNUxvWURZY1JVbEFFZS1FNEw3TVl6dGlTcXNSRGtlV243MmYxTHNuZm9yWXdPNC1yY2hUaUJZUFgtczFHMHVtM0ZDMDNYT0xfZ01Cbjdic25lMDF5bDAzZkN1V2cyS21zNWxpRU1nRlBvbHlzX1VPNWpXT202eVlzYXpYU09qVmNYT1hjSDhTRnVmY3k5QTQtci1BVWJjM09jUV9mcWkzcmZ3ZWxzWmRfOWd0TDV1TzlqMW1ab2tVYVllUTNEal80X25pYzFINzVuTFNnRG01R2Y4ZzhSN0tLRURPMQ",
       "tipo": "punicao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "atletico-go",
@@ -546,7 +557,8 @@
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRkNkaUV3ZndhS01Lc3NIZkczUHZlWnFrMjgxTW1PN0c0MTFTdzNFZEh1a1ZCeTFrSWhickZQamNXT1FMRkdQNkNSX0JLQXZ0djRmYkIwLUI3aFBRenVNSHh1QTFBWERucjJxVExOeGpEWVlwc2h2dVQ4LXFQYXp4QWlFeG5xVHRSdVVFZ0IxaHRjNnlFYXdwVjNhTTVNLVhZUElxdGFjZ0Y5T3dnVktCTkhXTWNlSEs4azV5Q2lCSmQ2Y3RMT1pyejBFOW1MSkVfOG83M0ljN3JvcktHTlZ2elozdmpJakdLNGs4U3RHRUk5WXk2NjVfLUJOdUU3Nk5p0gGPAkFVX3lxTFBGUmhUWlV3R18xRFZVTHpUbi1VR2xJUjB5SjVPdlhnc0ZpRm1FaTUzWlpnaDhXU0hjdk5pVThBYUFCTlFuZ2pGd2hvNW5CQ1pYQkRiWk9QVmVmVy1LUG40YkgtVmRYWXZNVUZfQkUxZnp5RjBnWW54MVYzQWJIakhqa0RBbWIwTkwybWJCYm5HS2lMUnB3b193MHUtOHFjY01qbGk2ZUhFSHhaWkJHN19ZeEpaYU9zSDFoc1NJOXpxMk85SnNPbU9LdFVFVmJqcWtxT3VxbTVqXzFXQjBUVkRBZWlxeWxVbGw5Z195eWkzcHAzSW5fVVBvWC1pNXJHOG9oY0VROEpJcGFTN05HNUE",
       "tipo": "saida",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "atletico-go",
@@ -557,7 +569,8 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUjlwLW9JOURWR2V1bXUtc3NmWWZhQXQ3RlZqNkFFM2FSY1pMR3Q2QmI0cEhRUXZoV0FHa1lUM1dPZkpoa3kwUU5tVDlSOXpqTmVubEd1QW5ORnFndUtFdFFBQWxlVUF6QkJVclRlWEtuRWFKTnZjRTY1QlJDRjhBNGFLY3lCQlBjUzhDaFJFVF90MEhmTU90cGg2VklaRTdJcnB1ZFl3RkFhVEUz",
       "tipo": "resumo",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "atletico-go",
@@ -568,7 +581,8 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV19IODAzWFUzSEdpZWpfb2o0cjl3cm45MEdySU5GcF9MR0hFSmlNbWg1Vlh0M0J4RVhtSkx2V0Zfc0lRdFgyTzY4WlV0TF9DUGprZUxiYTJsaWxtTEhVcndjN2ZUaHZaS19aN3NPQ3oxNGZoVEVpc01UUFI2R3k1NzdlZFhSTXlEWXVwWnM2RTI",
       "tipo": "saida",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "fortaleza",
@@ -579,7 +593,8 @@
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZWplODFjZThLUnJxMHN4N3lyTG9PSGJGUkFHMlJwc1VZVnpwMVBQR05QcEFYQWNMVTlLemt6X1BaRWVJRUJ5MzVaT3k3VEdnWDZheXdUSnNWdDA1ck9iVUVMUXFKRVBabXEwR2tHYm1Kam1NVmtiZmpnWTJSTUxuQkxSOHFXNE9XS1NzYmlXX21OM1pET0RJUjVXV2k4OWJLRUYwSHh1Wjdha29YU2cxeERZVG9vS0ZGbFcyR0Y3bW14blpUa1B5S3l3UTVobWt4OExaTGZBSlNtWWk0WHJ4UlFxX0c5dFXSAfYBQVVfeXFMTXRCSFAyUng3OE1KN1VVZGRuNkFnRHFnTzJ2OWNWZmxYbVdCWDFmdE5aODZ1XzhHUVk0NTExV0d2Y0RBeUxSUTRuS2FoZDVFay10RTFTWXMtYmplOWVicC1xZ29pTC1MbGhkRG8zSk1MekdCa2pGOVAwSFlUUUNFaFZEVnpEVkVzcUVwZndNd1RDQzdmdDFkTVlFSl9uWm5fMUJRNDFmcm9iM1ZoSktSSDd1WkFReF9JcEFJYjFYalZnVzBlX3VmdkxCQjdidVViOXp6UU0zSzNBc1hRUy1DV3JyaTUyR3ZvTWR3TDhzbGZ0RC1aOUNR",
       "tipo": "resumo",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "fortaleza",
@@ -590,7 +605,8 @@
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLUlPSEEtQVF5VHR0cU5SWVBVM2JuQWxhVzk2aTdIdllRWGwtVXpjcHpSZnVvSTZJdGd1QnZQWS1jOS1YTzVwU1h6TjhMX2xSLWdDSnJkLXVYczBFYXBDbHFUUWFLc1hNb3hfTnlmRGNBQm9rM0hDbEJpN0h3RFg3V3FlOHVhdVdrZE4w",
       "tipo": "saida",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "fortaleza",
@@ -601,7 +617,8 @@
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRDhpRnhJWFhQTXlKckxld1VxbkZ3ekhyLWpyZmM0SzNuT29xeUpTNG1FRmJqNzlYRUVLajFTYTFINmp1bXJaMUJmOThEUjBUSmotZEVCTFFvV2RmUFhGbV9NYUt4cWc1aHF4czdQSnUtdmhoZlpWNXV3VzUtOFJ6ZGZaeS1xdFk4ZV9pWTEzLTdXUkRKa0QxbjVMTmZyWE5zSkNYaDFNOGlNZlVJdl95eUsybGxzNkhYNGoyZEdUWXpnT2tSTllDTU1GQnR6SERp",
       "tipo": "saida",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "fortaleza",
@@ -612,7 +629,8 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGpjMUFzZ0w2SEZXS0lXdGJINlVzV3J6VmRGTEpWMENnT25xTUNFaGVSaG11LWVVUTdKYlhQMkN3aWZXN004eFZHak1vck9jRDFqb1ppZ0VxR3JoTmFyUWZVbkpyRXpwSzVqcURDRWVua0x0MHVqNHR1M1cyRWlERA",
       "tipo": "chegada",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "gremio",
@@ -623,18 +641,20 @@
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQTFXV3prUlozSk5tYU5oNGhrZWU1M1MwQTB6eW8wRjVjc0twT1NsN2M3bE41NTBobFgzR0FnQXdFangwNlIwWG1KM0xNdXJRUkdmZ0xnUTcyNWRvVnlYeFJFMHpHQmt2bnAza3FHMlJzV3VWaGpaZjRVMG9ZSDJTVjVJV0YxVGlxSDV5Rl9KZUs1aUlnY0RyYUNybkxkaU5fWEhXeWtEU0ZOSVlHMHBnRjY0TmVvT1FEVXlkQ2FNOVprR3lTU1B5NHd3TmJQVUV5cy1MOU9Xd2l0aFVJYXpB0gHuAUFVX3lxTE5YdEpxbDJrQmJjYXdnVnpqM2Y0Um02SVdoenpqcXFDWElfbDI4ZDZWZnZNay1XUFNidDg0RmtVTWRmRjR2NENWdEtIQUFaOE9mTUdLRW4tMF8tNS1MR2FKb1V1V3l6ZTRjREhya2ZST1ZUTzIzSndJOGZqaEhMS0czSnhSMHBfUnV0Ri1LUlpoTkRCTkVfWGZmV0JiM3pkZE1Vck1iSkd0cWdDclRHRktONTFvZW1VQ185NFNmdmd3bXM0d0FOY3RZM2FCNXgzd2Zuc1JFaGxSSTNSNlBWZjUtai1pVEZzUmZSakMyeHc",
       "tipo": "resumo",
       "sujeito": false,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
-      "id": "gremio",
-      "nome": "Grêmio",
+      "id": "internacional",
+      "nome": "Internacional",
       "data": "2026-12-04",
-      "titulo": "Grêmio negocia com Goiás para ampliar direitos de Diego Caito",
+      "titulo": "Palmeiras mira jogadores do Botafogo e Internacional no mercado",
       "fonte": "Terra",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQU9qVS1WbFZnUENwbEZhaVZmODBMWXktRDZRNHJXOHh2QVpyamo1NkF3bHRYZEtNMDh2WTdubFZIa19xeThOMWV4MTgyZ3Z2cUJXTHV3QkY1aWRiR2xqVl9aSFdoOVRBS2hfZXk2bk4tVnRvMXc0UVh3MjVnQW1ENnVieFFzbmpPVnd3ZEl3a1BFMUF6cmxUMmhRb2ZZaFlMWjZIajZVSDY1RGRrNkQ1SHhyZHdaaXhiS3FRUjQ2Q0tVWFN0TDdFUEFRMWJzb3hmbVVncm5sakpRZFB2dGpMcmc3Zw",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeGRIcFdSbDJvZ3BPWHp3U1dxNnpRMDBjRWxLQnlNYkc1QWFZZXZvZzJxMl9XZkhtT21PeXRQUVZucGVscHZ3SWgtVlF0bEplUzB2NC1ZWDRTWWxIVlBVVVlmbXd5ZEpmZFdkVE9OSlNfRlZmVXBuTndBWGdVYzFXZk1VWmstY0huTW5iaVhuS0VVNDE0VjJlRzBsU0c3eEh5cloyVUFIZHFOY3ZhbTFuWUFYb2RwZy1uWG8zcVBqWEZFTm5pTnNzajV6b0VucGJLTG1tQ0hiUlcwdER5R2VVR3BXTQ",
       "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "sport",
@@ -645,7 +665,20 @@
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcVZJMmQ0Z3Y5anM5dDFnOHNBV0FMNktyVE9JWnI3Vk5IaXFZTE1VSEVOZk1sdmpueTAtS1M1dnhCWVozd3lCZkVkMG5EWDI2cTFfZ2tmcXllWnpHT0hxV21HV2diM085dER6eFh2bFoyMXhEUUlDOTEyS0VfTE45S3Z5QlNITWF1a0pmVTZmYWcxSGZrZHBLdjJJSHB2UFMzNG1hT3FYSG1QZlcya2ZFeTdCYmhQUlUtMi0wU2lEY0ZwQXFMMk9KS2Y5My1yY3ExaV80MUdEV3NQSkhhWWVnT1hIMTQxT1BxMUHSAeoBQVVfeXFMTnFWSTJkNGd2OWpzOXQxZzhzQVdBTDZLclRPSVpyN1ZOSGlxWUxNVUhFTmZNbHZqbnkwLUtTNXZ4QllaM3d5QmZFZDBuRFgyNnExX2drZnF5ZVp6R09IcVdtR1dnYjNPOXREenhYdmxaMjF4RFFJQzkxMktFX0xOOUt2eUJTSE1hdWtKZlU2ZmFnMUhma2RwS3YySUhwdlBTMzRtYU9xWEhtUGZXMmtmRXk3QmJoUFJVLTItMFNpRGNGcEFxTDJPSktmOTMtcmNxMWlfNDFHRFdzUEpIYVllZ09YSDE0MU9QcTFB",
       "tipo": "negociacao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "sport",
+      "nome": "Sport",
+      "data": "2026-12-04",
+      "titulo": "Chapas rivais no Sport concordam sobre proposta por Luciano",
+      "fonte": "MeuSport",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16WlFjZVRqQjA1ZmYzSlp5NTFQTzVkbmdLUTF4alhqeXRJckJ2SmlLTXJvVXFsZHl0QnVtbHdfRUhlUlhnNXJzZmppSE5GemtaY05mYmNySVQxMEItRHhEaXJaWEp4OG5DbklFWkxER01WYUxfV0Rmc1l5NVM4QQ",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "figueirense",
@@ -656,7 +689,8 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTEVBUFFGcGttRTBXakVWZ2dkM1liOVJHY3ZuZ203d0pKVzlqMUZSeXRzb0NIUEh0allWSkczVjgtR3hZdGcwSTVQeTJYTzBKUDU0U0UycHZtdlJORlBDYVc1MW14TkVkQVFaSFIxYk40cHFFbUROYVJZRjh4enB6b1c3bGNmdTRIbUFRaFVJTEs1dmlSdmUwaHNiQWp5cTlYbng4UVJkemc",
       "tipo": "chegada",
       "sujeito": true,
-      "comissao": true
+      "comissao": true,
+      "outros": 2
     },
     {
       "id": "figueirense",
@@ -667,7 +701,8 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY0NLT01KUERGbHVhVVl5TVk0SjBRRXRLeE9yM2VpQzROTzNfTTFPZE5CcHFvb1ktNGRZTVZ1ZklGVmkwV3JGLU85T0ExcjZGVXdzaTFRTW81ZS1aczhuYVV5b1FITXNlX1VlZFllMjBTOE13TlptSV9GcjZITVBZaExzSk90MC1tX2d0TC1hNFFMakxXNW9YeA",
       "tipo": "punicao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 1
     },
     {
       "id": "retro",
@@ -678,7 +713,20 @@
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU08yMEFnWXhTcmotSFlDZ2VHWFd2SkNmX21McURJbXh4ZlgyQ2hCVWNGNjJPTkNpN3h2UlZPazdMMElDRUswZHRxNmJvNnFNRnpkVTNVZkdsOEJPOWhEaHdXNVA5Qkl0ZzExVmRDMkU5SnlzY0p3ZzVBTHZTYU9kVHdkRHJxUWFXR0dwVWtabGY4RUV3dU9aUEdndDVlcUQ3N0RlcDRSalNJMnVmTm5RQTc5RGRvamE1SE5BZVItS0tUT1B6M25STks4V0Q1VElsZlNuQVBhalVmdw",
       "tipo": "chegada",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "sport",
+      "nome": "Sport",
+      "data": "2026-12-02",
+      "titulo": "Sport pode sofrer transfer ban por dívida com Cuiabá na compra de Matheus Alexandre",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUzhQMFJoaC1jNUhqVlZQbElYNklXMHY0a05tTEZCdno2V3hFWmNLY3JwT1FaNjBHbEZFdGpLR21QYXV1SUY1QW92M2gya3FuMFE0WjIzRWhhWU9yZHMwS2VpbjU4YUcycnIyM2RPWlFzMUdudHI3ejlURmVsQ09WX2lLTzc0d2ZZMXNoa3BCR1hfYy1OWDZZY04xTnVFdGk4QWNGWEpockpDVEI3QlhFUmJrUGdqVW9HMENBeFA2NTFtMENxQjVkTVNGWmpkNGZXZmtFS0g1Y2NDR0pmZEstRGFKdGgwVEnSAfYBQVVfeXFMT2lLUHJjcFFHR29xX2RsSWNYMkJoUnJoV09hRnk4M1dsX2VvU0p6VGt5VDBhNmNDOXdYa1liNEUtSXZUZXhZbzhlYjRfRWlTM05SYkcwcUpScW8tc3Z4ZmxxSDh5LVpXRG84SlhXc3AzVGpaT3VuT09SOWJQWWFJZWlDTlllWDRPM3NwVnl4ZmxLWVYtLXp5b09oMjE5bzUxS0YzeWpaYUJIdjFaaS15akVVZmVZaDRic1dqRVJ4X0JPYVZZcDdYZzFlM3R1by0zZmo5VnZ6ckdNVTQyYmNWRFAydG8wbWM1eWFEeUNxT3hFZWlzYWVB",
+      "tipo": "punicao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "amazonas",
@@ -689,40 +737,8 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbTdfMzNHV0d4ckt3cUVYTnRCSUt5b1pMVVNMUzI4RURLUlVyVWY3cEVHOGpuVEdMRXdELWpGWkk5eldWcUF3YUR5aUo2WV9SZm9MZ3dnam5ZdE9mRTlQVXNCcDdxQ2RIbEg1a25GS2RtWFVRNnhiZmgwYWM3ZzhTaHUtWjc5azhaOXVTNHEwdlBqekVVMWJSaUloYWVLOFp1N3lxNHFTN2IzQWdsWVZUQmRrSTBGM0licDlEUl9Qc2hxZFUtQklyNw",
       "tipo": "negociacao",
       "sujeito": false,
-      "comissao": false
-    },
-    {
-      "id": "figueirense",
-      "nome": "Figueirense",
-      "data": "2026-12-01",
-      "titulo": "Figueirense tem transfer ban estendido por mais um ano após decisão da CNRD",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV3FXMFA4cklSTTUxWUJxT2k4eDdiV1pYdUNvNDBOMkVjZ3hUMW5XcHM4SkRPbWVNdlVPUGIyVlpsT1FheWhONmY5ZWxJYVo3MW5CUDJpb1M1WFZoU2ozZVFDZm9UcUE2UWppZzVOU2Q5dnE0bzhrd1VVZXgzNE4tX2xxeHJkRnNkNlBCeHBKZUd4MG4yamFPamNNejJ1QkFVTmR0dDlQWXVodG1MRmtsRC14MUJRem5Sb1NDWHBIbF9DVS1xOEFVdEZRMjA5TFFwdkdMTlJfTnVzblZwSGRJcjRGelbSAfMBQVVfeXFMUDliVXg4WVRIdTVUejg4WUJQLTEwc2xfX2U5YXg4U05BNUhDX2haQ0dzMEpBOENJMUN3Z3E0VFdubTNXODhqQVNmamY0LTQ4czA1OXB1XzdaR19HOWU2R041UmFldTZubnctT0FqUkkwdEdHY2EzRjFkXzRrZ2JZZmk2Szd2X005QVdsT1hHMkVKMGxpVXdxdmRuRFd4cEZteG5Ic3p3QUpmdEFZX1o3dEdZb2RRZTdRM1VrX2RrMHBCUkpLRlNQakZYWDFVbU1UQ3ROTTI2dV9pY2lZVlpJdkYyQnNQVHp2Ny1MakxVOU5aTFA4",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false
-    },
-    {
-      "id": "figueirense",
-      "nome": "Figueirense",
-      "data": "2026-12-01",
-      "titulo": "Figueirense anuncia pentacampeão Kleberson como novo treinador",
-      "fonte": "UOL",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXJmUUw0VkNtbUhPb0RDbzhCVUtkMFhQZU1WU1hsMWFucmtRZ3JUS0FjNjJYcWVEM0NiV2RnZWZ3WmozTTlDNEg1X3FuTS14bE5UaHhmYTJVRkp3UnROUGMtLUVJdkl5NE5URGdfMElxMEUzcEgxd1BSUU1QeE12OXNTSjU0aG9hR1Nzc01NU3BvbWxXR0tqbHRSUXNLeEw5Q3dXSmxRVGFwY3dONWNlaUFPYTZPV1ZoeVJXQTgyN1ZlTFMyVjB0a1pKXzZuRUk",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": true
-    },
-    {
-      "id": "figueirense",
-      "nome": "Figueirense",
-      "data": "2026-12-01",
-      "titulo": "Figueirense anuncia pentacampeão mundial como novo técnico",
-      "fonte": "365Scores",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOFJlTU9QVHJnY1BpX1RheEtxNTdQNFNjNVg0U1oyQWh1TEs2VW9obXpEX3FJRXdUa0ZndnhBR0hRV0tQOWlMTFA5TkpxMjRCSnBtWFlBaFNPb1ZCaFFEYlFkOXo4dU9NTWIyQWZibW9JcWFPZ1A3V1l5MVk1NVZNeVFFTmVBVzJMc2xoREJ3YWJ1M3lhQVZpRGNXUQ",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": true
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "figueirense",
@@ -733,7 +749,8 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZng4YlV6ZHhDa3NuTndzSlJxQ0RtYTRoeGY0Vkd5N1ByVms3UnFGWXdRUkF3aVV4OG43eGl2bzNmNFdqbUo0NVJJVGI0cVZJNGtYNUV6UlpxZ1lYSTdWRVhSZXRyNzVXdExfaHAyZkV4S040MkJiUUdQbmNTSXJjcDhaR0ZmY3hfNW14bmZScDJhTzk3T3gxVlduYXFveXhOQ3R2Sg",
       "tipo": "chegada",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "amazonas",
@@ -744,7 +761,8 @@
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaUpUTTdicjUtaXd4MmJBOWFRdElIRTRjMUJSWURuVURWakNQTzNZYnpqM2JZSTJWRmdTYWVqS0hNWnA2NDBIWDlNQ1pSeERZUk1ZcFp2V3dwdWcxa0VuNV93eFZfVC1LMGlmcXdSaFJpWnNPeGcxQmhiQ1Nwa2xXN2JZbVI2Rk5oMDhGSVl0V1ZUbHFrOENBcFlPdTBsMllPbThrRHNmVVFUdnAtMGFnRDNfanhzbDJDb2hya1hZZVR6R2NFaDdRdHVoMTNwMVZsVDJRYTFqSkhCdk04Q09BTEF1VjdrTWN2R2dlQ1hOdTJQTmUz0gGDAkFVX3lxTE4wMzBKc1dmNWc5RjlBeHdveDI1Q1l4UEJlMlZBcDFGY1ZLM1JacXpEQm5hQlE1aVp4UkdOQzQ2Mm1OYWpqcGVlcVJpd2U0VUY2WHFpY19LM2Y3NC1Oc18xOXU0cEwxc2J1LXo2R1lQbTFRYU0ySHZTRk4xZFBER3pYMFJPSnEtaDdJY3oyMWp1b3ZvUDdNam1oMW54T29peHJTalM1bUN3a1lTY1BvdExiZEdpYWwyQ2tnakJUX1VkejZJZ0k0ZkJIbjRGNUFZbVp0dzZLOWpIQ2RyaTN5d2xiN2x2SUFKTjFpNTRMOVFCNVd0bkprbFhSOTBQeXZLaFFsaTQ",
       "tipo": "chegada",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "amazonas",
@@ -755,7 +773,20 @@
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQzNCV3JqR1NEVGhWMlg5enNwWlpDSERRWlNZOEFvbU5aY1JvTWxzRnZ2TEhxdXh2d3U3NXI4N09fQVB0VVBxVjAxQkJBdHdVWDR0MFM5NXdYUzltd2w3b0hjSlV0TDFhcEh1eVR5MlNHNTdOUGcyU0YzcElDVlFmSVFESmxKejlaZG5lbGV3TDZONHVHbXM1WEJoSUw5TkhVWno1LWp2dWl6b0Jqd1NveWVVMkFIWm96VFBhWktmdFR4U3RYS2lLSzlwYjRGTnBzeGFQYm5kWHozeS1V0gHrAUFVX3lxTE84Tk5EUlBPS0hSTFZqLTNSMXdpX19jbU9BOEI5Rjl1V2U5RmZSMkZMRGlpTXBIaXcyRkpJWXVHcC1UeDIyazRabUlYMFEyRXIwTXNKcGhZdENhYV9iUFpfTTVrRlkzYWlXeEx3cTl1TE9oRkdLeGZydHRfVzRPY21lcUNTZzBCLVBaN2xSVWFCRXdBTm92ZmVKeW9DSzBzOEpQUkEzMXNDUzBKUWtuWlFMMURoS2g4OUdNR3VFUWR2MEFORnJOYU1Cei1pamp1R1gydFU5WDBYT3Jybk5LNTRWLXhVRjdRemdvbUk",
       "tipo": "saida",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "sport",
+      "nome": "Sport",
+      "data": "2026-11-24",
+      "titulo": "Sport acerta saída do meia Carlos de Pena",
+      "fonte": "Folha PE",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3kxajM5TWlKclNmM1p6Y2Q1MGlTczVJQTk0Y29wWmtyak0yOVVEV1JYcWdIdGNDM3lnak95cGtIWnVNVjVGWjMxN0JwVnp3c1JRMW03TzF6WlNjT2VIQmgtbmtLTE4yTlYzdElRMXBJLVBwdklKU2dBSlQ4UUs1bWh5aTRyNTI0bkFjQmVR0gGSAUFVX3lxTE84dFVpTlZuOFY2bWNLMTRISXlxRnlzYTRPZ1J6VUpPWkxhOF9jUFFraFB0UVlrMklFajk5YzdLZjFuS190MWtLTDJTU3k1SlVZU2Y0NW5HLVJSSmFUUEFid3I2cEN1M1gzSW51UWhpOTVSZk93VU1ieE44bzJJS2p6Y1lUd1Y5dFpiU2x6NzM3a1NB",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "miramar-pb",
@@ -766,7 +797,20 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEhrT1dLaEwzMVR3N0NwWXcxdWF5YVo1eDgxOFlGdVQta1ZBRXp1UTBwYldzQUlUeW1fUzN3ckIyODU3ZDYzLTQ4WlVTTk9uYnk2LURKVnYyUXhaZVRwY29pRmRJdG91UUtIM3NzN3lqZGhlaW16TTQ1T0Y4cERiaTVXV08zeGVtVjZmQ1JIV1Z1ZGdHcEdTaHB1MHpVZ2drWFkxZnpFVnZteF9L0gG0AUFVX3lxTE5qTVBMeno2U1prMGpHUjNxODg2Y1ByQTJqWmQzSmFzcVF5bmpfb05vdUVKV29nRTVtMXpPLUdaeXM0SUxlbXJKak1UUU0waWJxaDB5bjlKZHA1cWhzQjZ3Zkt4SERUMVF6aW9mbEtlM1hxcDQxanUydENtZVgwYlJZQVdoNGhzWUxlTnEzTENDbHRDOWJkaDMteHA0NEpMRmUtd0R3eFFtcXptNFRqREYxR09OdA",
       "tipo": "punicao",
       "sujeito": true,
-      "comissao": false
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "figueirense",
+      "nome": "Figueirense",
+      "data": "2026-11-17",
+      "titulo": "Perto de assumir o Brusque, Raul Cabral anuncia saída do Figueirense",
+      "fonte": "Portal da Cidade - Brusque / SC",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeUstdnh3YksyR1pERXpjcWlnMlJleWp4UUpEcUVzV2hGcmY1SFNNV1djVDBKMkdNLURkM0JhSlhHbExMMW1pbzBWVGtZeGdNQzZKcm0wejVmeEROZm1QVWxYWVoyck9LTDBuSDM3VWZYRkkwV01XMDRXQk53b3BjZGlMZHpqZTdtMjhwVUdCaWU1dXlXY3J3bXdkeXpKdjlWdVBzUUR1R2lJV1hGRVRPeUZtSjZjVFpUbEZyVnVJSnNtRm8",
+      "tipo": "saida",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
     }
   ]
 }
