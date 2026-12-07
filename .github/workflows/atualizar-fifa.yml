@@ -36,6 +36,10 @@ jobs:
           npx playwright install --with-deps chromium
           node scripts/atualizar-fifa.mjs --navegador
 
+      - name: Radar de mercado (manchetes dos clubes punidos e lista da Anresf)
+        continue-on-error: true
+        run: node scripts/atualizar-mercado.mjs
+
       - name: Salvar no site se algo mudou
         run: |
           git config user.name "robo-time-no-vermelho"

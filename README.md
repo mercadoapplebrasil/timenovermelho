@@ -1,4 +1,4 @@
-# Time no Vermelho (timenovermelho.com.br) · v1
+# Time no Vermelho (timenovermelho.com.br) · v2
 
 Site de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores
 (transfer ban) pela FIFA e pela Anresf, e quanto cada clube das Séries A e B deve.
@@ -8,8 +8,10 @@ Site de torcedor que mostra quais clubes brasileiros estão proibidos de registr
 - `index.html`: o site inteiro (uma página).
 - `data/fifa.json`: punições da FIFA contra clubes do Brasil. **O robô atualiza sozinho.**
 - `data/historico.json`: quem entrou e quem saiu da lista. **O robô atualiza sozinho.**
+- `data/mercado.json`: radar de mercado, manchetes de contratação, venda e negociação dos clubes punidos (Google Notícias, só título e link). **O robô atualiza sozinho.**
+- `data/transferencias.json`: lista oficial da Anresf das transferências registradas na janela. **O robô atualiza sozinho.**
 - `data/anresf.json`: dívidas, atrasos, bloqueios e prazos da Anresf. Atualização manual, quando a Anresf publicar algo novo.
-- `scripts/atualizar-fifa.mjs`: o robô.
+- `scripts/atualizar-fifa.mjs` e `scripts/atualizar-mercado.mjs`: os robôs. `scripts/clubes.mjs`: nomes dos clubes.
 - `.github/workflows/atualizar-fifa.yml`: agenda o robô 4 vezes por dia (22h23, 4h23, 10h23 e 16h23 de Brasília).
 - `CNAME`, `robots.txt`, `sitemap.xml`, `favicon.svg`, `apple-touch-icon.png`, `og.png` (imagem que aparece quando o link é mandado no WhatsApp).
 

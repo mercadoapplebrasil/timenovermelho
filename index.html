@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Time no Vermelho</title>
-<meta name="claude:search" content="Site de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores (transfer ban) pela FIFA e pela Anresf, e quanto cada clube das Séries A e B deve. Abre com um placar eletrônico vermelho com os totais, tem a ficha de cada time para mandar no WhatsApp, o ranking das dívidas em barras e o histórico de quem entrou e saiu da lista. Lembra um placar de estádio e um painel de dados de jornal esportivo.">
+<meta name="claude:search" content="Site de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores (transfer ban) pela FIFA e pela Anresf, e quanto cada clube das Séries A e B deve. Abre com um placar eletrônico vermelho com os totais, tem a ficha de cada time para mandar no WhatsApp, um radar de manchetes de contratações e vendas dos clubes punidos, o ranking das dívidas em barras e o histórico de quem entrou e saiu da lista. Lembra um placar de estádio e um painel de dados de jornal esportivo.">
 <meta name="description" content="Quais clubes brasileiros estão com transfer ban da FIFA e da Anresf, quanto cada clube das Séries A e B deve e quem entrou ou saiu da lista. Atualizado automaticamente.">
 <link rel="canonical" href="https://timenovermelho.com.br/">
 <meta property="og:type" content="website">
@@ -67,7 +67,7 @@ button,select{font:inherit;color:inherit}
     <svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="nivel"><path d="M0 35 Q8 30 16 35 T32 35 T48 35 T64 35 V64 H0Z"/></clipPath></defs><circle cx="32" cy="32" r="28" fill="#fff"/><path d="M32 18.5l10.3 7.5-3.9 12.1H25.6L21.7 26z" fill="#1d1415"/><path d="M32 4v8.5M55 18.5l-7.6 4.6M9 18.5l7.6 4.6M57.5 42l-8-2.5M6.5 42l8-2.5" stroke="#1d1415" stroke-width="3"/><circle cx="32" cy="32" r="28" fill="#c8102e" clip-path="url(#nivel)"/><circle cx="32" cy="32" r="28" fill="none" stroke="#1d1415" stroke-width="3.2"/></svg>
     <b>Time no <span>Vermelho</span></b>
   </a>
-  <nav class="nav" aria-label="Seções"><a href="#fifa">FIFA</a><a href="#brasil">Anresf</a><a href="#dividas">Dívidas</a><a href="#entenda">Entenda</a></nav>
+  <nav class="nav" aria-label="Seções"><a href="#fifa">FIFA</a><a href="#mercado">Mercado</a><a href="#brasil">Anresf</a><a href="#dividas">Dívidas</a><a href="#entenda">Entenda</a></nav>
   <button class="btn" id="atualizar" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg><span id="atualizar-t">Atualizar</span></button>
 </div></header>
 
@@ -102,13 +102,14 @@ button,select{font:inherit;color:inherit}
 
 <style>
 .main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);padding-block:clamp(28px,4vw,56px)}
-.main>#meu-time{grid-column:2;grid-row:1/span 2;align-self:start;position:sticky;top:78px}
+.main>#meu-time{grid-column:2;grid-row:1/span 3;align-self:start;position:sticky;top:78px}
 .main>#fifa{grid-column:1;grid-row:1}
-.main>#brasil{grid-column:1;grid-row:2}
+.main>#mercado{grid-column:1;grid-row:2}
+.main>#brasil{grid-column:1;grid-row:3}
 .sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
 .sec-p{margin:8px 0 16px;color:var(--mut);max-width:62ch}
 .link{font-weight:700;text-decoration-thickness:2px;text-underline-offset:3px}
-@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.main>#meu-time,.main>#fifa,.main>#brasil{grid-column:1;grid-row:auto;position:static}}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.main>#meu-time,.main>#fifa,.main>#mercado,.main>#brasil{grid-column:1;grid-row:auto;position:static}}
 </style>
 <main class="wrap main">
 
@@ -123,7 +124,7 @@ button,select{font:inherit;color:inherit}
 .selo.mira{background:transparent;color:var(--wine);border:1.5px solid var(--wine)}
 .selo.ok{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
 .linhas{list-style:none;margin:12px 0 0;padding:0}
-.linhas li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.linhas>li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
 .k{font-weight:700;color:var(--mut);font-size:14px;padding-top:2px}
 .v p{margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
@@ -133,6 +134,13 @@ button,select{font:inherit;color:inherit}
 .miudo{font-size:13px;color:var(--mut);margin:8px 0 0}
 .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .btn.cheio{background:var(--ink);color:var(--bg)}
+.alerta{margin:0 0 8px;padding:8px 10px;background:var(--red);color:#fff;border-radius:8px;font-size:15px}
+.mini-feed{list-style:none;margin:6px 0 0;padding:0;font-size:15px}
+.mini-feed li{padding:6px 0;border-top:1px dashed var(--line)}
+.mini-feed a{font-weight:600;text-decoration:none}
+.mini-feed a:hover{text-decoration:underline}
+.mini-feed small{display:block;color:var(--mut);font-size:13px}
+.janela summary{cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:3px;min-height:36px;display:inline-flex;align-items:center}
 .aviso{font-size:14px;color:var(--mut);align-self:center}
 </style>
 <section id="meu-time" aria-labelledby="t-meu">
@@ -170,6 +178,32 @@ button,select{font:inherit;color:inherit}
   <div class="sec-h"><h2 id="t-fifa">Proibidos pela FIFA</h2><a class="link mut" href="https://knowledge.fifa.com/registration-bans">Lista oficial da FIFA</a></div>
   <p class="sec-p" id="fifa-p">O número de cada clube é quantas punições estão em vigor. Toque para ver as datas.</p>
   <ul class="lista" id="lista-fifa"></ul>
+</section>
+
+<style>
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.filtros button{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-weight:700;cursor:pointer;white-space:nowrap}
+.filtros button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.feed{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+.feed li{padding:12px 0;border-bottom:1px solid var(--line);display:grid;gap:5px}
+.feed .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px;color:var(--mut)}
+.feed .meta a{color:var(--ink);font-weight:700;text-decoration:none}
+.feed .tit{font-weight:600;font-size:17px;line-height:1.35;text-decoration:none}
+.feed .tit:hover{text-decoration:underline}
+.tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap;line-height:1.4}
+.tag.chegada{color:var(--red)}
+.tag.saida{color:var(--ink)}
+.tag.negociacao{color:var(--wine);border-style:dashed}
+.tag.punicao{background:var(--red);border-color:var(--red);color:#fff}
+.tag.resumo{color:var(--mut)}
+.vazio{color:var(--mut);padding:14px 0;margin:0}
+</style>
+<section id="mercado" aria-labelledby="t-merc">
+  <h2 id="t-merc">Radar de mercado</h2>
+  <p class="sec-p" id="merc-p">Contratações, vendas e negociações dos clubes punidos, segundo a imprensa.</p>
+  <div class="filtros" role="group" aria-label="Filtrar manchetes"><button type="button" data-t="todos" aria-pressed="true">Tudo</button><button type="button" data-t="chegada" aria-pressed="false">Contratações</button><button type="button" data-t="saida" aria-pressed="false">Saídas</button><button type="button" data-t="negociacao" aria-pressed="false">Negociações</button><button type="button" data-t="punicao" aria-pressed="false">Transfer ban</button></div>
+  <ul class="feed" id="lista-merc"></ul>
+  <details class="mais" id="merc-mais" hidden><summary>Ver mais manchetes</summary><ul class="feed" id="lista-merc2"></ul></details>
 </section>
 
 <style>
@@ -254,6 +288,7 @@ button,select{font:inherit;color:inherit}
       <details open><summary>O que é</summary><p>É a punição que impede o clube de registrar jogadores novos. O clube pode até assinar contrato, mas o reforço não é inscrito e não entra em campo enquanto a punição estiver em vigor.</p></details>
       <details><summary>Quem aplica</summary><p>A FIFA, quando o clube deixa de pagar outro clube ou um jogador em negócios com o exterior e não cumpre a decisão no prazo. No Brasil, a Anresf, agência do fair play financeiro da CBF, e a Câmara Nacional de Resolução de Disputas da CBF também podem bloquear o registro.</p></details>
       <details><summary>Quanto tempo dura</summary><p>Na lista da FIFA aparece “até 3 janelas” ou “até quitar”. Nos dois casos, a punição cai antes se o clube pagar ou fechar acordo com quem está cobrando.</p></details>
+      <details><summary>Clube punido pode contratar?</summary><p>Pode negociar e assinar contrato, mas o jogador novo só é registrado quando todas as punições caírem. Vender e emprestar jogadores continua permitido. Por isso o radar de mercado marca quando um clube punido anuncia reforço.</p></details>
       <details><summary>Por que o mesmo clube aparece várias vezes</summary><p>Cada cobrança vira uma punição separada. Para voltar a registrar jogadores, o clube precisa resolver todas.</p></details>
       <details><summary>Dívida alta é o mesmo que atraso?</summary><p>Não. A dívida do balanço soma o que vence nos próximos anos. Atraso é conta que já venceu e não foi paga. Por isso o site mostra as duas coisas.</p></details>
       <details><summary>De onde vêm os dados</summary><p>Punições da FIFA: lista oficial, conferida pelo robô do site a cada 6 horas. Dívidas, atrasos e punições da Anresf: painel de solvência e decisões da agência, revisados a cada nova publicação. A dívida é a do balanço de 31/12/2025, sem as receitas recebidas antecipadamente.</p></details>
@@ -272,7 +307,7 @@ button,select{font:inherit;color:inherit}
 <footer class="rod"><div class="wrap">
   <div>
     <p><b>Time no Vermelho</b></p>
-    <p>Site independente de torcedor, sem ligação com FIFA, CBF ou Anresf. Os dados são públicos e vêm da <a href="https://knowledge.fifa.com/registration-bans">lista de punições da FIFA</a> e do <a href="https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso/painel-de-solvencia">painel de solvência da Anresf</a>.</p>
+    <p>Site independente de torcedor, sem ligação com FIFA, CBF ou Anresf. Os dados são públicos e vêm da <a href="https://knowledge.fifa.com/registration-bans">lista de punições da FIFA</a>, do <a href="https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso/painel-de-solvencia">painel de solvência da Anresf</a> e de manchetes do Google Notícias, sempre com link para o veículo que publicou.</p>
     <p id="rod-data"></p>
   </div>
   <div>
@@ -289,7 +324,8 @@ const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SITE = 'https://timenovermelho.com.br/';
 const ATR = { a: 'em atraso', p: 'em plano de pagamento', s: 'sem atraso' };
 const REC = { RJ: 'Recuperação judicial', PC: 'Plano de credores' };
-let D = null, IDX = new Map(), serie = 'todos', primeira = true, escolhido = null;
+let D = null, IDX = new Map(), serie = 'todos', tipoMerc = 'todos', primeira = true, escolhido = null;
+const ROT = { chegada: 'Contratação', saida: 'Saída', negociacao: 'Negociação', punicao: 'Transfer ban', resumo: 'Resumo do mercado' };
 
 const fmtData = (iso) => { if (!iso) return ''; const [y, m, d] = String(iso).slice(0, 10).split('-'); return `${d}/${m}/${y}`; };
 const dia = (iso) => { const [y, m, d] = String(iso).slice(0, 10).split('-').map(Number); return new Date(y, m - 1, d); };
@@ -305,7 +341,9 @@ async function carregar() {
   const q = `?t=${Date.now()}`;
   const [fifa, anresf, hist] = await Promise.all(['fifa', 'anresf', 'historico'].map((n) =>
     fetch(`data/${n}.json${q}`, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error(n); return r.json(); })));
-  D = { fifa, anresf, hist };
+  const opcional = (n) => fetch(`data/${n}.json${q}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const [merc, transf] = await Promise.all([opcional('mercado'), opcional('transferencias')]);
+  D = { fifa, anresf, hist, merc: merc || { itens: [] }, transf };
   indexar();
   montar();
 }
@@ -365,6 +403,7 @@ function montar() {
   $('#lista-mira').innerHTML = nm.clubes.map((c) => `<li><b>${esc(c.nome)}</b><p>Dívida com ${esc(c.credores)}${idsAn.has(c.id) ? '. Já está bloqueado pela Anresf' : ''}</p></li>`).join('');
 
   dividas();
+  radar();
 
   const ev = hist.eventos || [];
   const texto = (e) => ({
@@ -404,6 +443,24 @@ function dividas() {
   document.querySelectorAll('.seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === serie)));
 }
 
+const itemMerc = (m, comClube) => `<li>
+    <div class="meta"><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span>${comClube ? `<a href="#${esc(m.id)}">${esc(m.nome)}</a>` : ''}<span>${esc(m.fonte)} · ${fmtData(m.data)}</span></div>
+    <a class="tit" href="${esc(m.link)}" target="_blank" rel="noopener">${esc(m.titulo)}</a></li>`;
+
+function radar() {
+  const mc = D.merc;
+  const todos = mc.itens || [];
+  const lista = todos.filter((m) => tipoMerc === 'todos' || m.tipo === tipoMerc);
+  const n = (mc.clubes || []).length;
+  $('#merc-p').textContent = todos.length
+    ? `Manchetes de contratações, saídas e negociações dos ${n} clubes punidos nos últimos ${mc.janela_dias} dias, cada uma com link para a notícia. O robô procura a cada 6 horas; última busca em ${hora(mc.atualizado_em)}.`
+    : 'O robô procura manchetes de contratações e vendas dos clubes punidos a cada 6 horas. A primeira busca aparece aqui depois da próxima atualização.';
+  $('#lista-merc').innerHTML = lista.slice(0, 12).map((m) => itemMerc(m, true)).join('') || (todos.length ? '<li class="vazio">Nada desse tipo nos últimos dias.</li>' : '');
+  $('#lista-merc2').innerHTML = lista.slice(12, 80).map((m) => itemMerc(m, true)).join('');
+  $('#merc-mais').hidden = lista.length <= 12;
+  document.querySelectorAll('.filtros button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.t === tipoMerc)));
+}
+
 function lerHash() {
   const h = decodeURIComponent(location.hash.slice(1));
   return IDX.has(h) ? h : null;
@@ -433,6 +490,22 @@ function escolher(id) {
     linhas.push(['Dívida', '<p>Fora do painel da Anresf, que só cobre os clubes das Séries A e B.</p>']);
   }
   const proibido = !!(f || an);
+  const noticias = (D.merc.itens || []).filter((m) => m.id === id);
+  if (noticias.length) {
+    const reforco = proibido && noticias.some((m) => m.tipo === 'chegada' && m.sujeito && !m.comissao);
+    linhas.push(['Mercado', `${reforco ? '<p class="alerta"><b>Contratou, mas não pode registrar.</b> Com punição em vigor, reforço novo só é inscrito depois que todas caírem.</p>' : ''}<ul class="mini-feed">${noticias.slice(0, 3).map((m) => `<li><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span> <a href="${esc(m.link)}" target="_blank" rel="noopener">${esc(m.titulo)}</a><small>${esc(m.fonte)} · ${fmtData(m.data)}</small></li>`).join('')}</ul>`]);
+  } else if (proibido && (D.merc.itens || []).length) {
+    linhas.push(['Mercado', `<p>Nenhuma manchete de contratação ou venda nos últimos ${D.merc.janela_dias} dias.</p>`]);
+  }
+  const tr = D.transf;
+  if (tr && tr.itens) {
+    const chegou = tr.itens.filter((t) => t.comprador.id === id);
+    const saiu = tr.itens.filter((t) => t.vendedor.id === id);
+    if (chegou.length || saiu.length) {
+      const li = (t, chegada) => `<li>${esc(t.jogador)} <small>${chegada ? 'Chegou' : 'Saiu'} · ${esc(t.tipo)} · ${chegada ? 'de' : 'para'} ${esc(chegada ? t.vendedor.nome : t.comprador.nome)}</small></li>`;
+      linhas.push(['Janela', `<p>Na janela de ${esc(tr.datas || tr.periodo)}, registrou na CBF ${chegou.length} ${pl(chegou.length, 'chegada', 'chegadas')} e ${saiu.length} ${pl(saiu.length, 'saída', 'saídas')}.</p><details class="janela"><summary>Ver nomes</summary><ul class="mini-feed">${chegou.map((t) => li(t, true)).join('')}${saiu.map((t) => li(t, false)).join('')}</ul></details><p class="miudo">Lista oficial da Anresf, sem valores.</p>`]);
+    }
+  }
   const selo = proibido ? '<span class="selo">Proibido de registrar</span>' : mi ? '<span class="selo mira">Na mira</span>' : '<span class="selo ok">Sem punição</span>';
   const partes = [];
   if (f) partes.push(`${f.punicoes} ${pl(f.punicoes, 'punição', 'punições')} da FIFA em vigor`);
@@ -452,6 +525,7 @@ function escolher(id) {
 $('#time').addEventListener('change', (e) => { escolher(e.target.value); try { history.replaceState(null, '', `#${e.target.value}`); } catch (er) { location.hash = e.target.value; } });
 window.addEventListener('hashchange', () => { const id = lerHash(); if (id) { escolher(id); $('#meu-time').scrollIntoView({ behavior: reduz ? 'auto' : 'smooth', block: 'start' }); } });
 document.querySelectorAll('.seg button').forEach((b) => b.addEventListener('click', () => { serie = b.dataset.s; if (D) dividas(); }));
+document.querySelectorAll('.filtros button').forEach((b) => b.addEventListener('click', () => { tipoMerc = b.dataset.t; if (D) radar(); }));
 
 const botao = $('#atualizar'), rotulo = $('#atualizar-t');
 botao.addEventListener('click', async () => {
