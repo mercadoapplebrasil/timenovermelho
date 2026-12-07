@@ -26,11 +26,11 @@ const BUSCA = {
   corinthians: ['"Corinthians"', /corinthians|timao/],
   amazonas: ['"Amazonas FC" OR "Amazonas" futebol', /amazonas/],
   santos: ['"Santos" futebol', /\bsantos\b|\bpeixe\b/],
-  gremio: ['"Grêmio"', /gremio/],
+  gremio: ['"Grêmio"', /gremio(?! (prudente|novorizontino|barueri|anapolis|osasco|maringa|sao carlense|esportivo|desportivo))/],
   internacional: ['"Internacional" OR "Inter" Colorado', /internacional|\binter\b|colorado/],
   fortaleza: ['"Fortaleza" futebol', /fortaleza|leao do pici/],
   sport: ['"Sport" Recife', /\bsport\b/],
-  'flamengo-se': ['"Flamengo de Sergipe" OR "Flamengo-SE"', /flamengo[- ]se\b|flamengo de sergipe/],
+  'flamengo-se': ['"Flamengo de Sergipe" OR "Flamengo-SE"', /flamengo-se\b|flamengo de sergipe|flamengo \(se\)/],
   'atletico-go': ['"Atlético-GO" OR "Atlético Goianiense"', /atletico[- ]go\b|atletico goianiense|dragao/],
   retro: ['"Retrô" futebol', /\bretro\b/],
   figueirense: ['"Figueirense"', /figueirense|figueira/],
@@ -88,7 +88,7 @@ export function lerRss(xml) {
 }
 
 // Diz se a manchete é de contratação, venda, negociação, resumo do mercado ou da punição em si.
-const EXCLUI = /patrocin|dirigente|diretor|presidente|eleic|orcament|tiqueteira|estadio|\bct\b|camisa|uniforme|torcedor|ingresso|bilheteria|naming|\bsaf\b|investidor|ferramenta|aplicativo|parceria|loja/;
+const EXCLUI = /patrocin|dirigente|diretor|presidente|eleic|orcament|tiqueteira|estadio|\bct\b|camisa|uniforme|torcedor|ingresso|bilheteria|naming|\bsaf\b|investidor|ferramenta|aplicativo|parceria|loja|\bceo\b|executivo|gerente|cargo|\bvice\b/;
 const COMISSAO = /tecnico|treinador|auxiliar|preparador|comissao tecnica/;
 export function classificar(titulo) {
   const s = norm(titulo);
@@ -154,7 +154,7 @@ export function filtrar(clube, itens, limite) {
     let tipo = cls.tipo;
     let sujeito = mNome.index < cls.pos || /reforco d[oa]s? $/.test(n.slice(cls.pos, mNome.index));
     // "Vasco acerta com Carlos Vinicius, do Grêmio": para o Grêmio é uma saída (e o contrário com "vende ... para")
-    const destino = /\b(ao|aos|para|para o|para a|pro|pra)\s*$/.test(antes);
+    const destino = /\b(ao|aos|para|para o|para a|pro|pra)\s*$/.test(antes) && !/junto (ao|a)\s*$/.test(antes);
     if (!sujeito && tipo === 'chegada') { if (destino) sujeito = true; else tipo = 'saida'; }
     else if (!sujeito && tipo === 'saida' && destino) { tipo = 'chegada'; sujeito = true; }
     saida.push({ id: clube.id, nome: clube.nome, data, titulo, fonte: it.fonte || '', link: String(it.link || '').replace(/\?oc=5$/, ''), tipo, sujeito, comissao: COMISSAO.test(n) });
@@ -176,13 +176,18 @@ async function radar() {
     const busca = BUSCA[c.id];
     const q = busca ? busca[0] : `"${c.nome}" futebol`;
     try {
-      const brutos = local ? (local[c.id] || []) : await baixarFeed(q);
+      let brutos;
+      if (local) brutos = local[c.id] || [];
+      else {
+        try { brutos = await baixarFeed(q); }
+        catch (e1) { await new Promise((ok) => setTimeout(ok, 5000)); brutos = await baixarFeed(q); }
+      }
       itens.push(...filtrar(c, brutos, limite));
     } catch (e) {
       falhas += 1;
       console.error(`  ${c.nome}: ${e.message}`);
     }
-    if (!local) await new Promise((ok) => setTimeout(ok, 1200));
+    if (!local) await new Promise((ok) => setTimeout(ok, 2000));
   }
   if (falhas === clubes.length) throw new Error('Nenhuma busca no Google Notícias funcionou; mantive o radar anterior.');
   itens.sort((a, b) => b.data.localeCompare(a.data) || a.nome.localeCompare(b.nome));
