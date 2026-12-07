@@ -1,0 +1,905 @@
+{
+  "fonte": "Anresf, Monitoramento das Transferências",
+  "fonte_url": "https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso",
+  "periodo": "1º Período (2026)",
+  "datas": "5 de janeiro a 3 de março de 2026",
+  "atualizado_em": "2026-12-07T19:45:18-03:00",
+  "itens": [
+    {
+      "jogador": "Victor Gabriel da Conceição Ribeiro",
+      "tipo": "Empréstimo para Transferência",
+      "vendedor": {
+        "id": "sport",
+        "nome": "Sport",
+        "cbf": "Sport - PE"
+      },
+      "comprador": {
+        "id": "internacional",
+        "nome": "Internacional",
+        "cbf": "Internacional - RS"
+      }
+    },
+    {
+      "jogador": "Robert dos Santos Conceicao",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "atletico-mg",
+        "nome": "Atlético-MG",
+        "cbf": "Atlético Mineiro Saf - MG"
+      },
+      "comprador": {
+        "id": "chapecoense",
+        "nome": "Chapecoense",
+        "cbf": "Chapecoense - SC"
+      }
+    },
+    {
+      "jogador": "Bruno de Lara Fuchs",
+      "tipo": "Empréstimo para Transferência",
+      "vendedor": {
+        "id": "atletico-mg",
+        "nome": "Atlético-MG",
+        "cbf": "Atlético Mineiro Saf - MG"
+      },
+      "comprador": {
+        "id": "palmeiras",
+        "nome": "Palmeiras",
+        "cbf": "Palmeiras - SP"
+      }
+    },
+    {
+      "jogador": "Willian Estefani Machado",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "ceara",
+        "nome": "Ceará",
+        "cbf": "Ceará - CE"
+      },
+      "comprador": {
+        "id": "mirassol",
+        "nome": "Mirassol",
+        "cbf": "Mirassol - SP"
+      }
+    },
+    {
+      "jogador": "Alix Vinicius de Souza Sampaio",
+      "tipo": "Empréstimo para Transferência",
+      "vendedor": {
+        "id": "atletico-go",
+        "nome": "Atlético-GO",
+        "cbf": "Atlético - GO"
+      },
+      "comprador": {
+        "id": "rb-bragantino",
+        "nome": "RB Bragantino",
+        "cbf": "Red Bull Bragantino - SP"
+      }
+    },
+    {
+      "jogador": "Denilson Alves Borges",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "cuiaba",
+        "nome": "Cuiabá",
+        "cbf": "Cuiabá Saf - MT"
+      },
+      "comprador": {
+        "id": "mirassol",
+        "nome": "Mirassol",
+        "cbf": "Mirassol - SP"
+      }
+    },
+    {
+      "jogador": "Jemmes Bruno Ribeiro da Silva",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "mirassol",
+        "nome": "Mirassol",
+        "cbf": "Mirassol - SP"
+      },
+      "comprador": {
+        "id": "fluminense",
+        "nome": "Fluminense",
+        "cbf": "Fluminense - RJ"
+      }
+    },
+    {
+      "jogador": "Jose Aldo Soares de Oliveira Filho",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "ituano",
+        "nome": "Ituano",
+        "cbf": "Ituano - SP"
+      },
+      "comprador": {
+        "id": "mirassol",
+        "nome": "Mirassol",
+        "cbf": "Mirassol - SP"
+      }
+    },
+    {
+      "jogador": "Wellington Gonzaga de Assis Filho",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "ac-paranavai-pr",
+        "nome": "Ac Paranavaí-PR",
+        "cbf": "Ac Paranavaí - PR"
+      },
+      "comprador": {
+        "id": "sao-bernardo",
+        "nome": "São Bernardo",
+        "cbf": "Sao Bernardo Fc - SP"
+      }
+    },
+    {
+      "jogador": "Rai dos Reis Ramos",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "novorizontino",
+        "nome": "Novorizontino",
+        "cbf": "Gremio Novorizontino - Saf - SP"
+      },
+      "comprador": {
+        "id": "juventude",
+        "nome": "Juventude",
+        "cbf": "Juventude - RS"
+      }
+    },
+    {
+      "jogador": "Marlon Rodrigues Freitas",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "botafogo",
+        "nome": "Botafogo",
+        "cbf": "Botafogo - RJ"
+      },
+      "comprador": {
+        "id": "palmeiras",
+        "nome": "Palmeiras",
+        "cbf": "Palmeiras - SP"
+      }
+    },
+    {
+      "jogador": "Jose Ivaldo Almeida Silva",
+      "tipo": "Empréstimo para Transferência",
+      "vendedor": {
+        "id": "cruzeiro",
+        "nome": "Cruzeiro",
+        "cbf": "Cruzeiro Saf - MG"
+      },
+      "comprador": {
+        "id": "santos",
+        "nome": "Santos",
+        "cbf": "Santos - SP"
+      }
+    },
+    {
+      "jogador": "Jonas Gabriel da Silva Nunes",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "botafogo-sp",
+        "nome": "Botafogo-SP",
+        "cbf": "Botafogo - SP"
+      },
+      "comprador": {
+        "id": "nautico",
+        "nome": "Náutico",
+        "cbf": "Náutico - PE"
+      }
+    },
+    {
+      "jogador": "Marlon Rodrigues Xavier",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "cruzeiro",
+        "nome": "Cruzeiro",
+        "cbf": "Cruzeiro Saf - MG"
+      },
+      "comprador": {
+        "id": "gremio",
+        "nome": "Grêmio",
+        "cbf": "Grêmio - RS"
+      }
+    },
+    {
+      "jogador": "Paulo Roberto da Silva Junior",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "america-mg",
+        "nome": "América-MG",
+        "cbf": "America Saf - MG"
+      },
+      "comprador": {
+        "id": "rb-bragantino",
+        "nome": "RB Bragantino",
+        "cbf": "Red Bull Bragantino - SP"
+      }
+    },
+    {
+      "jogador": "Ronaldo de Oliveira Strada",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "atletico-go",
+        "nome": "Atlético-GO",
+        "cbf": "Atlético - GO"
+      },
+      "comprador": {
+        "id": "bahia",
+        "nome": "Bahia",
+        "cbf": "Bahia - BA"
+      }
+    },
+    {
+      "jogador": "Camilo Reijers de Oliveira",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "gremio",
+        "nome": "Grêmio",
+        "cbf": "Grêmio - RS"
+      },
+      "comprador": {
+        "id": "chapecoense",
+        "nome": "Chapecoense",
+        "cbf": "Chapecoense - SC"
+      }
+    },
+    {
+      "jogador": "Gebson Gomes dos Santos",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "maringa-futebol-clube-pr",
+        "nome": "Maringa Futebol Clube-PR",
+        "cbf": "Maringa Futebol Clube S.a.f. - PR"
+      },
+      "comprador": {
+        "id": "atletico-go",
+        "nome": "Atlético-GO",
+        "cbf": "Atlético - GO"
+      }
+    },
+    {
+      "jogador": "Vinicius Nelson de Souza Zanocelo",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "santos",
+        "nome": "Santos",
+        "cbf": "Santos - SP"
+      },
+      "comprador": {
+        "id": "ceara",
+        "nome": "Ceará",
+        "cbf": "Ceará - CE"
+      }
+    },
+    {
+      "jogador": "Bruno Mateus do Nascimento Aparecido",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "novorizontino",
+        "nome": "Novorizontino",
+        "cbf": "Gremio Novorizontino - Saf - SP"
+      },
+      "comprador": {
+        "id": "rb-bragantino",
+        "nome": "RB Bragantino",
+        "cbf": "Red Bull Bragantino - SP"
+      }
+    },
+    {
+      "jogador": "Guilherme Antonio Arana Lopes",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "atletico-mg",
+        "nome": "Atlético-MG",
+        "cbf": "Atlético Mineiro Saf - MG"
+      },
+      "comprador": {
+        "id": "fluminense",
+        "nome": "Fluminense",
+        "cbf": "Fluminense - RJ"
+      }
+    },
+    {
+      "jogador": "Fernando Augusto Pereira Bueno Junior",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "athletico-pr",
+        "nome": "Athletico-PR",
+        "cbf": "Athletico Paranaense - PR"
+      },
+      "comprador": {
+        "id": "ceara",
+        "nome": "Ceará",
+        "cbf": "Ceará - CE"
+      }
+    },
+    {
+      "jogador": "Vitor Eduardo da Silva Matos",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "internacional",
+        "nome": "Internacional",
+        "cbf": "Internacional - RS"
+      },
+      "comprador": {
+        "id": "flamengo",
+        "nome": "Flamengo",
+        "cbf": "Flamengo - RJ"
+      }
+    },
+    {
+      "jogador": "Mateus da Silva Duarte",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "cuiaba",
+        "nome": "Cuiabá",
+        "cbf": "Cuiabá Saf - MT"
+      },
+      "comprador": {
+        "id": "vitoria",
+        "nome": "Vitória",
+        "cbf": "Vitória - BA"
+      }
+    },
+    {
+      "jogador": "Igor Marques Paciencia Cardoso",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "juventude",
+        "nome": "Juventude",
+        "cbf": "Juventude - RS"
+      },
+      "comprador": {
+        "id": "mirassol",
+        "nome": "Mirassol",
+        "cbf": "Mirassol - SP"
+      }
+    },
+    {
+      "jogador": "Hedhe Halls Rocha da Silva",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "vila-nova",
+        "nome": "Vila Nova",
+        "cbf": "Vila Nova - GO"
+      },
+      "comprador": {
+        "id": "sport",
+        "nome": "Sport",
+        "cbf": "Sport - PE"
+      }
+    },
+    {
+      "jogador": "Breno Henrique Vasconcelos Lopes",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "fortaleza",
+        "nome": "Fortaleza",
+        "cbf": "Fortaleza Ec Saf - CE"
+      },
+      "comprador": {
+        "id": "coritiba",
+        "nome": "Coritiba",
+        "cbf": "Coritiba S.a.f. - PR"
+      }
+    },
+    {
+      "jogador": "Victor Hugo Gomes Silva",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "flamengo",
+        "nome": "Flamengo",
+        "cbf": "Flamengo - RJ"
+      },
+      "comprador": {
+        "id": "atletico-mg",
+        "nome": "Atlético-MG",
+        "cbf": "Atlético Mineiro Saf - MG"
+      }
+    },
+    {
+      "jogador": "Erick de Arruda Serafim",
+      "tipo": "Empréstimo para Transferência",
+      "vendedor": {
+        "id": "sao-paulo",
+        "nome": "São Paulo",
+        "cbf": "São Paulo - SP"
+      },
+      "comprador": {
+        "id": "vitoria",
+        "nome": "Vitória",
+        "cbf": "Vitória - BA"
+      }
+    },
+    {
+      "jogador": "Gustavo Nonato Santana",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "santos",
+        "nome": "Santos",
+        "cbf": "Santos - SP"
+      },
+      "comprador": {
+        "id": "fluminense",
+        "nome": "Fluminense",
+        "cbf": "Fluminense - RJ"
+      }
+    },
+    {
+      "jogador": "Gabriel Baralhas dos Santos",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "atletico-go",
+        "nome": "Atlético-GO",
+        "cbf": "Atlético - GO"
+      },
+      "comprador": {
+        "id": "vitoria",
+        "nome": "Vitória",
+        "cbf": "Vitória - BA"
+      }
+    },
+    {
+      "jogador": "Vitor Teixeira Santos",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "barra-futebol-clube-sc",
+        "nome": "Barra Futebol Clube-SC",
+        "cbf": "Barra Futebol Clube - SC"
+      },
+      "comprador": {
+        "id": "rb-bragantino",
+        "nome": "RB Bragantino",
+        "cbf": "Red Bull Bragantino - SP"
+      }
+    },
+    {
+      "jogador": "Guilherme de Almeida Mansano",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "sfera-futebol-clube-sp",
+        "nome": "Sfera Futebol Clube-SP",
+        "cbf": "Sfera Futebol Clube SAF - SP"
+      },
+      "comprador": {
+        "id": "cuiaba",
+        "nome": "Cuiabá",
+        "cbf": "Cuiabá Saf - MT"
+      }
+    },
+    {
+      "jogador": "Jefferson David Savarino Quintero",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "botafogo",
+        "nome": "Botafogo",
+        "cbf": "Botafogo - RJ"
+      },
+      "comprador": {
+        "id": "fluminense",
+        "nome": "Fluminense",
+        "cbf": "Fluminense - RJ"
+      }
+    },
+    {
+      "jogador": "Luan Ribeiro Amparo",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "gremio-desportivo-prudente-sp",
+        "nome": "Grêmio Desportivo Prudente-SP",
+        "cbf": "Grêmio Desportivo Prudente - SP"
+      },
+      "comprador": {
+        "id": "palmeiras",
+        "nome": "Palmeiras",
+        "cbf": "Palmeiras - SP"
+      }
+    },
+    {
+      "jogador": "Claudio Henrique de Jesus Passos",
+      "tipo": "Empréstimo para Transferência",
+      "vendedor": {
+        "id": "desportivo-brasil-participacoes-ltda-sp",
+        "nome": "Desportivo Brasil Participacoes Ltda-SP",
+        "cbf": "Desportivo Brasil Participacoes Ltda - SP"
+      },
+      "comprador": {
+        "id": "athletico-pr",
+        "nome": "Athletico-PR",
+        "cbf": "Athletico Paranaense - PR"
+      }
+    },
+    {
+      "jogador": "Gabriel da Silva Santos",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "ibrachina-sp",
+        "nome": "Ibrachina-SP",
+        "cbf": "Ibrachina FC - SP"
+      },
+      "comprador": {
+        "id": "palmeiras",
+        "nome": "Palmeiras",
+        "cbf": "Palmeiras - SP"
+      }
+    },
+    {
+      "jogador": "Max Alves da Silva",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "cuiaba",
+        "nome": "Cuiabá",
+        "cbf": "Cuiabá Saf - MT"
+      },
+      "comprador": {
+        "id": "sport",
+        "nome": "Sport",
+        "cbf": "Sport - PE"
+      }
+    },
+    {
+      "jogador": "Jose Herrera Ares",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "fortaleza",
+        "nome": "Fortaleza",
+        "cbf": "Fortaleza Ec Saf - CE"
+      },
+      "comprador": {
+        "id": "rb-bragantino",
+        "nome": "RB Bragantino",
+        "cbf": "Red Bull Bragantino - SP"
+      }
+    },
+    {
+      "jogador": "Raykkonen Pereira Soares",
+      "tipo": "Empréstimo para Transferência",
+      "vendedor": {
+        "id": "goias",
+        "nome": "Goiás",
+        "cbf": "Goiás - GO"
+      },
+      "comprador": {
+        "id": "internacional",
+        "nome": "Internacional",
+        "cbf": "Internacional - RS"
+      }
+    },
+    {
+      "jogador": "Rodrigo Huendra Almeida Mendonça",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "sao-paulo",
+        "nome": "São Paulo",
+        "cbf": "São Paulo - SP"
+      },
+      "comprador": {
+        "id": "rb-bragantino",
+        "nome": "RB Bragantino",
+        "cbf": "Red Bull Bragantino - SP"
+      }
+    },
+    {
+      "jogador": "Djhordney Ferreira",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "novorizontino",
+        "nome": "Novorizontino",
+        "cbf": "Gremio Novorizontino - Saf - SP"
+      },
+      "comprador": {
+        "id": "sao-paulo",
+        "nome": "São Paulo",
+        "cbf": "São Paulo - SP"
+      }
+    },
+    {
+      "jogador": "Gustavo Rodrigues Nunes",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "mirassol",
+        "nome": "Mirassol",
+        "cbf": "Mirassol - SP"
+      },
+      "comprador": {
+        "id": "flamengo",
+        "nome": "Flamengo",
+        "cbf": "Flamengo - RJ"
+      }
+    },
+    {
+      "jogador": "Josmar Silva Miranda",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "avai",
+        "nome": "Avaí",
+        "cbf": "Avaí - SC"
+      },
+      "comprador": {
+        "id": "flamengo",
+        "nome": "Flamengo",
+        "cbf": "Flamengo - RJ"
+      }
+    },
+    {
+      "jogador": "Gabriel dos Santos Queiroz",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "serrano-rj",
+        "nome": "Serrano-RJ",
+        "cbf": "Serrano - RJ"
+      },
+      "comprador": {
+        "id": "athletic-club",
+        "nome": "Athletic Club",
+        "cbf": "Athletic Saf - MG"
+      }
+    },
+    {
+      "jogador": "Ronielson da Silva Barbosa",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "atletico-mg",
+        "nome": "Atlético-MG",
+        "cbf": "Atlético Mineiro Saf - MG"
+      },
+      "comprador": {
+        "id": "santos",
+        "nome": "Santos",
+        "cbf": "Santos - SP"
+      }
+    },
+    {
+      "jogador": "Mauricio Garcez de Jesus",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "avai",
+        "nome": "Avaí",
+        "cbf": "Avaí - SC"
+      },
+      "comprador": {
+        "id": "chapecoense",
+        "nome": "Chapecoense",
+        "cbf": "Chapecoense - SC"
+      }
+    },
+    {
+      "jogador": "Paulo Ricardo de Souza Babilonia",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "vasco",
+        "nome": "Vasco",
+        "cbf": "Vasco da Gama S.a.f. - RJ"
+      },
+      "comprador": {
+        "id": "fortaleza",
+        "nome": "Fortaleza",
+        "cbf": "Fortaleza Ec Saf - CE"
+      }
+    },
+    {
+      "jogador": "Riquelme Felipe da Silva de Oliveira",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "sport",
+        "nome": "Sport",
+        "cbf": "Sport - PE"
+      },
+      "comprador": {
+        "id": "botafogo",
+        "nome": "Botafogo",
+        "cbf": "Botafogo - RJ"
+      }
+    },
+    {
+      "jogador": "Everaldo Stum",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "fluminense",
+        "nome": "Fluminense",
+        "cbf": "Fluminense - RJ"
+      },
+      "comprador": {
+        "id": "bahia",
+        "nome": "Bahia",
+        "cbf": "Bahia - BA"
+      }
+    },
+    {
+      "jogador": "Matheus Pereira da Silva",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "fortaleza",
+        "nome": "Fortaleza",
+        "cbf": "Fortaleza Ec Saf - CE"
+      },
+      "comprador": {
+        "id": "corinthians",
+        "nome": "Corinthians",
+        "cbf": "Corinthians - SP"
+      }
+    },
+    {
+      "jogador": "Raimundo Ykaro Santos Silva",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "vila-nova",
+        "nome": "Vila Nova",
+        "cbf": "Vila Nova - GO"
+      },
+      "comprador": {
+        "id": "flamengo",
+        "nome": "Flamengo",
+        "cbf": "Flamengo - RJ"
+      }
+    },
+    {
+      "jogador": "Moises Vieira da Veiga",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "fortaleza",
+        "nome": "Fortaleza",
+        "cbf": "Fortaleza Ec Saf - CE"
+      },
+      "comprador": {
+        "id": "santos",
+        "nome": "Santos",
+        "cbf": "Santos - SP"
+      }
+    },
+    {
+      "jogador": "Luiz Fernando Moraes dos Santos",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "athletico-pr",
+        "nome": "Athletico-PR",
+        "cbf": "Athletico Paranaense - PR"
+      },
+      "comprador": {
+        "id": "fortaleza",
+        "nome": "Fortaleza",
+        "cbf": "Fortaleza Ec Saf - CE"
+      }
+    },
+    {
+      "jogador": "Heitor Gabrielli Vitoria",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "vila-nova",
+        "nome": "Vila Nova",
+        "cbf": "Vila Nova - GO"
+      },
+      "comprador": {
+        "id": "flamengo",
+        "nome": "Flamengo",
+        "cbf": "Flamengo - RJ"
+      }
+    },
+    {
+      "jogador": "Cauly Oliveira Souza",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "bahia",
+        "nome": "Bahia",
+        "cbf": "Bahia - BA"
+      },
+      "comprador": {
+        "id": "sao-paulo",
+        "nome": "São Paulo",
+        "cbf": "São Paulo - SP"
+      }
+    },
+    {
+      "jogador": "Breno de Moraes Souza",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "america-rj",
+        "nome": "América-RJ",
+        "cbf": "América - RJ"
+      },
+      "comprador": {
+        "id": "rb-bragantino",
+        "nome": "RB Bragantino",
+        "cbf": "Red Bull Bragantino - SP"
+      }
+    },
+    {
+      "jogador": "Eduardo da Silva Albuquerque",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "vitoria",
+        "nome": "Vitória",
+        "cbf": "Vitória - BA"
+      },
+      "comprador": {
+        "id": "sao-bernardo",
+        "nome": "São Bernardo",
+        "cbf": "Sao Bernardo Fc - SP"
+      }
+    },
+    {
+      "jogador": "Vinícius Peixoto Trindade da Silva",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "sao-bernardo",
+        "nome": "São Bernardo",
+        "cbf": "Ec São Bernardo Saf - SP"
+      },
+      "comprador": {
+        "id": "cuiaba",
+        "nome": "Cuiabá",
+        "cbf": "Cuiabá Saf - MT"
+      }
+    },
+    {
+      "jogador": "Guilherme Leandro Costa",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "novorizontino",
+        "nome": "Novorizontino",
+        "cbf": "Gremio Novorizontino - Saf - SP"
+      },
+      "comprador": {
+        "id": "rb-bragantino",
+        "nome": "RB Bragantino",
+        "cbf": "Red Bull Bragantino - SP"
+      }
+    },
+    {
+      "jogador": "Anthonny Aparecido Vanique do Nascimento Gomes",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "ibrachina-sp",
+        "nome": "Ibrachina-SP",
+        "cbf": "Ibrachina FC - SP"
+      },
+      "comprador": {
+        "id": "sao-paulo",
+        "nome": "São Paulo",
+        "cbf": "São Paulo - SP"
+      }
+    },
+    {
+      "jogador": "Gabriel Appelt Pires",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "portuguesa",
+        "nome": "Portuguesa",
+        "cbf": "Portuguesa Saf - SP"
+      },
+      "comprador": {
+        "id": "mirassol",
+        "nome": "Mirassol",
+        "cbf": "Mirassol - SP"
+      }
+    },
+    {
+      "jogador": "Wanderson Junior de Souza Vaz",
+      "tipo": "Transferência",
+      "vendedor": {
+        "id": "flamengo",
+        "nome": "Flamengo",
+        "cbf": "Flamengo - RJ"
+      },
+      "comprador": {
+        "id": "atletico-mg",
+        "nome": "Atlético-MG",
+        "cbf": "Atlético Mineiro Saf - MG"
+      }
+    },
+    {
+      "jogador": "Paulo Henrique Silva Ribeiro",
+      "tipo": "Empréstimo",
+      "vendedor": {
+        "id": "primavera-sp",
+        "nome": "Primavera-SP",
+        "cbf": "Primavera Saf - SP"
+      },
+      "comprador": {
+        "id": "fortaleza",
+        "nome": "Fortaleza",
+        "cbf": "Fortaleza Ec Saf - CE"
+      }
+    }
+  ]
+}

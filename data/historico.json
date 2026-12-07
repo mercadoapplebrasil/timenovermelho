@@ -7,6 +7,15 @@
       "id": "amazonas",
       "nome": "Amazonas",
       "uf": "AM",
+      "qtd": 1,
+      "origem": "robo"
+    },
+    {
+      "data": "2026-12-07",
+      "tipo": "nova",
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "uf": "AM",
       "qtd": 2,
       "origem": "inicio-fifa"
     },

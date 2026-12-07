@@ -1,11 +1,66 @@
 {
   "fonte": "FIFA Registration Ban List",
   "fonte_url": "https://knowledge.fifa.com/registration-bans",
-  "verificado_em": "2026-12-07T18:30:00-03:00",
-  "mudou_em": "2026-12-07T18:30:00-03:00",
-  "total_mundo": 1428,
-  "total_brasil": 38,
+  "verificado_em": "2026-12-07T19:44:53-03:00",
+  "mudou_em": "2026-12-07T19:44:53-03:00",
+  "total_mundo": 1431,
+  "total_brasil": 39,
   "clubes": [
+    {
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "uf": "AM",
+      "nome_fifa": "Amazonas Saf - AM",
+      "nome_local": "Amazonas Fc - Sociedade Anonima de Futebol",
+      "nota": "",
+      "punicoes": 8,
+      "ate_quitar": 8,
+      "feminino": 0,
+      "desde": "2026-10-02",
+      "ultima": "2026-12-07",
+      "lista": [
+        {
+          "inicio": "2026-12-07",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-12-07",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-12-07",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-12-04",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-11-02",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-11-02",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-10-20",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-10-02",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        }
+      ]
+    },
     {
       "id": "corinthians",
       "nome": "Corinthians",
@@ -57,56 +112,6 @@
         {
           "inicio": "2026-05-21",
           "periodos": "3",
-          "publico": "Masculino"
-        }
-      ]
-    },
-    {
-      "id": "amazonas",
-      "nome": "Amazonas",
-      "uf": "AM",
-      "nome_fifa": "Amazonas Saf - AM",
-      "nome_local": "Amazonas Fc - Sociedade Anonima de Futebol",
-      "nota": "",
-      "punicoes": 7,
-      "ate_quitar": 7,
-      "feminino": 0,
-      "desde": "2026-10-02",
-      "ultima": "2026-12-07",
-      "lista": [
-        {
-          "inicio": "2026-12-07",
-          "periodos": "ate-quitar",
-          "publico": "Masculino"
-        },
-        {
-          "inicio": "2026-12-07",
-          "periodos": "ate-quitar",
-          "publico": "Masculino"
-        },
-        {
-          "inicio": "2026-12-04",
-          "periodos": "ate-quitar",
-          "publico": "Masculino"
-        },
-        {
-          "inicio": "2026-11-02",
-          "periodos": "ate-quitar",
-          "publico": "Masculino"
-        },
-        {
-          "inicio": "2026-11-02",
-          "periodos": "ate-quitar",
-          "publico": "Masculino"
-        },
-        {
-          "inicio": "2026-10-20",
-          "periodos": "ate-quitar",
-          "publico": "Masculino"
-        },
-        {
-          "inicio": "2026-10-02",
-          "periodos": "ate-quitar",
           "publico": "Masculino"
         }
       ]
