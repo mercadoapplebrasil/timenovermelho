@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-07T19:46:42-03:00",
+  "atualizado_em": "2026-12-07T19:48:11-03:00",
   "clubes": [
     "amazonas",
     "corinthians",
@@ -20,6 +20,28 @@
     "ceara"
   ],
   "itens": [
+    {
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "data": "2026-12-07",
+      "titulo": "Amazonas sofre novo transfer ban da Fifa e chega a sete punições",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdXl0SGY0dVlUeVdRanVVWnZsekt1dEtGMlp2cTM4UkEtNm9rdkIta2xBZXBLclRrMlhiUGZNdlk2WlFIY2JtalFYMmtmaUpEWE5FVHZBTTFZa1B0X19Ram9TWUFLSXdBMTMtRjQzQUt6N0JNS1Mxcmh1aFVneUo4LXY2ckkxcGJ2WHgySjZUY1k4UDNmS09VcnlEWXhtQm1GRmVtQmNjNm5kTG1zZFp0b2JMaVB4LUgtdlpHUGhRVk9Edl9GMllaeDZjZENmeWRoS1Z5SkotWdIB5gFBVV95cUxOT01oZ3p0QTZQRExHLU1HVHdobEZzT1FlendlSUczdzgyd1Rqa3Z3aXM0X0lZQUNGU0pyUHk3Z01TbFpTVWt0Y1VsZGRCWWJTMDlMc2pjSVBsZjgtaGtaTGI5Ri1aZGdQTU9HWFVzSDBoQVpiQnAzbXlsQ0hzTmw0b2JHYk5yTzZ6N0xpNTZWMFAwYmVRU1NUU1FycE5qUWQteWgwdTFGYVg5SVhQVHpiYmlSb3hGT1B5Wi1kRWJjN3dISmc2WmZ1aDA5c0RlNUtmckJsNWJIcmNtZDFKdEt1bFIwVjJldw",
+      "tipo": "punicao",
+      "sujeito": true,
+      "comissao": false
+    },
+    {
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "data": "2026-12-07",
+      "titulo": "Amazonas perde Marcão para 2027; goleiro acerta com América-MG após rescindir contrato",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVk01VkhNbmJtQ3FYYVRtN2RTNlZDaTJ3R2FOUVBGVFFsMVhvdmZsU3RVRi1mdjdKRUdIem1BcS1haXZzdVBnai1TWFdrelZjSjdTRVVWejdHNzJGRFotNEFLdDZoSVZKQUh1UHpuUUJaUl82YVp2NW9JakFadTRJaGp2al9HNjZLOW92N2JLb0l3cWYxN3JXekpValRHOThfX1J4VklpZjVZLVo2MDJFQUJ2dmdZcFRlbU4tbU9FckNVZ2FpcjI4TkRWaXkwaXpqVVNBamxjeUVVb2lCb0hTUktrOTZaS0hISmtkRHA5T1J2d9IBgAJBVV95cUxQTzE4QlZCbUZ3NlV1eFBkeEttWW56d1NNN05udkhpTnZuTER5dmpRWHJ0VDNkbnZSWk1ZVkw2a2F5dFNfVzVyb2hReXg0UVRmckRaVXB5VUdGNUNSNnpVeHF3d1dqX0xWdVlYUWdzdHpOekhDT2E2c2lZbGlHMXdNbExxLVY2dlVsUDUycGJJS2FUVGRoRWloYWRjSDRZV0tMblBzTGRaMVhXQ1pwWEtGNU9ocFRfQW9oN1V3TzAwQ1NXVlhQNEV4RmNyUW11UjVSakdSRjBjUDVtdTI4SnAwMGluUWFzUW5mRGZvbUp3SHZQMnVuVHZleTB6bVVjNHFw",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false
+    },
     {
       "id": "atletico-go",
       "nome": "Atlético-GO",
@@ -310,17 +332,6 @@
       "id": "corinthians",
       "nome": "Corinthians",
       "data": "2026-12-06",
-      "titulo": "Últimas do Corinthians: outro vice no feminino, possível prejuízo milionário e proposta por volante",
-      "fonte": "Meu Timão",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV1dkdWNTS2FldXdLRzU0NU5NTG1PZnA3MUhUTGxnY2JsMUh3VHlVZGdvaGxRMHlkNWEzOXA4a3VPVUY1VTBHRUltYTRHVEoxOWpvMUdaNDFxM2Z4MnRWQm1mcjVQVzNGeVZobUJYTXdRVy1mQnpEVEFnOHFfaExSbGFnUEFqQktlak85WlhsWjNnU2RJWkMtR1IxMmRNcHdDakQ1MHJHcVhJdjdHWWNIUTZ4eVBaeHB3ZVNZREJUaTlWQzUtYU1sMkxnWEE4akJuMnpBU1NxYlRZZ3NGbmFGNkR3cUpDUFVxdmdlbg",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false
-    },
-    {
-      "id": "corinthians",
-      "nome": "Corinthians",
-      "data": "2026-12-06",
       "titulo": "Meia do Corinthians abre mão de quantia para selar venda de R$ 93 milhões",
       "fonte": "Portal ABC do ABC",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtM3REazBXd3llUXZjQVJPMC1BdjVUSlZTbm5JT0s3U0ZCUXB3UUwwWlo5akJmYjRxVFFZMW1HeTZteGV2OGpwRHpia2g1UWpRcVFQN291SzhGMUV2cEdreThsX1VtNWdYZ0lxZlFGNnJQWDFvTEdB",
@@ -428,24 +439,13 @@
       "comissao": false
     },
     {
-      "id": "flamengo-se",
-      "nome": "Flamengo-SE",
+      "id": "corinthians",
+      "nome": "Corinthians",
       "data": "2026-12-05",
-      "titulo": "Flamengo se aproxima de acerto com novo treinador para 2027 após saída de Leonardo Jardim",
-      "fonte": "Bnews",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ1V5QW5WcUxKZkU2N2dINWVzRi15RVB6akt5NFN0aFFqN0ptUUZMT0xFbG9yZF83VTdYRm5CZWxPbXFwcmdqLTFVQXFQSXF3WFZrTFprZ1JhUGdCeFYzMGk1WmtSbElWb29abUM5RGtKSGp0THlKVy0xa1dRTkRWYnROcGtwZWhFQkF1NmNTdzBzS0cxelBXcWdzM3NfR3dYLUltNnJGV1d1YjlCTFBTV2ZUNmtFM3BIbVZzS2JtaUZWcmduRl80aHdIUXUxOF9EY0HSAdcBQVVfeXFMTlU2TXlWcFFVcno4blRtMnNMTWE2QXJlbFpETHJjNUZQX3Nkd3llUGRiS0twcGhaQm9RYjhtNW1ma2dKMGprYlBQdGpmVG9TczZnYUFqQTRwWTYzZko3YjFNNVRVLVhaQzdmR25IY2txOHlnREZ3ZDlDejFyaHY5cmQ4MUhlM21LTUVwSHplVVlReWpBcUhHUW1LS3RROUxMUUZTZzl1NWZxMXBNamY3ZUVNUVlMX19lc3NoXzh5cTEzaWo5TWpPN0RHTVBheENJYUlaUk9iNGc",
-      "tipo": "saida",
-      "sujeito": true,
-      "comissao": true
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-05",
-      "titulo": "Grêmio Prudente contrata goleiro Thúlio e volante Menezes",
+      "titulo": "Corinthians recebe proposta de 15 milhões de euros do Napoli por André",
       "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZk16TmdYUjVOa1ZkR1dHc0xySGY2TzRZekpQRDkxQXB2ZmNWbTBmcnVnV0tiTjBJYkJzUHdOUGR1eEc4dGV5MHRtY25zdG9tYm83eHJyRkpkSGJscmQ3Q25wTFpsYnAzcFNDN2tGT3Y1b0lHQkhGb3A2VmNCT1FwNXN0MWVVVkxWNFB5NFIzUXY1LWh0aDJuRGVnOXBaR3dxbk8wZ2F4N2hpQlY4M2lmd0FaNTdLYWIwbzRiVnBlYnE5aUFvS0tBaWZMUFY1UkFmZF82RGV3ekhneEJpYk9pM2VR0gHwAUFVX3lxTE01M1F3dHNKUUNvakpUYWtMcExibUk0czJhSThaTG1Eek45YmhYQ01LbmRPbHFZMWZwU05EcU5lajRHVHlrajhoN2FGbkVBUGNoZjF6R0NMRUY4QUwya0FEb0V5MVNhblp6TzFhbmxwSFRZY183SHU4aXFrNWdYTms0WmcwZVczLVZIU0xtcktOZFZ2ZVV4SzJ6ODQtZDQ0dF9GZC1OZTdZQi1rVk45b2YtcFlVaDFnQl9TdDRiMGtZQ2lPVFJ3cEt2TzJROERxb3UtaFU2RGQxZU1xZUctVENzaXl0WC1GSW94SjNxaU1QRw",
-      "tipo": "chegada",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVks1RTJnOW1LNjRvclktX05GN2RJSEtSX1BnUlJTWnNXVEMwVW4weWZ4cm5jblpzM0F5MkE5Wm1sRkdHcDRkYTdmbnN0TXVxYmpTSmNEck5DV2p2ZzBqYWNOTkFDSnQxa2xVeGZGR3BjVlpPZ0hWd0tUZnVyRjMwU1c4MEJ1bEFjUDRDaGxLbGJfUUNKY0JLSVJqMFczaU9pcEF5blowTk4teHhwUXBwazM0NWR6NnBPZms2ZkRFeUZTc3J6WlB2YXV0d0hjd0dyVjlXaU5LMGE4d9IB6AFBVV95cUxOLVlXY3Jvd2lzUVJRYzZYc09xRlZwOVNQUFR0ejM3Z3lxbHZGVXNJdEZER1BGd2doam1HYU1kYU1pUEFkdlFabEFERXQ4azQwYzhHZU9IdkVtdi1EMFlyU0VOVlZlV01QNkdXbHpKOEZaaTJxVk9NOHJ3SWluNExMOHdGLWthelF3eFJXV3ZwUXVWMDRWM1VWU1BTaGpVek5mQzhES3hxM3BjR1lOLTVPR2FPLXFGUzluOWswbmNkQ0tnVy1jRXBfT0tpeWFTN2xDZTQ2VVdHZlFJNnliOWxiM1FJWUZrUFRQ",
+      "tipo": "negociacao",
       "sujeito": true,
       "comissao": false
     },
@@ -516,6 +516,17 @@
       "comissao": false
     },
     {
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "data": "2026-12-04",
+      "titulo": "Amazonas FC anuncia volante Antônio Ferreira, ex-Comercial-SP, para a temporada 2027",
+      "fonte": "Portal Esporte Manaus",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb25rRzJfWThvYnBucTJKSEJ0ZkQ3WjJyUWVNLWxTaTdwcWpUMDBoZm5yU3kxU0gzQXBVTkNhTXBRSTZMLTFvTFUwdkRNaldlTnlHaTBQX2RuMEdlUnpPMlU2VkFSeFAxMFFneDljeXBHcHZxeS1SVDk4ZkhDN3luSEZ1RmgtN2pnVk5wVWg2Rk5wN2xyQjVLM1BCNHZtS3lNaHIza1ZfUlFOcF9SNjM3ZVViY3B1WHVxQjRfYU9mSm9vQdIBwgFBVV95cUxQb25rRzJfWThvYnBucTJKSEJ0ZkQ3WjJyUWVNLWxTaTdwcWpUMDBoZm5yU3kxU0gzQXBVTkNhTXBRSTZMLTFvTFUwdkRNaldlTnlHaTBQX2RuMEdlUnpPMlU2VkFSeFAxMFFneDljeXBHcHZxeS1SVDk4ZkhDN3luSEZ1RmgtN2pnVk5wVWg2Rk5wN2xyQjVLM1BCNHZtS3lNaHIza1ZfUlFOcF9SNjM3ZVViY3B1WHVxQjRfYU9mSm9vQQ",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false
+    },
+    {
       "id": "atletico-go",
       "nome": "Atlético-GO",
       "data": "2026-12-04",
@@ -533,8 +544,8 @@
       "titulo": "Botafogo-SP anuncia o atacante Derek por empréstimo junto ao Atlético-GO",
       "fonte": "ge",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRkNkaUV3ZndhS01Lc3NIZkczUHZlWnFrMjgxTW1PN0c0MTFTdzNFZEh1a1ZCeTFrSWhickZQamNXT1FMRkdQNkNSX0JLQXZ0djRmYkIwLUI3aFBRenVNSHh1QTFBWERucjJxVExOeGpEWVlwc2h2dVQ4LXFQYXp4QWlFeG5xVHRSdVVFZ0IxaHRjNnlFYXdwVjNhTTVNLVhZUElxdGFjZ0Y5T3dnVktCTkhXTWNlSEs4azV5Q2lCSmQ2Y3RMT1pyejBFOW1MSkVfOG83M0ljN3JvcktHTlZ2elozdmpJakdLNGs4U3RHRUk5WXk2NjVfLUJOdUU3Nk5p0gGPAkFVX3lxTFBGUmhUWlV3R18xRFZVTHpUbi1VR2xJUjB5SjVPdlhnc0ZpRm1FaTUzWlpnaDhXU0hjdk5pVThBYUFCTlFuZ2pGd2hvNW5CQ1pYQkRiWk9QVmVmVy1LUG40YkgtVmRYWXZNVUZfQkUxZnp5RjBnWW54MVYzQWJIakhqa0RBbWIwTkwybWJCYm5HS2lMUnB3b193MHUtOHFjY01qbGk2ZUhFSHhaWkJHN19ZeEpaYU9zSDFoc1NJOXpxMk85SnNPbU9LdFVFVmJqcWtxT3VxbTVqXzFXQjBUVkRBZWlxeWxVbGw5Z195eWkzcHAzSW5fVVBvWC1pNXJHOG9oY0VROEpJcGFTN05HNUE",
-      "tipo": "chegada",
-      "sujeito": true,
+      "tipo": "saida",
+      "sujeito": false,
       "comissao": false
     },
     {
@@ -563,28 +574,6 @@
       "id": "fortaleza",
       "nome": "Fortaleza",
       "data": "2026-12-04",
-      "titulo": "Fortaleza anuncia saída do CEO Pedro Martins, nome cotado no São Paulo",
-      "fonte": "UOL",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUXVFU0xIUWkyT193WG9icFVWcC1WdXRMZkxaOE0zd2w2R2J3cUVUcnM1TGU5RVByZHBETUtKYWJtNjBRalFiN19OWUZ3TE1GY1ZuVmVvVXBiMGQtcEdDRXRmWktPd0FMZS1yeC1tQXJ3Mkt1SmZKaHhkMHNxRE5DRWhGQ1Yta0JXS3BYWFRCRnQtcWllWElGSy1nMEhVNGNvN1IzR0JBN2dCeGNkdjFEcEtwN1J2NWpYSGNPaG9oNmN6LW5kSUxORTlQQURZbmd6Z0gtQ09YX0pLY0E",
-      "tipo": "saida",
-      "sujeito": true,
-      "comissao": false
-    },
-    {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-04",
-      "titulo": "Fortaleza anuncia saída de Pedro Martins do cargo de CEO do clube",
-      "fonte": "O Otimista",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVl2Z0xSZHhndGIya0xEbVNJNkFETDNxNnpDUmFWVGFxaS0yN3hpc3lfaWJtTi1tUWltRXBTQ3FKWUw5Zi1DSkVpVnROb2Qyc0JNVU54eGhPUVdZWGVpbmdRc0NIS19XTkdCam9oa3JwZE5MRkJiT0IwTV9fLXlDX1dWUGZpSk5yZVN5ekpEaFZEa21rcnBNV1NfY25FbTR3",
-      "tipo": "saida",
-      "sujeito": true,
-      "comissao": false
-    },
-    {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-04",
       "titulo": "Contratações do Fortaleza para 2027: veja quem chega, quem fica e quem vai embora",
       "fonte": "ge",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZWplODFjZThLUnJxMHN4N3lyTG9PSGJGUkFHMlJwc1VZVnpwMVBQR05QcEFYQWNMVTlLemt6X1BaRWVJRUJ5MzVaT3k3VEdnWDZheXdUSnNWdDA1ck9iVUVMUXFKRVBabXEwR2tHYm1Kam1NVmtiZmpnWTJSTUxuQkxSOHFXNE9XS1NzYmlXX21OM1pET0RJUjVXV2k4OWJLRUYwSHh1Wjdha29YU2cxeERZVG9vS0ZGbFcyR0Y3bW14blpUa1B5S3l3UTVobWt4OExaTGZBSlNtWWk0WHJ4UlFxX0c5dFXSAfYBQVVfeXFMTXRCSFAyUng3OE1KN1VVZGRuNkFnRHFnTzJ2OWNWZmxYbVdCWDFmdE5aODZ1XzhHUVk0NTExV0d2Y0RBeUxSUTRuS2FoZDVFay10RTFTWXMtYmplOWVicC1xZ29pTC1MbGhkRG8zSk1MekdCa2pGOVAwSFlUUUNFaFZEVnpEVkVzcUVwZndNd1RDQzdmdDFkTVlFSl9uWm5fMUJRNDFmcm9iM1ZoSktSSDd1WkFReF9JcEFJYjFYalZnVzBlX3VmdkxCQjdidVViOXp6UU0zSzNBc1hRUy1DV3JyaTUyR3ZvTWR3TDhzbGZ0RC1aOUNR",
@@ -604,6 +593,28 @@
       "comissao": false
     },
     {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-04",
+      "titulo": "Fortaleza anuncia saída de Pedro Martins após negociações pela permanência",
+      "fonte": "Diário do Nordeste",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRDhpRnhJWFhQTXlKckxld1VxbkZ3ekhyLWpyZmM0SzNuT29xeUpTNG1FRmJqNzlYRUVLajFTYTFINmp1bXJaMUJmOThEUjBUSmotZEVCTFFvV2RmUFhGbV9NYUt4cWc1aHF4czdQSnUtdmhoZlpWNXV3VzUtOFJ6ZGZaeS1xdFk4ZV9pWTEzLTdXUkRKa0QxbjVMTmZyWE5zSkNYaDFNOGlNZlVJdl95eUsybGxzNkhYNGoyZEdUWXpnT2tSTllDTU1GQnR6SERp",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false
+    },
+    {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-04",
+      "titulo": "Fortaleza confirma renúncia de Bruno Cals e anuncia sucessor",
+      "fonte": "soufortaleza.com",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGpjMUFzZ0w2SEZXS0lXdGJINlVzV3J6VmRGTEpWMENnT25xTUNFaGVSaG11LWVVUTdKYlhQMkN3aWZXN004eFZHak1vck9jRDFqb1ppZ0VxR3JoTmFyUWZVbkpyRXpwSzVqcURDRWVua0x0MHVqNHR1M1cyRWlERA",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false
+    },
+    {
       "id": "gremio",
       "nome": "Grêmio",
       "data": "2026-12-04",
@@ -615,6 +626,17 @@
       "comissao": false
     },
     {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-04",
+      "titulo": "Grêmio negocia com Goiás para ampliar direitos de Diego Caito",
+      "fonte": "Terra",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQU9qVS1WbFZnUENwbEZhaVZmODBMWXktRDZRNHJXOHh2QVpyamo1NkF3bHRYZEtNMDh2WTdubFZIa19xeThOMWV4MTgyZ3Z2cUJXTHV3QkY1aWRiR2xqVl9aSFdoOVRBS2hfZXk2bk4tVnRvMXc0UVh3MjVnQW1ENnVieFFzbmpPVnd3ZEl3a1BFMUF6cmxUMmhRb2ZZaFlMWjZIajZVSDY1RGRrNkQ1SHhyZHdaaXhiS3FRUjQ2Q0tVWFN0TDdFUEFRMWJzb3hmbVVncm5sakpRZFB2dGpMcmc3Zw",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false
+    },
+    {
       "id": "sport",
       "nome": "Sport",
       "data": "2026-12-04",
@@ -622,17 +644,6 @@
       "fonte": "Diario de Pernambuco",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcVZJMmQ0Z3Y5anM5dDFnOHNBV0FMNktyVE9JWnI3Vk5IaXFZTE1VSEVOZk1sdmpueTAtS1M1dnhCWVozd3lCZkVkMG5EWDI2cTFfZ2tmcXllWnpHT0hxV21HV2diM085dER6eFh2bFoyMXhEUUlDOTEyS0VfTE45S3Z5QlNITWF1a0pmVTZmYWcxSGZrZHBLdjJJSHB2UFMzNG1hT3FYSG1QZlcya2ZFeTdCYmhQUlUtMi0wU2lEY0ZwQXFMMk9KS2Y5My1yY3ExaV80MUdEV3NQSkhhWWVnT1hIMTQxT1BxMUHSAeoBQVVfeXFMTnFWSTJkNGd2OWpzOXQxZzhzQVdBTDZLclRPSVpyN1ZOSGlxWUxNVUhFTmZNbHZqbnkwLUtTNXZ4QllaM3d5QmZFZDBuRFgyNnExX2drZnF5ZVp6R09IcVdtR1dnYjNPOXREenhYdmxaMjF4RFFJQzkxMktFX0xOOUt2eUJTSE1hdWtKZlU2ZmFnMUhma2RwS3YySUhwdlBTMzRtYU9xWEhtUGZXMmtmRXk3QmJoUFJVLTItMFNpRGNGcEFxTDJPSktmOTMtcmNxMWlfNDFHRFdzUEpIYVllZ09YSDE0MU9QcTFB",
       "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false
-    },
-    {
-      "id": "flamengo-se",
-      "nome": "Flamengo-SE",
-      "data": "2026-12-03",
-      "titulo": "Flamengo se aproxima de executivo espanhol após saída de José Boto",
-      "fonte": "Terra",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZG1BUDF4ZkszWDVwU1hMMDJ2VmZkR3RRY3N3ZUVSdTJjUG1jRmNDSlRIbDktUlY5RGN5bHZyWVMtUDBwVWRXNmFLQ2RseTJmazJ4Nm5JR0pyYzJmT1hGc2Q0cFBDSkF2ZUl6MHF0bWNpXzlfdWVCTE02aXQ2c3gwMGtnTkd5OWZwYU80cUU0cFkzNzRVc2NVMmtka0VaZFhHWnVsNFFvdUhFai1ra2ROSWZZbzk0aFUzelFsYmJwV0hYYzNyS1hNc05uaEJNakVxck9hQVBoYTVhOFE4TU5URDVDVDFtamo4Znpj",
-      "tipo": "saida",
       "sujeito": true,
       "comissao": false
     },
@@ -667,6 +678,17 @@
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU08yMEFnWXhTcmotSFlDZ2VHWFd2SkNmX21McURJbXh4ZlgyQ2hCVWNGNjJPTkNpN3h2UlZPazdMMElDRUswZHRxNmJvNnFNRnpkVTNVZkdsOEJPOWhEaHdXNVA5Qkl0ZzExVmRDMkU5SnlzY0p3ZzVBTHZTYU9kVHdkRHJxUWFXR0dwVWtabGY4RUV3dU9aUEdndDVlcUQ3N0RlcDRSalNJMnVmTm5RQTc5RGRvamE1SE5BZVItS0tUT1B6M25STks4V0Q1VElsZlNuQVBhalVmdw",
       "tipo": "chegada",
       "sujeito": true,
+      "comissao": false
+    },
+    {
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "data": "2026-12-01",
+      "titulo": "Jovem aceita proposta de emprego no interior do Amazonas e desaparece misteriosamente",
+      "fonte": "Portal CM7",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbTdfMzNHV0d4ckt3cUVYTnRCSUt5b1pMVVNMUzI4RURLUlVyVWY3cEVHOGpuVEdMRXdELWpGWkk5eldWcUF3YUR5aUo2WV9SZm9MZ3dnam5ZdE9mRTlQVXNCcDdxQ2RIbEg1a25GS2RtWFVRNnhiZmgwYWM3ZzhTaHUtWjc5azhaOXVTNHEwdlBqekVVMWJSaUloYWVLOFp1N3lxNHFTN2IzQWdsWVZUQmRrSTBGM0licDlEUl9Qc2hxZFUtQklyNw",
+      "tipo": "negociacao",
+      "sujeito": false,
       "comissao": false
     },
     {
@@ -714,12 +736,23 @@
       "comissao": false
     },
     {
-      "id": "flamengo-se",
-      "nome": "Flamengo-SE",
-      "data": "2026-11-30",
-      "titulo": "Flamengo se prepara para a saída de Leonardo Jardim e busca novos nomes",
-      "fonte": "Diário do Estado",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUTZfdjZKUW9SQ0loaWl1M1htMXQ2YlNRN3lYcE1HX0NOTVpDT2lFUV9YTW8zSi1FanJCOFo5Sm5qdm8zb09sMnpodUZkYlZ6NnVwTGJ6cjJkQm1jcW1OTUxfdXpIbjZSZVhtbjNENlg1Vjd4Rl9tNHZ4R0I2NXduUFh6Y0dveGh5RHNERk5mRHEyRVY0TEtTei1naFN6c1RENVFYWlBDWQ",
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "data": "2026-11-28",
+      "titulo": "Ex-Botafogo, novo reforço do Amazonas disputa semi da Kings League contra time de Neymar",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaUpUTTdicjUtaXd4MmJBOWFRdElIRTRjMUJSWURuVURWakNQTzNZYnpqM2JZSTJWRmdTYWVqS0hNWnA2NDBIWDlNQ1pSeERZUk1ZcFp2V3dwdWcxa0VuNV93eFZfVC1LMGlmcXdSaFJpWnNPeGcxQmhiQ1Nwa2xXN2JZbVI2Rk5oMDhGSVl0V1ZUbHFrOENBcFlPdTBsMllPbThrRHNmVVFUdnAtMGFnRDNfanhzbDJDb2hya1hZZVR6R2NFaDdRdHVoMTNwMVZsVDJRYTFqSkhCdk04Q09BTEF1VjdrTWN2R2dlQ1hOdTJQTmUz0gGDAkFVX3lxTE4wMzBKc1dmNWc5RjlBeHdveDI1Q1l4UEJlMlZBcDFGY1ZLM1JacXpEQm5hQlE1aVp4UkdOQzQ2Mm1OYWpqcGVlcVJpd2U0VUY2WHFpY19LM2Y3NC1Oc18xOXU0cEwxc2J1LXo2R1lQbTFRYU0ySHZTRk4xZFBER3pYMFJPSnEtaDdJY3oyMWp1b3ZvUDdNam1oMW54T29peHJTalM1bUN3a1lTY1BvdExiZEdpYWwyQ2tnakJUX1VkejZJZ0k0ZkJIbjRGNUFZbVp0dzZLOWpIQ2RyaTN5d2xiN2x2SUFKTjFpNTRMOVFCNVd0bkprbFhSOTBQeXZLaFFsaTQ",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false
+    },
+    {
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "data": "2026-11-24",
+      "titulo": "Amazonas anuncia saída de Adrien, que recebe sondagem do Volta Redonda",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQzNCV3JqR1NEVGhWMlg5enNwWlpDSERRWlNZOEFvbU5aY1JvTWxzRnZ2TEhxdXh2d3U3NXI4N09fQVB0VVBxVjAxQkJBdHdVWDR0MFM5NXdYUzltd2w3b0hjSlV0TDFhcEh1eVR5MlNHNTdOUGcyU0YzcElDVlFmSVFESmxKejlaZG5lbGV3TDZONHVHbXM1WEJoSUw5TkhVWno1LWp2dWl6b0Jqd1NveWVVMkFIWm96VFBhWktmdFR4U3RYS2lLSzlwYjRGTnBzeGFQYm5kWHozeS1V0gHrAUFVX3lxTE84Tk5EUlBPS0hSTFZqLTNSMXdpX19jbU9BOEI5Rjl1V2U5RmZSMkZMRGlpTXBIaXcyRkpJWXVHcC1UeDIyazRabUlYMFEyRXIwTXNKcGhZdENhYV9iUFpfTTVrRlkzYWlXeEx3cTl1TE9oRkdLeGZydHRfVzRPY21lcUNTZzBCLVBaN2xSVWFCRXdBTm92ZmVKeW9DSzBzOEpQUkEzMXNDUzBKUWtuWlFMMURoS2g4OUdNR3VFUWR2MEFORnJOYU1Cei1pamp1R1gydFU5WDBYT3Jybk5LNTRWLXhVRjdRemdvbUk",
       "tipo": "saida",
       "sujeito": true,
       "comissao": false
