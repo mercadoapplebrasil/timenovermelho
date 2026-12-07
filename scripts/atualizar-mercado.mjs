@@ -88,20 +88,20 @@ export function lerRss(xml) {
 }
 
 // Diz se a manchete é de contratação, venda, negociação, resumo do mercado ou da punição em si.
-const EXCLUI = /patrocin|dirigente|diretor|presidente|eleic|orcament|tiqueteira|estadio|\bct\b|camisa|uniforme|socio-torcedor|ingresso|bilheteria|naming/;
+const EXCLUI = /patrocin|dirigente|diretor|presidente|eleic|orcament|tiqueteira|estadio|\bct\b|camisa|uniforme|torcedor|ingresso|bilheteria|naming|\bsaf\b|investidor|ferramenta|aplicativo|parceria|loja/;
 const COMISSAO = /tecnico|treinador|auxiliar|preparador|comissao tecnica/;
 export function classificar(titulo) {
   const s = norm(titulo);
   const testes = [
     ['punicao', /transfer ?ban|proibid[oa] de (contratar|registrar)|punicao da fifa|bloqueio (da|de|do) registro/],
     ['resumo', /quem chega|quem sai|vai embora|contratacoes d[oa]s?\b/],
-    ['saida', /\b(vende|vendeu|venda|vendido|deixa o|deixa a|se despede|sai do|sai da|emprestado (ao|para|a)|empresta [a-z]+ (ao|para|a)|liberado para|rescinde|rescindir|rescisao|saida|perde [a-z]+ para (20\d\d|o|a))\b/],
+    ['saida', /\b(vende|vendeu|venda|vendido|deixa o|deixa a|se despede|sai do|sai da|emprestado (ao|para|a)|empresta [a-z]+ (ao|para|a)|liberado para|rescinde|rescindir|rescisao|saida|perde [a-z]+ para (20\d\d|o|a)|emprestimo d[eoa] [a-z ]{2,40}? (ao|aos|para o|para a))\b/],
     ['chegada', /\b(anuncia|anunciou|contrata|contratou|acerta|acertou|assina|assinou|fecha com|fechou com|confirma|confirmou|chega ao|chega a|apresenta|apresentou|reforco confirmado|novo reforco)\b/],
     ['negociacao', /\b(negocia|negociacao|negociar|interesse|sonda|sondagem|proposta|quer|mira|avalia|busca|pede|oferece|perto de|encaminha|tenta|monta operacao)\b/]
   ];
   for (const [tipo, re] of testes) {
     const m = s.match(re);
-    if (m) return { tipo, pos: m.index };
+    if (m && !/\bnao\s*$/.test(s.slice(Math.max(0, m.index - 6), m.index))) return { tipo, pos: m.index };
   }
   return null;
 }
@@ -137,7 +137,10 @@ export function filtrar(clube, itens, limite) {
     const mNome = n.match(reNome);
     if (!mNome) continue;
     // "ex-Amazonas", "ex-jogador do Sport": é sobre quem já saiu, não é negócio do clube agora
-    if (/\bex[- ]/.test(n.slice(Math.max(0, mNome.index - 25), mNome.index))) continue;
+    const antes = n.slice(Math.max(0, mNome.index - 25), mNome.index);
+    if (/\bex[- ]/.test(antes)) continue;
+    // "campeão pelo Corinthians", "adversário do Atlético-GO": o clube só aparece de passagem
+    if (/\b(pelo|pela)\s*$|(adversario|rival|vizinho|algoz)s? d[oa]s?\s*$/.test(antes)) continue;
     // "Marquinhos Santos", "Gabriel dos Santos": sobrenome, não o clube
     if (clube.id === 'santos' && (/[A-ZÀ-Ý][a-zà-ÿ]+ Santos\b/.test(titulo) || /\bd[oa]s Santos\b/.test(titulo))) continue;
     const cls = classificar(titulo);
@@ -151,8 +154,9 @@ export function filtrar(clube, itens, limite) {
     let tipo = cls.tipo;
     let sujeito = mNome.index < cls.pos || /reforco d[oa]s? $/.test(n.slice(cls.pos, mNome.index));
     // "Vasco acerta com Carlos Vinicius, do Grêmio": para o Grêmio é uma saída (e o contrário com "vende ... para")
-    if (!sujeito && tipo === 'chegada') tipo = 'saida';
-    else if (!sujeito && tipo === 'saida') { tipo = 'chegada'; sujeito = true; }
+    const destino = /\b(ao|aos|para|para o|para a|pro|pra)\s*$/.test(antes);
+    if (!sujeito && tipo === 'chegada') { if (destino) sujeito = true; else tipo = 'saida'; }
+    else if (!sujeito && tipo === 'saida' && destino) { tipo = 'chegada'; sujeito = true; }
     saida.push({ id: clube.id, nome: clube.nome, data, titulo, fonte: it.fonte || '', link: String(it.link || '').replace(/\?oc=5$/, ''), tipo, sujeito, comissao: COMISSAO.test(n) });
   }
   saida.sort((a, b) => b.data.localeCompare(a.data));
