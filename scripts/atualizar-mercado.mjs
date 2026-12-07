@@ -126,6 +126,18 @@ function clubesMonitorados(fifa, anresf) {
   return [...mapa.values()];
 }
 
+const PARADAS = new Set(['para', 'como', 'mais', 'pelo', 'pela', 'pelos', 'pelas', 'sobre', 'apos', 'ainda', 'veja', 'entenda', 'saiba', 'detalhes', 'confira', 'nesta', 'neste', 'este', 'esta', 'seus', 'suas', 'temporada', 'clube', 'time', 'jogador', 'jogadores', 'contra', 'entre', 'desde', 'quando', 'onde', 'qual', 'quais', 'pode', 'deve', 'fica', 'ficar', 'novo', 'nova', 'tambem', 'muito', 'mesmo', 'depois', 'antes', 'agora', 'hoje', 'segundo', 'afirma']);
+function palavras(n, reNome) {
+  const sem = n.replace(new RegExp(reNome.source, 'g'), ' ');
+  return new Set(sem.split(/[^a-z0-9]+/).filter((w) => w.length >= 4 && !PARADAS.has(w) && !/^20\d\d$/.test(w)));
+}
+function parecido(a, b) {
+  let comum = 0;
+  for (const w of a) if (b.has(w)) comum += 1;
+  const uniao = a.size + b.size - comum;
+  return comum >= 3 && uniao > 0 && comum / uniao >= 0.4;
+}
+
 export function filtrar(clube, itens, limite) {
   const busca = BUSCA[clube.id];
   const reNome = busca ? busca[1] : new RegExp(norm(clube.nome).replace(/[^a-z0-9 ]/g, '').split(' ')[0]);
@@ -157,10 +169,17 @@ export function filtrar(clube, itens, limite) {
     const destino = /\b(ao|aos|para|para o|para a|pro|pra)\s*$/.test(antes) && !/junto (ao|a)\s*$/.test(antes);
     if (!sujeito && tipo === 'chegada') { if (destino) sujeito = true; else tipo = 'saida'; }
     else if (!sujeito && tipo === 'saida' && destino) { tipo = 'chegada'; sujeito = true; }
-    saida.push({ id: clube.id, nome: clube.nome, data, titulo, fonte: it.fonte || '', link: String(it.link || '').replace(/\?oc=5$/, ''), tipo, sujeito, comissao: COMISSAO.test(n) });
+    saida.push({ tk: palavras(n, reNome), item: { id: clube.id, nome: clube.nome, data, titulo, fonte: it.fonte || '', link: String(it.link || '').replace(/\?oc=5$/, ''), tipo, sujeito, comissao: COMISSAO.test(n) } });
   }
-  saida.sort((a, b) => b.data.localeCompare(a.data));
-  return saida.slice(0, POR_CLUBE);
+  saida.sort((a, b) => b.item.data.localeCompare(a.item.data));
+  // Várias manchetes sobre a mesma notícia viram uma só, com "e mais N veículos".
+  const grupos = [];
+  for (const c of saida) {
+    const g = grupos.find((x) => x.membros.some((m) => parecido(m, c.tk)));
+    if (g) { g.membros.push(c.tk); g.item.outros += 1; }
+    else grupos.push({ membros: [c.tk], item: { ...c.item, outros: 0 } });
+  }
+  return grupos.slice(0, POR_CLUBE).map((g) => g.item);
 }
 
 async function radar() {

@@ -18,6 +18,9 @@
 <meta name="apple-mobile-web-app-title" content="No Vermelho">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600;700&family=Doto:wght@900&display=swap">
@@ -40,6 +43,11 @@ button,select{font:inherit;color:inherit}
 :focus-visible{outline:3px solid currentColor;outline-offset:2px}
 .wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
 .mut{color:var(--mut)}
+a,button,summary,select{-webkit-tap-highlight-color:transparent}
+button:active,.btn:active{transform:scale(.98)}
+.skip{position:absolute;left:-999px;top:8px;z-index:9;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;font-weight:700}
+.skip:focus{left:12px}
+@media(max-width:780px){html{scroll-padding-top:124px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -59,9 +67,17 @@ button,select{font:inherit;color:inherit}
 .btn svg{width:18px;height:18px;flex:none}
 .btn[aria-busy=true] svg{animation:gira .8s linear infinite}
 @keyframes gira{to{transform:rotate(360deg)}}
-@media(max-width:780px){.nav{display:none}}
+.nav a[aria-current=true]{color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.abas{display:none;border-top:1px solid var(--line)}
+.abas-in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:5px max(10px,3vw)}
+.abas-in::-webkit-scrollbar{display:none}
+.abas a{flex:none;min-height:44px;display:inline-flex;align-items:center;padding:0 13px;border-radius:999px;text-decoration:none;font-weight:600;color:var(--mut);white-space:nowrap}
+.abas a[aria-current=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:780px){.nav{display:none}.abas{display:block}}
 @media(max-width:380px){.brand b{font-size:21px}.btn{padding:0 12px}}
 </style>
+<noscript><p style="margin:0;padding:12px 16px;background:#160b0d;color:#fff">Ative o JavaScript para ver os dados do Time no Vermelho.</p></noscript>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="#" aria-label="Time no Vermelho, início">
     <svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="nivel"><path d="M0 35 Q8 30 16 35 T32 35 T48 35 T64 35 V64 H0Z"/></clipPath></defs><circle cx="32" cy="32" r="28" fill="#fff"/><path d="M32 18.5l10.3 7.5-3.9 12.1H25.6L21.7 26z" fill="#1d1415"/><path d="M32 4v8.5M55 18.5l-7.6 4.6M9 18.5l7.6 4.6M57.5 42l-8-2.5M6.5 42l8-2.5" stroke="#1d1415" stroke-width="3"/><circle cx="32" cy="32" r="28" fill="#c8102e" clip-path="url(#nivel)"/><circle cx="32" cy="32" r="28" fill="none" stroke="#1d1415" stroke-width="3.2"/></svg>
@@ -69,7 +85,9 @@ button,select{font:inherit;color:inherit}
   </a>
   <nav class="nav" aria-label="Seções"><a href="#fifa">FIFA</a><a href="#mercado">Mercado</a><a href="#brasil">Anresf</a><a href="#dividas">Dívidas</a><a href="#entenda">Entenda</a></nav>
   <button class="btn" id="atualizar" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg><span id="atualizar-t">Atualizar</span></button>
-</div></header>
+</div>
+<nav class="abas" aria-label="Seções"><div class="abas-in" id="abas"><a href="#meu-time">Meu time</a><a href="#fifa">FIFA</a><a href="#mercado">Mercado</a><a href="#brasil">Anresf</a><a href="#dividas">Dívidas</a><a href="#historico">Histórico</a><a href="#entenda">Entenda</a></div></nav>
+</header>
 
 <style>
 .hero{background:var(--red);color:#fff;padding-block:clamp(26px,5vw,54px) clamp(26px,4vw,44px);position:relative;overflow:hidden}
@@ -84,13 +102,19 @@ button,select{font:inherit;color:inherit}
 .led small{font-size:.4em;margin:0 .08em}
 .cel p{margin:8px 0 0;color:#f2d6da;font-size:15px;line-height:1.3}
 .carimbo{margin:14px 0 0;font-size:14px;color:#ffe2e6}
+.hero-lado{display:grid;gap:14px;justify-items:start}
+.hero .btn{color:#fff;border-color:#fff}
+.hero .btn:hover{background:rgb(255 255 255/.12)}
 @media(max-width:900px){.hero-top{grid-template-columns:minmax(0,1fr)}.lead{max-width:none}}
 @media(max-width:600px){.placar{grid-template-columns:1fr 1fr}.cel:last-child{grid-column:1/-1}.cel{padding:12px}.led{font-size:clamp(44px,15vw,64px)}}
 </style>
 <section class="hero" aria-labelledby="manchete"><div class="wrap">
   <div class="hero-top">
     <h1 id="manchete">Quem está proibido de contratar no futebol brasileiro</h1>
-    <p class="lead" id="resumo">Carregando a lista da FIFA e os dados da Anresf…</p>
+    <div class="hero-lado">
+      <p class="lead" id="resumo">Carregando a lista da FIFA e os dados da Anresf…</p>
+      <a class="btn" href="#meu-time" id="cta">Ver a ficha do seu time</a>
+    </div>
   </div>
   <div class="placar" role="group" aria-label="Placar">
     <div class="cel"><div class="led"><span id="n-fifa">--</span></div><p>clubes brasileiros proibidos de registrar jogadores pela FIFA</p></div>
@@ -102,16 +126,16 @@ button,select{font:inherit;color:inherit}
 
 <style>
 .main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);padding-block:clamp(28px,4vw,56px)}
-.main>#meu-time{grid-column:2;grid-row:1/span 3;align-self:start;position:sticky;top:78px}
+.main>#meu-time{grid-column:2;grid-row:1/span 3;align-self:start;position:sticky;top:78px;max-height:calc(100svh - 96px);overflow:auto;overscroll-behavior:contain;border-radius:16px;scrollbar-width:thin}
 .main>#fifa{grid-column:1;grid-row:1}
 .main>#mercado{grid-column:1;grid-row:2}
 .main>#brasil{grid-column:1;grid-row:3}
 .sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
 .sec-p{margin:8px 0 16px;color:var(--mut);max-width:62ch}
 .link{font-weight:700;text-decoration-thickness:2px;text-underline-offset:3px}
-@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.main>#meu-time,.main>#fifa,.main>#mercado,.main>#brasil{grid-column:1;grid-row:auto;position:static}}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.main>#meu-time,.main>#fifa,.main>#mercado,.main>#brasil{grid-column:1;grid-row:auto;position:static;max-height:none;overflow:visible}}
 </style>
-<main class="wrap main">
+<main class="wrap main" id="conteudo">
 
 <style>
 .card{border:1.5px solid var(--ink);border-radius:16px;overflow:hidden;background:var(--bg)}
@@ -150,7 +174,7 @@ button,select{font:inherit;color:inherit}
       <label for="time">Escolha o clube para ver a ficha e mandar para a galera</label>
       <select id="time" class="sel"><option>Carregando…</option></select>
     </div>
-    <div class="ficha" id="ficha" aria-live="polite"></div>
+    <div class="ficha" id="ficha" aria-live="polite"><p class="vazio">Carregando a ficha…</p></div>
   </div>
 </section>
 
@@ -177,13 +201,16 @@ button,select{font:inherit;color:inherit}
 <section id="fifa" aria-labelledby="t-fifa">
   <div class="sec-h"><h2 id="t-fifa">Proibidos pela FIFA</h2><a class="link mut" href="https://knowledge.fifa.com/registration-bans">Lista oficial da FIFA</a></div>
   <p class="sec-p" id="fifa-p">O número de cada clube é quantas punições estão em vigor. Toque para ver as datas.</p>
-  <ul class="lista" id="lista-fifa"></ul>
+  <ul class="lista" id="lista-fifa"><li class="vazio">Carregando a lista da FIFA…</li></ul>
 </section>
 
 <style>
 .filtros{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.filtros button{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-weight:700;cursor:pointer;white-space:nowrap}
+.filtros button{min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-weight:700;cursor:pointer;white-space:nowrap}
 .filtros button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filtros .n{font-weight:600;opacity:.7;margin-left:4px;font-variant-numeric:tabular-nums}
+.feed .tit::after{content:" ↗";color:var(--mut);font-size:.85em}
+.feed .outros{font-size:13px}
 .feed{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
 .feed li{padding:12px 0;border-bottom:1px solid var(--line);display:grid;gap:5px}
 .feed .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px;color:var(--mut)}
@@ -202,7 +229,7 @@ button,select{font:inherit;color:inherit}
   <h2 id="t-merc">Radar de mercado</h2>
   <p class="sec-p" id="merc-p">Contratações, vendas e negociações dos clubes punidos, segundo a imprensa.</p>
   <div class="filtros" role="group" aria-label="Filtrar manchetes"><button type="button" data-t="todos" aria-pressed="true">Tudo</button><button type="button" data-t="chegada" aria-pressed="false">Contratações</button><button type="button" data-t="saida" aria-pressed="false">Saídas</button><button type="button" data-t="negociacao" aria-pressed="false">Negociações</button><button type="button" data-t="punicao" aria-pressed="false">Transfer ban</button></div>
-  <ul class="feed" id="lista-merc"></ul>
+  <ul class="feed" id="lista-merc"><li class="vazio">Carregando as manchetes…</li></ul>
   <details class="mais" id="merc-mais" hidden><summary>Ver mais manchetes</summary><ul class="feed" id="lista-merc2"></ul></details>
 </section>
 
@@ -232,7 +259,7 @@ button,select{font:inherit;color:inherit}
 .dividas{background:var(--soft);border-block:1px solid var(--line)}
 .dividas .wrap{padding-block:clamp(28px,4vw,56px)}
 .seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;padding:3px;gap:2px}
-.seg button{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:transparent;font-weight:700;cursor:pointer;white-space:nowrap}
+.seg button{min-height:44px;padding:0 14px;border:0;border-radius:999px;background:transparent;font-weight:700;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .barras{list-style:none;margin:18px 0 0;padding:0;columns:2 30em;column-gap:48px}
 .dv{break-inside:avoid;display:grid;grid-template-columns:2em minmax(0,9.5em) minmax(0,1fr) 5.8em;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
@@ -309,6 +336,7 @@ button,select{font:inherit;color:inherit}
     <p><b>Time no Vermelho</b></p>
     <p>Site independente de torcedor, sem ligação com FIFA, CBF ou Anresf. Os dados são públicos e vêm da <a href="https://knowledge.fifa.com/registration-bans">lista de punições da FIFA</a>, do <a href="https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso/painel-de-solvencia">painel de solvência da Anresf</a> e de manchetes do Google Notícias, sempre com link para o veículo que publicou.</p>
     <p id="rod-data"></p>
+    <p>Versão 3 · dezembro de 2026</p>
   </div>
   <div>
     <p>Do mesmo criador</p>
@@ -336,6 +364,17 @@ const pl = (n, s, p) => (n === 1 ? s : p);
 const sigla = (nome) => nome.normalize('NFD').replace(/[^A-Za-z]/g, '').slice(0, 3).toUpperCase();
 const fmtValor = (v) => v >= 1000 ? `R$ ${(v / 1000).toFixed(2).replace('.', ',')} bi` : `R$ ${v >= 10 ? Math.round(v) : v.toFixed(1).replace('.', ',')} mi`;
 const hora = (iso) => (iso ? `${fmtData(iso)} às ${String(iso).slice(11, 16)}` : '');
+const quando = (iso) => { const n = dias(iso); return n === 0 ? 'hoje' : n === 1 ? 'ontem' : n < 7 ? `há ${n} dias` : fmtData(iso); };
+const relHora = (iso) => {
+  if (!iso) return '';
+  const min = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+  if (!Number.isFinite(min) || min < 0) return `em ${hora(iso)}`;
+  if (min < 2) return `agora há pouco (${String(iso).slice(11, 16)})`;
+  if (min < 60) return `há ${min} minutos (${String(iso).slice(11, 16)})`;
+  if (min < 24 * 60) { const h = Math.round(min / 60); return `há ${h} ${pl(h, 'hora', 'horas')} (${String(iso).slice(11, 16)})`; }
+  return `em ${hora(iso)}`;
+};
+const ROT_FILTRO = { todos: 'Tudo', chegada: 'Contratações', saida: 'Saídas', negociacao: 'Negociações', punicao: 'Transfer ban' };
 
 async function carregar() {
   const q = `?t=${Date.now()}`;
@@ -372,12 +411,18 @@ function montar() {
   const idsAn = new Set(anresf.punicoes.map((p) => p.id));
   const soAn = [...idsAn].filter((id) => !idsFifa.has(id)).length;
   const top = fifa.clubes[0];
+  const lideres = top ? fifa.clubes.filter((c) => c.punicoes === top.punicoes) : [];
+  const nomesLid = lideres.map((c) => c.nome);
+  const juntos = nomesLid.length > 1 ? `${nomesLid.slice(0, -1).join(', ')} e ${nomesLid[nomesLid.length - 1]}` : nomesLid[0];
+  const fraseLid = !top ? '' : lideres.length > 1
+    ? ` ${juntos} lideram, com ${top.punicoes} ${pl(top.punicoes, 'punição', 'punições')} da FIFA em vigor cada.`
+    : ` ${juntos} lidera, com ${top.punicoes} ${pl(top.punicoes, 'punição', 'punições')} da FIFA em vigor.`;
   $('#manchete').textContent = `${idsFifa.size + soAn} clubes brasileiros estão proibidos de registrar jogadores`;
-  $('#resumo').textContent = `${idsFifa.size} na lista da FIFA${soAn ? ` e mais ${soAn} ${pl(soAn, 'bloqueado', 'bloqueados')} pela Anresf` : ''}.` + (top ? ` ${top.nome} lidera, com ${top.punicoes} ${pl(top.punicoes, 'punição', 'punições')} da FIFA em vigor.` : '');
+  $('#resumo').textContent = `${idsFifa.size} na lista da FIFA${soAn ? ` e mais ${soAn} ${pl(soAn, 'bloqueado', 'bloqueados')} pela Anresf` : ''}.${fraseLid}`;
   contar($('#n-fifa'), idsFifa.size, 0);
   contar($('#n-anresf'), idsAn.size, 0);
   contar($('#n-divida'), anresf.dividas.total_bi, 2);
-  $('#carimbo').textContent = `Lista da FIFA conferida em ${hora(fifa.verificado_em)}. Dados da Anresf revisados em ${fmtData(anresf.atualizado_em)}.`;
+  $('#carimbo').textContent = `Lista da FIFA conferida ${relHora(fifa.verificado_em)}. Dados da Anresf revisados em ${fmtData(anresf.atualizado_em)}.`;
   $('#rod-data').textContent = `Última mudança na lista da FIFA: ${hora(fifa.mudou_em)}.`;
   primeira = false;
 
@@ -385,7 +430,7 @@ function montar() {
   $('#lista-fifa').innerHTML = fifa.clubes.map((c) => `
     <li><details class="ban"><summary>
       <span class="ini" aria-hidden="true">${esc(sigla(c.nome))}</span>
-      <span class="bn"><b>${esc(c.nome)}</b><small>${esc(c.uf)}</small><span class="sub">desde ${fmtData(c.desde)}, ${haDias(c.desde)}${c.ate_quitar ? ` · ${c.ate_quitar} até quitar` : ''}</span></span>
+      <span class="bn"><b>${esc(c.nome)}</b><small>${esc(c.uf)}</small><span class="sub">desde ${fmtData(c.desde)}, ${haDias(c.desde)}${!c.ate_quitar ? '' : c.punicoes === 1 ? ' · só cai pagando' : c.ate_quitar === c.punicoes ? ' · todas só caem pagando' : ` · ${c.ate_quitar} só ${pl(c.ate_quitar, 'cai', 'caem')} pagando`}</span></span>
       <span class="cnt" aria-label="${c.punicoes} ${pl(c.punicoes, 'punição', 'punições')}">${c.punicoes}</span>
       <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </summary><div class="bd">
@@ -420,7 +465,10 @@ function montar() {
 
   const sel = $('#time');
   const todos = [...IDX.values()].sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
-  sel.innerHTML = todos.map((x) => `<option value="${esc(x.id)}">${esc(x.nome)}</option>`).join('');
+  const opt = (x) => `<option value="${esc(x.id)}">${esc(x.nome)}</option>`;
+  const punidos = todos.filter((x) => x.fifa || x.anresf);
+  const demais = todos.filter((x) => !(x.fifa || x.anresf));
+  sel.innerHTML = `<optgroup label="Proibidos de registrar (${punidos.length})">${punidos.map(opt).join('')}</optgroup><optgroup label="Demais clubes">${demais.map(opt).join('')}</optgroup>`;
   let salvo = null;
   try { salvo = localStorage.getItem('tnv-time'); } catch (e) { salvo = null; }
   const inicial = lerHash() || escolhido || (IDX.has(salvo) ? salvo : null) || (top ? top.id : todos[0].id);
@@ -443,8 +491,9 @@ function dividas() {
   document.querySelectorAll('.seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === serie)));
 }
 
+const outros = (m) => (m.outros ? `<span class="outros">e mais ${m.outros} ${pl(m.outros, 'veículo', 'veículos')}</span>` : '');
 const itemMerc = (m, comClube) => `<li>
-    <div class="meta"><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span>${comClube ? `<a href="#${esc(m.id)}">${esc(m.nome)}</a>` : ''}<span>${esc(m.fonte)} · ${fmtData(m.data)}</span></div>
+    <div class="meta"><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span>${comClube ? `<a href="#${esc(m.id)}">${esc(m.nome)}</a>` : ''}<span>${esc(m.fonte)} · ${quando(m.data)}</span>${outros(m)}</div>
     <a class="tit" href="${esc(m.link)}" target="_blank" rel="noopener">${esc(m.titulo)}</a></li>`;
 
 function radar() {
@@ -458,7 +507,13 @@ function radar() {
   $('#lista-merc').innerHTML = lista.slice(0, 12).map((m) => itemMerc(m, true)).join('') || (todos.length ? '<li class="vazio">Nada desse tipo nos últimos dias.</li>' : '');
   $('#lista-merc2').innerHTML = lista.slice(12, 80).map((m) => itemMerc(m, true)).join('');
   $('#merc-mais').hidden = lista.length <= 12;
-  document.querySelectorAll('.filtros button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.t === tipoMerc)));
+  document.querySelectorAll('.filtros button').forEach((b) => {
+    const t = b.dataset.t;
+    const qtd = t === 'todos' ? todos.length : todos.filter((m) => m.tipo === t).length;
+    b.innerHTML = `${esc(ROT_FILTRO[t])}<span class="n">${qtd}</span>`;
+    b.hidden = t !== 'todos' && qtd === 0 && tipoMerc !== t;
+    b.setAttribute('aria-pressed', String(t === tipoMerc));
+  });
 }
 
 function lerHash() {
@@ -493,7 +548,7 @@ function escolher(id) {
   const noticias = (D.merc.itens || []).filter((m) => m.id === id);
   if (noticias.length) {
     const reforco = proibido && noticias.some((m) => m.tipo === 'chegada' && m.sujeito && !m.comissao);
-    linhas.push(['Mercado', `${reforco ? '<p class="alerta"><b>Contratou, mas não pode registrar.</b> Com punição em vigor, reforço novo só é inscrito depois que todas caírem.</p>' : ''}<ul class="mini-feed">${noticias.slice(0, 3).map((m) => `<li><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span> <a href="${esc(m.link)}" target="_blank" rel="noopener">${esc(m.titulo)}</a><small>${esc(m.fonte)} · ${fmtData(m.data)}</small></li>`).join('')}</ul>`]);
+    linhas.push(['Mercado', `${reforco ? '<p class="alerta"><b>Contratou, mas não pode registrar.</b> Com punição em vigor, reforço novo só é inscrito depois que todas caírem.</p>' : ''}<ul class="mini-feed">${noticias.slice(0, 3).map((m) => `<li><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span> <a href="${esc(m.link)}" target="_blank" rel="noopener">${esc(m.titulo)}</a><small>${esc(m.fonte)} · ${quando(m.data)}${m.outros ? ` · e mais ${m.outros} ${pl(m.outros, 'veículo', 'veículos')}` : ''}</small></li>`).join('')}</ul>`]);
   } else if (proibido && (D.merc.itens || []).length) {
     linhas.push(['Mercado', `<p>Nenhuma manchete de contratação ou venda nos últimos ${D.merc.janela_dias} dias.</p>`]);
   }
@@ -516,9 +571,11 @@ function escolher(id) {
     : `${x.nome} está fora das listas de punição da FIFA e da Anresf. E o seu time? ${SITE}#${x.id}`;
   $('#ficha').innerHTML = `<h3>${esc(x.nome)} ${selo}</h3>
     <ul class="linhas">${linhas.map(([k, v]) => `<li><span class="k">${esc(k)}</span><div class="v">${v}</div></li>`).join('')}</ul>
-    <div class="acoes"><a class="btn cheio" id="zap" href="https://wa.me/?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Mandar no WhatsApp</a><button class="btn" id="copiar" type="button">Copiar texto</button><span class="aviso" id="copiado" role="status"></span></div>`;
+    <div class="acoes"><a class="btn cheio" id="zap" href="https://wa.me/?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Mandar no WhatsApp</a><button class="btn" id="copiar" type="button">${navigator.share ? 'Compartilhar' : 'Copiar texto'}</button><span class="aviso" id="copiado" role="status"></span></div>`;
+  const copiar = () => navigator.clipboard.writeText(msg).then(() => { $('#copiado').textContent = 'Texto copiado.'; }, () => { $('#copiado').textContent = msg; });
   $('#copiar').addEventListener('click', () => {
-    navigator.clipboard.writeText(msg).then(() => { $('#copiado').textContent = 'Texto copiado.'; }, () => { $('#copiado').textContent = msg; });
+    if (navigator.share) navigator.share({ title: `${x.nome} no Time no Vermelho`, text: msg }).catch((e) => { if (e && e.name !== 'AbortError') copiar(); });
+    else copiar();
   });
 }
 
@@ -534,6 +591,25 @@ botao.addEventListener('click', async () => {
   botao.removeAttribute('aria-busy');
   setTimeout(() => { rotulo.textContent = 'Atualizar'; }, 2500);
 });
+
+$('#cta').addEventListener('click', (e) => {
+  e.preventDefault();
+  $('#meu-time').scrollIntoView({ behavior: reduz ? 'auto' : 'smooth', block: 'start' });
+  setTimeout(() => $('#time').focus({ preventScroll: true }), reduz ? 0 : 450);
+});
+
+const SECOES = ['meu-time', 'fifa', 'mercado', 'brasil', 'dividas', 'historico', 'entenda'];
+const marcar = (id) => {
+  document.querySelectorAll('.nav a, .abas a').forEach((a) => { if (a.getAttribute('href') === `#${id}`) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+  const ativa = document.querySelector(`.abas a[href="#${id}"]`), barra = $('#abas');
+  if (ativa && barra && barra.offsetParent) barra.scrollTo({ left: ativa.offsetLeft - barra.clientWidth / 2 + ativa.clientWidth / 2, behavior: reduz ? 'auto' : 'smooth' });
+};
+if ('IntersectionObserver' in window) {
+  const espiao = new IntersectionObserver((entradas) => {
+    for (const en of entradas) if (en.isIntersecting) marcar(en.target.id);
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  SECOES.forEach((id) => { const el = document.getElementById(id); if (el) espiao.observe(el); });
+}
 
 function erro() {
   $('#resumo').innerHTML = 'Não deu para carregar os dados agora. <button class="btn" type="button" id="denovo" style="color:#fff;border-color:#fff;min-height:36px">Tentar de novo</button>';
