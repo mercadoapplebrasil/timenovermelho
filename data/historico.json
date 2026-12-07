@@ -1,0 +1,257 @@
+{
+  "desde": "2026-12-07",
+  "eventos": [
+    {
+      "data": "2026-12-07",
+      "tipo": "nova",
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "uf": "AM",
+      "qtd": 2,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-12-04",
+      "tipo": "nova",
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "uf": "AM",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-12-03",
+      "tipo": "nova",
+      "id": "santos",
+      "nome": "Santos",
+      "uf": "SP",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-12-01",
+      "tipo": "nova",
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "uf": "SP",
+      "qtd": 6,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-12-01",
+      "tipo": "entrou",
+      "id": "sport",
+      "nome": "Sport",
+      "uf": "PE",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-11-13",
+      "tipo": "nova",
+      "id": "gremio",
+      "nome": "Grêmio",
+      "uf": "RS",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-11-13",
+      "tipo": "nova",
+      "id": "internacional",
+      "nome": "Internacional",
+      "uf": "RS",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-11-06",
+      "tipo": "nova",
+      "id": "gremio",
+      "nome": "Grêmio",
+      "uf": "RS",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-11-05",
+      "tipo": "entrou",
+      "id": "flamengo-se",
+      "nome": "Flamengo-SE",
+      "uf": "SE",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-11-02",
+      "tipo": "nova",
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "uf": "AM",
+      "qtd": 2,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-10-29",
+      "tipo": "nova",
+      "id": "internacional",
+      "nome": "Internacional",
+      "uf": "RS",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-10-26",
+      "tipo": "entrou",
+      "id": "atletico-go",
+      "nome": "Atlético-GO",
+      "uf": "GO",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-10-26",
+      "tipo": "nova",
+      "id": "gremio",
+      "nome": "Grêmio",
+      "uf": "RS",
+      "qtd": 2,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-10-20",
+      "tipo": "nova",
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "uf": "AM",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-10-16",
+      "tipo": "entrou",
+      "id": "retro",
+      "nome": "Retrô",
+      "uf": "PE",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-10-09",
+      "tipo": "nova",
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "uf": "CE",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-10-09",
+      "tipo": "entrou",
+      "id": "gremio",
+      "nome": "Grêmio",
+      "uf": "RS",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-10-09",
+      "tipo": "nova",
+      "id": "santos",
+      "nome": "Santos",
+      "uf": "SP",
+      "qtd": 3,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-10-08",
+      "tipo": "entrou",
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "uf": "CE",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-10-08",
+      "tipo": "entrou",
+      "id": "santos",
+      "nome": "Santos",
+      "uf": "SP",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-10-02",
+      "tipo": "entrou",
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "uf": "AM",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-09-17",
+      "tipo": "nova",
+      "id": "internacional",
+      "nome": "Internacional",
+      "uf": "RS",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-08-25",
+      "tipo": "entrou",
+      "id": "internacional",
+      "nome": "Internacional",
+      "uf": "RS",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-07-21",
+      "tipo": "nova",
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "uf": "SP",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-06-01",
+      "tipo": "entrou",
+      "id": "figueirense",
+      "nome": "Figueirense",
+      "uf": "SC",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2026-05-21",
+      "tipo": "entrou",
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "uf": "SP",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2025-09-12",
+      "tipo": "entrou",
+      "id": "miramar-pb",
+      "nome": "Miramar-PB",
+      "uf": "PB",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    },
+    {
+      "data": "2020-01-22",
+      "tipo": "entrou",
+      "id": "colorado-pr",
+      "nome": "Colorado-PR",
+      "uf": "PR",
+      "qtd": 1,
+      "origem": "inicio-fifa"
+    }
+  ]
+}

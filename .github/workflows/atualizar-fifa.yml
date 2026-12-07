@@ -1,0 +1,49 @@
+name: Atualizar lista da FIFA
+
+on:
+  schedule:
+    # A FIFA atualiza a lista a cada 6 horas. Horários em UTC (= 22h23, 4h23, 10h23 e 16h23 de Brasília).
+    - cron: '23 1,7,13,19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-fifa
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Baixar a lista direto da FIFA
+        id: direto
+        continue-on-error: true
+        run: node scripts/atualizar-fifa.mjs
+
+      - name: Plano B - baixar pela página da FIFA num navegador
+        if: steps.direto.outcome == 'failure'
+        run: |
+          npm install --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+          node scripts/atualizar-fifa.mjs --navegador
+
+      - name: Salvar no site se algo mudou
+        run: |
+          git config user.name "robo-time-no-vermelho"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Nada para salvar."
+            exit 0
+          fi
+          git commit -m "Lista da FIFA conferida em $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M')"
+          git push
