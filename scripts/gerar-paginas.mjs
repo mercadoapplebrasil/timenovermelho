@@ -24,6 +24,7 @@ const anresf = ler('data/anresf.json', null);
 const hist = ler('data/historico.json', { eventos: [] });
 const merc = ler('data/mercado.json', { itens: [] });
 const transf = ler('data/transferencias.json', null);
+const loja = ler('data/loja.json', { netshoes_rakuten: {}, mercadolivre_links: {} });
 if (!fifa || !anresf) { console.error('Faltam data/fifa.json ou data/anresf.json.'); process.exit(1); }
 
 const agora = process.env.AGORA ? new Date(process.env.AGORA) : new Date();
@@ -69,6 +70,38 @@ function listaClubes(base, atual) {
 }
 
 const MARCA = '<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="nivel"><path d="M0 35 Q8 30 16 35 T32 35 T48 35 T64 35 V64 H0Z"/></clipPath></defs><circle cx="32" cy="32" r="28" fill="#fff"/><path d="M32 18.5l10.3 7.5-3.9 12.1H25.6L21.7 26z" fill="#1d1415"/><path d="M32 4v8.5M55 18.5l-7.6 4.6M9 18.5l7.6 4.6M57.5 42l-8-2.5M6.5 42l8-2.5" stroke="#1d1415" stroke-width="3"/><circle cx="32" cy="32" r="28" fill="#c8102e" clip-path="url(#nivel)"/><circle cx="32" cy="32" r="28" fill="none" stroke="#1d1415" stroke-width="3.2"/></svg>';
+
+// ---------- Loja do Torcedor (links de compra; viram afiliados quando data/loja.json tiver os ids) ----------
+const TERMO = {
+  'amazonas': 'camisa amazonas fc', 'america-mg': 'camisa america mineiro', 'athletic-club': 'camisa athletic club sao joao del rei',
+  'athletico-pr': 'camisa athletico paranaense', 'atletico-go': 'camisa atletico goianiense', 'atletico-mg': 'camisa atletico mineiro',
+  'botafogo-sp': 'camisa botafogo ribeirao preto', 'ceara': 'camisa ceara sporting', 'crb': 'camisa crb alagoas',
+  'fortaleza': 'camisa fortaleza ec', 'guarani': 'camisa guarani campinas', 'juventude': 'camisa juventude caxias',
+  'operario-pr': 'camisa operario ferroviario', 'rb-bragantino': 'camisa red bull bragantino', 'remo': 'camisa clube do remo',
+  'santos': 'camisa santos fc', 'sao-bernardo': 'camisa sao bernardo fc', 'sao-paulo': 'camisa sao paulo fc',
+  'sport': 'camisa sport recife', 'vasco': 'camisa vasco da gama', 'vila-nova': 'camisa vila nova goiania', 'vitoria': 'camisa ec vitoria'
+};
+const semAcentoTexto = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+function blocoLoja(x) {
+  const d = divisao(x);
+  if (d === 'O') return ''; // divisões menores e nomes ambíguos ficam sem loja
+  const termo = TERMO[x.id] || `camisa ${semAcentoTexto(x.nome).toLowerCase()}`;
+  const links = [];
+  if (d === 'A') {
+    const ns = `https://www.netshoes.com.br/busca?q=${encodeURIComponent(termo)}`;
+    const rk = loja.netshoes_rakuten || {};
+    const af = !!(rk.id && rk.mid);
+    links.push({ rotulo: 'Ver na Netshoes', url: af ? `https://click.linksynergy.com/deeplink?id=${encodeURIComponent(rk.id)}&mid=${encodeURIComponent(rk.mid)}&murl=${encodeURIComponent(ns)}` : ns, af });
+  }
+  const mlAf = (loja.mercadolivre_links || {})[x.id];
+  links.push({ rotulo: mlAf ? 'Camisa no Mercado Livre' : 'Ver no Mercado Livre', url: mlAf || `https://lista.mercadolivre.com.br/${termo.replace(/\s+/g, '-')}`, af: !!mlAf });
+  const algumAf = links.some((l) => l.af);
+  return `<section class="bloco" id="loja" aria-labelledby="t-loja"><h2 id="t-loja">Loja do torcedor</h2>
+    <p>Camisa e produtos do ${esc(x.nome)} para comprar online.</p>
+    <div class="acoes">${links.map((l, i) => `<a class="btn${i === 0 ? ' cheio' : ''}" href="${esc(l.url)}" target="_blank" rel="${l.af ? 'sponsored nofollow noopener' : 'nofollow noopener'}">${l.rotulo}</a>`).join('')}</div>
+    ${algumAf ? '<p class="miudo">Links de afiliado: o site ganha uma comissão se você comprar, sem custo a mais para você.</p>' : ''}
+  </section>`;
+}
 
 // ---------- dados do cartão de compartilhamento (imagem de cada clube) ----------
 function cartao(x) {
@@ -278,6 +311,7 @@ function pagina(x) {
   ${blocoDv}
   ${blocoMerc}
   ${blocoJanela}
+  ${blocoLoja(x)}
   ${blocoFaq}
   <section class="bloco" id="mandar" aria-labelledby="t-mandar"><h2 id="t-mandar">Mandar para a galera</h2>
     <div class="acoes"><a class="btn cheio" href="https://wa.me/?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Mandar no WhatsApp</a><button class="btn" id="copiar" type="button" data-texto="${esc(msg)}">Copiar texto</button><span class="aviso" id="copiado" role="status"></span></div>
@@ -396,7 +430,8 @@ gravar('sobre/index.html', casca('Sobre o Time no Vermelho: fontes, atualizaçã
   </section>
   <section class="bloco" aria-labelledby="t-priv"><h2 id="t-priv">Privacidade</h2>
     <p>O site não pede cadastro e não usa cookies de rastreamento. Ele só guarda, no seu próprio navegador, o time que você escolheu, para abrir direto nele na próxima visita.</p>
-    <p>As fontes de letra vêm do Google Fonts. Os links de notícias e fontes levam a outros sites, que têm regras próprias.</p>
+    <p>As fontes de letra vêm do Google Fonts. Os links de notícias, fontes e lojas levam a outros sites, que têm regras próprias.</p>
+    <p>As páginas de clube têm links para lojas online. Quando um link é de afiliado, a página avisa: o site ganha uma comissão se você comprar, sem custo a mais para você.</p>
   </section>
   <section class="bloco" aria-labelledby="t-indep"><h2 id="t-indep">Independência</h2>
     <p>O Time no Vermelho não tem ligação com FIFA, CBF, Anresf ou clubes. Os dados são públicos e cada página indica a fonte.</p>

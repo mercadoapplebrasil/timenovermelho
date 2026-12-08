@@ -1,0 +1,5 @@
+{
+  "_leia": "Loja do Torcedor nas páginas de clube. Netshoes: preencha id e mid do Rakuten Advertising e todos os links viram de afiliado. Mercado Livre: cole o link de afiliado da camisa de cada clube (gerado no painel de afiliados) em mercadolivre_links, com o id do clube (ex.: corinthians). Sem link, a página usa a busca normal, sem comissão.",
+  "netshoes_rakuten": { "id": "", "mid": "" },
+  "mercadolivre_links": {}
+}
