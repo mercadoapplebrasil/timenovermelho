@@ -3,7 +3,7 @@
   "fonte_url": "https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso",
   "periodo": "1º Período (2026)",
   "datas": "5 de janeiro a 3 de março de 2026",
-  "atualizado_em": "2026-12-07T19:45:18-03:00",
+  "atualizado_em": "2026-12-08T02:36:07-03:00",
   "itens": [
     {
       "jogador": "Victor Gabriel da Conceição Ribeiro",
@@ -247,8 +247,8 @@
       "jogador": "Gebson Gomes dos Santos",
       "tipo": "Transferência",
       "vendedor": {
-        "id": "maringa-futebol-clube-pr",
-        "nome": "Maringa Futebol Clube-PR",
+        "id": "maringa",
+        "nome": "Maringá",
         "cbf": "Maringa Futebol Clube S.a.f. - PR"
       },
       "comprador": {
