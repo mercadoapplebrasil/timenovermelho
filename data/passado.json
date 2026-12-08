@@ -2,40 +2,214 @@
   "_leia": "Punições antigas da FIFA, de antes de o robô começar a conferir a lista (07/12/2026), levantadas no noticiário. Cada linha tem fonte. fim = dia em que a FIFA tirou a punição; ano = quando só se sabe o ano. Daqui para a frente o robô anota sozinho em historico.json. Para corrigir ou completar, peça ao Claude.",
   "atualizado_em": "2026-12-08",
   "clubes": {
-    "sao-paulo": [
-      { "fim": "2026-11-12", "motivo": "dívida com um empresário ligado a Giuliano Galoppo", "fonte": "Gazeta Esportiva", "link": "https://www.gazetaesportiva.com/times/sao-paulo/fifa-retira-transfer-ban-do-sao-paulo-apos-quitacao-de-divida-ligada-a-galoppo/" },
-      { "inicio": "2025-08-25", "motivo": "dívida pela contratação de Bobadilla", "fonte": "SBT News", "link": "https://sbtnews.sbt.com.br/noticia/brasil/transfer-ban-entenda-punicao-da-fifa-que-impede-sao-paulo-e-corinthians-de-contratar-jogadores" }
+    "athletic-club": [
+      {
+        "inicio": "2025-01-06",
+        "motivo": "dívida com o Moreirense, de Portugal, pelo meia Wallisson",
+        "fonte": "Tribuna de Minas",
+        "link": "https://tribunademinas.com.br/noticias/esportes/14-01-2025/punido-athletic-transfer-ban.html?amp=1"
+      }
     ],
-    "botafogo": [
-      { "inicio": "2026-04-20", "fim": "2026-07-15", "motivo": "punições de 2026 derrubadas depois que a FIFA reconheceu a recuperação judicial da SAF", "fonte": "Super Rádio Tupi", "link": "https://www.tupi.fm/esportes/botafogo-derruba-todos-os-transfer-bans-e-fica-livre-para-contratar/" },
-      { "inicio": "2025-12-31", "fim": "2026-02-06", "motivo": "dívida com o Atlanta United pela compra de Thiago Almada", "fonte": "TNH1", "link": "https://www.tnh1.com.br/noticia/nid/botafogo-quita-divida-deixa-transfer-ban-da-fifa-e-pode-inscrever-atletas/" },
-      { "inicio": "2025-03-26", "fim": "2025-03-28", "motivo": "parcela da compra de Segovinha ao Guaraní, do Paraguai", "fonte": "Metrópoles", "link": "https://www.metropoles.com/esportes/fifa-reconhece-pagamento-e-retira-botafogo-da-lista-de-transfer-ban" }
-    ],
-    "cuiaba": [
-      { "fim": "2026-10-15", "motivo": "dívida com o ex-técnico Petit", "fonte": "Times Brasil", "link": "https://timesbrasil.com.br/esportes/cuiaba-quita-divida-de-r-55-milhoes-com-ex-tecnico-encerra-transfer-ban-da-fifa-e-cobra-r-45-milhoes-de-gigantes-brasileiros/" }
-    ],
-    "crb": [
-      { "inicio": "2026-05-27", "fim": "2026-07-31", "motivo": "processo disciplinar encerrado depois que o clube cumpriu as exigências da FIFA", "fonte": "TNH1", "link": "https://www.tnh1.com.br/noticia/nid/fifa-retira-transfer-ban-e-crb-pode-inscrever-reforcos-para-a-serie-b/" }
+    "athletico-pr": [
+      {
+        "ano": 2020,
+        "motivo": "contratação de Rony (caso Albirex Niigata); punição de duas janelas, depois revista pela Corte Arbitral do Esporte",
+        "fonte": "Tribuna PR",
+        "link": "https://www.tribunapr.com.br/esportes/athletico/athletico-surpreso-decisao-fifa-caso-rony/"
+      }
     ],
     "atletico-mg": [
-      { "ano": 2022, "motivo": "contratação de Nacho Fernández", "fonte": "Diário do Nordeste", "link": "https://diariodonordeste.verdesmares.com.br/jogada/transferban-da-fifa-triste-realidade-do-futebol-brasileiro-com-fortaleza-ceara-e-outros-gigantes-1.3798465" }
+      {
+        "ano": 2023,
+        "motivo": "dívida com o Sevilla pela compra de Guilherme Arana; o clube pagou e voltou a registrar no começo da temporada",
+        "fonte": "Lance!",
+        "link": "https://www.lance.com.br/atletico-mineiro/atletico-mg-quita-divida-com-o-sevilla-esp-sobre-a-contratacao-de-guilherme-arana-e-podera-registrar-reforcos.html"
+      },
+      {
+        "ano": 2022,
+        "motivo": "dívida com o River Plate pela compra de Nacho Fernández",
+        "fonte": "Lance!",
+        "link": "https://www.lance.com.br/atletico-mineiro/atletico-mg-sofre-transfer-ban-da-fifa-por-divida-com-o-river-plate.html"
+      }
     ],
-    "londrina": [
-      { "ano": 2024, "motivo": "apareceu na primeira lista pública da FIFA, em janeiro de 2024; o clube disse que já tinha pago", "fonte": "Gazeta Esportiva", "link": "https://www.gazetaesportiva.com/times/londrina/fifa-lanca-plataforma-de-equipes-proibidas-de-contratar-dois-brasileiros-estao-presentes/" }
-    ],
-    "internacional": [
-      { "fim": "2025-12-10", "motivo": "o clube pagou a dívida", "fonte": "Band", "link": "https://www.band.com.br/esportes/internacional-paga-divida-e-fifa-retira-transfer-ban-202512101538" }
-    ],
-    "santos": [
-      { "fim": "2026-02-27", "motivo": "dívida com o Arouca, de Portugal", "fonte": "90min", "link": "https://www.90min.com/pt-br/santos-ja-pode-inscrever-reforco-apos-fim-transfer-ban-fifa-saiba-mais" },
-      { "fim": "2024-02-26", "motivo": "rescisão do técnico Fabián Bustos", "fonte": "Lance!", "link": "https://www.lance.com.br/santos/santos-corre-para-inscrever-reforcos-apos-fim-do-transfer-ban.html" }
-    ],
-    "corinthians": [
-      { "inicio": "2025-08-12", "fim": "2026-01-09", "motivo": "dívida com o Santos Laguna pela compra de Félix Torres", "fonte": "Super Rádio Tupi", "link": "https://www.tupi.fm/esportes/corinthians-consegue-reverter-o-transfer-ban-e-pode-inscrever-jogadores/" }
+    "botafogo": [
+      {
+        "inicio": "2026-04-20",
+        "fim": "2026-07-15",
+        "motivo": "punições de 2026 derrubadas depois que a FIFA reconheceu a recuperação judicial da SAF",
+        "fonte": "Super Rádio Tupi",
+        "link": "https://www.tupi.fm/esportes/botafogo-derruba-todos-os-transfer-bans-e-fica-livre-para-contratar/"
+      },
+      {
+        "inicio": "2025-12-31",
+        "fim": "2026-02-06",
+        "motivo": "dívida com o Atlanta United pela compra de Thiago Almada",
+        "fonte": "TNH1",
+        "link": "https://www.tnh1.com.br/noticia/nid/botafogo-quita-divida-deixa-transfer-ban-da-fifa-e-pode-inscrever-atletas/"
+      },
+      {
+        "inicio": "2025-03-26",
+        "fim": "2025-03-28",
+        "motivo": "parcela da compra de Segovinha ao Guaraní, do Paraguai",
+        "fonte": "Metrópoles",
+        "link": "https://www.metropoles.com/esportes/fifa-reconhece-pagamento-e-retira-botafogo-da-lista-de-transfer-ban"
+      }
     ],
     "ceara": [
-      { "inicio": "2026-06-17", "fim": "2026-06-17", "motivo": "compra de Lucas Rian; revogada no mesmo dia", "fonte": "Diário do Nordeste", "link": "https://diariodonordeste.verdesmares.com.br/jogada/transferban-da-fifa-triste-realidade-do-futebol-brasileiro-com-fortaleza-ceara-e-outros-gigantes-1.3798465" },
-      { "fim": "2024-04-18", "motivo": "parcela da compra de Saulo Mineiro", "fonte": "O Povo", "link": "https://www.opovo.com.br/esportes/futebol/times/ceara/2024/04/18/fifa-retira-transfer-ban-e-ceara-fica-livre-para-contratar-a-um-dia-do-fim-da-janela.html" }
+      {
+        "inicio": "2026-06-17",
+        "fim": "2026-06-17",
+        "motivo": "compra de Lucas Rian; revogada no mesmo dia",
+        "fonte": "Diário do Nordeste",
+        "link": "https://diariodonordeste.verdesmares.com.br/jogada/transferban-da-fifa-triste-realidade-do-futebol-brasileiro-com-fortaleza-ceara-e-outros-gigantes-1.3798465"
+      },
+      {
+        "fim": "2024-04-18",
+        "motivo": "parcela da compra de Saulo Mineiro",
+        "fonte": "O Povo",
+        "link": "https://www.opovo.com.br/esportes/futebol/times/ceara/2024/04/18/fifa-retira-transfer-ban-e-ceara-fica-livre-para-contratar-a-um-dia-do-fim-da-janela.html"
+      }
+    ],
+    "corinthians": [
+      {
+        "inicio": "2025-08-12",
+        "fim": "2026-01-09",
+        "motivo": "dívida com o Santos Laguna pela compra de Félix Torres",
+        "fonte": "Super Rádio Tupi",
+        "link": "https://www.tupi.fm/esportes/corinthians-consegue-reverter-o-transfer-ban-e-pode-inscrever-jogadores/"
+      }
+    ],
+    "coritiba": [
+      {
+        "inicio": "2022-05-02",
+        "fim": "2022-07-06",
+        "motivo": "dívida com o atacante Ezequiel Cerutti",
+        "fonte": "Um Dois Esportes",
+        "link": "https://www.umdoisesportes.com.br/coritiba/joel-malucelli-quita-divida-transfer-ban-coritiba/"
+      }
+    ],
+    "crb": [
+      {
+        "inicio": "2026-05-27",
+        "fim": "2026-07-31",
+        "motivo": "processo disciplinar encerrado depois que o clube cumpriu as exigências da FIFA",
+        "fonte": "TNH1",
+        "link": "https://www.tnh1.com.br/noticia/nid/fifa-retira-transfer-ban-e-crb-pode-inscrever-reforcos-para-a-serie-b/"
+      }
+    ],
+    "cruzeiro": [
+      {
+        "fim": "2022-01-24",
+        "motivo": "dívidas pelas contratações de Arrascaeta, Riascos e Sóbis, pagas pelo clube",
+        "fonte": "Goal",
+        "link": "https://www.goal.com/br/not%C3%ADcias/cruzeiro-paga-dividas-por-riascos-e-arrascaeta-e-esta-livre-para-registrar-reforcos/blt28190eac6b8f3674"
+      },
+      {
+        "fim": "2020-10-27",
+        "motivo": "dívida com o Zorya, da Ucrânia, pela compra de Willian",
+        "fonte": "Gazeta Esportiva",
+        "link": "https://www.gazetaesportiva.com/?p=2930480"
+      }
+    ],
+    "cuiaba": [
+      {
+        "fim": "2026-10-15",
+        "motivo": "dívida com o ex-técnico Petit",
+        "fonte": "Times Brasil",
+        "link": "https://timesbrasil.com.br/esportes/cuiaba-quita-divida-de-r-55-milhoes-com-ex-tecnico-encerra-transfer-ban-da-fifa-e-cobra-r-45-milhoes-de-gigantes-brasileiros/"
+      }
+    ],
+    "goias": [
+      {
+        "inicio": "2026-08-04",
+        "fim": "2026-08-25",
+        "motivo": "compensação por formação do volante Jhonny Lucas, devida ao Sint-Truidense, da Bélgica",
+        "fonte": "Mais Goiás",
+        "link": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-esporte-clube/fim-do-transfer-ban-goias-pode-registrar-reforcos-novamente/"
+      }
+    ],
+    "internacional": [
+      {
+        "fim": "2025-12-10",
+        "motivo": "o clube pagou a dívida",
+        "fonte": "Band",
+        "link": "https://www.band.com.br/esportes/internacional-paga-divida-e-fifa-retira-transfer-ban-202512101538"
+      }
+    ],
+    "londrina": [
+      {
+        "ano": 2024,
+        "motivo": "apareceu na primeira lista pública da FIFA, em janeiro de 2024; o clube disse que já tinha pago",
+        "fonte": "Gazeta Esportiva",
+        "link": "https://www.gazetaesportiva.com/times/londrina/fifa-lanca-plataforma-de-equipes-proibidas-de-contratar-dois-brasileiros-estao-presentes/"
+      }
+    ],
+    "ponte-preta": [
+      {
+        "inicio": "2026-07-27",
+        "motivo": "dívida com o zagueiro Luis Haquin; foi a segunda punição da FIFA no ano",
+        "fonte": "Band",
+        "link": "https://www.band.com.br/band-multi/campinas-e-regiao/noticias/ponte-preta-sofre-novo-transfer-ban-da-fifa-por-divida-com-luis-haquin-202607271551"
+      }
+    ],
+    "santos": [
+      {
+        "fim": "2026-02-27",
+        "motivo": "dívida com o Arouca, de Portugal",
+        "fonte": "90min",
+        "link": "https://www.90min.com/pt-br/santos-ja-pode-inscrever-reforco-apos-fim-transfer-ban-fifa-saiba-mais"
+      },
+      {
+        "fim": "2024-02-26",
+        "motivo": "rescisão do técnico Fabián Bustos",
+        "fonte": "Lance!",
+        "link": "https://www.lance.com.br/santos/santos-corre-para-inscrever-reforcos-apos-fim-do-transfer-ban.html"
+      }
+    ],
+    "sao-paulo": [
+      {
+        "fim": "2026-11-12",
+        "motivo": "dívida com um empresário ligado a Giuliano Galoppo",
+        "fonte": "Gazeta Esportiva",
+        "link": "https://www.gazetaesportiva.com/times/sao-paulo/fifa-retira-transfer-ban-do-sao-paulo-apos-quitacao-de-divida-ligada-a-galoppo/"
+      },
+      {
+        "inicio": "2026-07-21",
+        "motivo": "parcela atrasada da compra de Marcos Antônio à Lazio",
+        "fonte": "O Liberal",
+        "link": "https://www.oliberal.com/esportes/sao-paulo-sofre-transfer-ban-da-fifa-por-atrasar-parcela-de-r-6-milhoes-por-marcos-antonio-1.1148318"
+      },
+      {
+        "inicio": "2025-08-25",
+        "motivo": "dívida pela contratação de Bobadilla",
+        "fonte": "SBT News",
+        "link": "https://sbtnews.sbt.com.br/noticia/brasil/transfer-ban-entenda-punicao-da-fifa-que-impede-sao-paulo-e-corinthians-de-contratar-jogadores"
+      }
+    ],
+    "vasco": [
+      {
+        "inicio": "2025-07-15",
+        "fim": "2025-07-23",
+        "motivo": "dívida com o Newell's Old Boys pela compra de Juan Sforza; suspensa por causa da recuperação judicial",
+        "fonte": "NetVasco",
+        "link": "https://www.netvasco.com.br/n/365891/fifa-suspende-transfer-ban-do-vasco-por-divida-com-o-newells-old-boys"
+      },
+      {
+        "inicio": "2025-05-19",
+        "fim": "2025-05-27",
+        "motivo": "dívida com o Nantes pela compra de Adson; suspensa por causa da recuperação judicial",
+        "fonte": "NetVasco",
+        "link": "https://www.netvasco.com.br/n/362648/vasco-informa-que-a-fifa-suspendeu-o-transfer-ban-sofrido-pelo-clube-por-divida-com-o-nantes"
+      }
+    ],
+    "vitoria": [
+      {
+        "inicio": "2026-08-04",
+        "fim": "2026-08-19",
+        "motivo": "dívida com o Portimonense ligada à venda de Wagner Leonardo ao Grêmio",
+        "fonte": "Bahia Notícias",
+        "link": "https://www.bahianoticias.com.br/esportes/vitoria/31427-vitoria-se-livra-de-transfer-ban-da-fifa-e-acionara-gremio-na-agencia-de-fair-play-entenda"
+      }
     ]
   }
 }

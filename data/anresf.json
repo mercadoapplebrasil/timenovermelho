@@ -513,6 +513,16 @@
       "obs": "Também tem bloqueio da Câmara de Resolução de Disputas da CBF desde 11/09/2026.",
       "fonte": "Máquina do Esporte",
       "fonte_url": "https://maquinadoesporte.com.br/?p=249365"
+    },
+    {
+      "id": "ponte-preta",
+      "nome": "Ponte Preta",
+      "uf": "SP",
+      "anunciado": "2026-11-27",
+      "credor": "atletas, comissão técnica e funcionários",
+      "motivo": "dívidas de 2026 em atraso (36 de 49 credores sem receber)",
+      "fonte": "Correio da Manhã",
+      "fonte_url": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/amp/340461-ponte-preta-tem-novo-bloqueio-para-registrar-novos-atletas.html"
     }
   ],
   "na_mira": {

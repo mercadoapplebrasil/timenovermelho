@@ -464,9 +464,9 @@
  {
   "id": "ponte-preta",
   "nome": "Ponte Preta",
-  "resposta": "mira",
+  "resposta": "sim",
   "fifa": 0,
-  "anresf": 0,
+  "anresf": 1,
   "divida": {
    "num": "235",
    "unidade": "mi",
