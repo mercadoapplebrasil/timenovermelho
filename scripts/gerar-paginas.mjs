@@ -131,13 +131,13 @@ function pagina(x) {
     const partes = [];
     if (f) partes.push(`${n} ${pl(n, 'punição', 'punições')} da FIFA em vigor`);
     if (an.length) partes.push('bloqueio da Anresf, a agência de fair play financeiro da CBF');
-    resposta = `<b>Sim.</b> ${N} não pode registrar jogadores novos: tem ${partes.join(' e ')}.`;
+    resposta = `<b class="sim">Sim</b> ${N} não pode registrar jogadores novos: tem ${partes.join(' e ')}.`;
     descricao = `Sim: ${nome} tem ${partes.join(' e ').replace(', a agência de fair play financeiro da CBF', '')} e não pode registrar jogadores novos.${dv ? ` Dívida de ${fmtValor(dv.valor)}.` : ''} Veja datas, mercado e dívida.`;
   } else if (mi) {
-    resposta = `<b>Não, mas está na mira.</b> ${N} não tem punição em vigor, mas recebeu da Anresf, em ${fmtData(anresf.na_mira.notificados_em)}, prazo de ${anresf.na_mira.prazo_dias} dias, até ${fmtData(somaDias(anresf.na_mira.notificados_em, anresf.na_mira.prazo_dias))}, para pagar dívida com ${esc(mi.credores)}.`;
+    resposta = `<b class="mira">Não, mas está na mira</b> ${N} não tem punição em vigor, mas recebeu da Anresf, em ${fmtData(anresf.na_mira.notificados_em)}, prazo de ${anresf.na_mira.prazo_dias} dias, até ${fmtData(somaDias(anresf.na_mira.notificados_em, anresf.na_mira.prazo_dias))}, para pagar dívida com ${esc(mi.credores)}.`;
     descricao = `${nome} não tem transfer ban em vigor, mas está na mira da Anresf por dívida com ${mi.credores}. Veja dívida, prazo e mercado.`;
   } else {
-    resposta = `<b>Não.</b> ${N} não aparece na lista de punições da FIFA e não tem bloqueio da Anresf.`;
+    resposta = `<b class="nao">Não</b> ${N} não aparece na lista de punições da FIFA e não tem bloqueio da Anresf.`;
     descricao = `${nome} não tem transfer ban da FIFA nem da Anresf. Veja a situação${dv ? ' e a dívida' : ''} do clube, atualizada todo dia.`;
   }
 
@@ -156,9 +156,11 @@ function pagina(x) {
   // FIFA
   let blocoFifa;
   if (f) {
-    const itens = (f.lista || []).map((l) => `<li><span>${fmtData(l.inicio)}</span><span>${l.periodos === 'ate-quitar' ? 'Só cai quando a dívida for paga' : `Dura até ${esc(l.periodos)} janelas, ou menos se a dívida for paga`}${l.publico && l.publico !== 'Masculino' ? ` · futebol ${esc(l.publico.toLowerCase())}` : ''}</span></li>`).join('');
+    const itensF = (f.lista || []).map((l) => `<li><span>${fmtData(l.inicio)}</span><span>${l.periodos === 'ate-quitar' ? 'Só cai quando a dívida for paga' : `Dura até ${esc(l.periodos)} janelas, ou menos se a dívida for paga`}${l.publico && l.publico !== 'Masculino' ? ` · futebol ${esc(l.publico.toLowerCase())}` : ''}</span></li>`);
+    const restoF = itensF.slice(3);
     blocoFifa = `<p>${N} aparece com <b>${n} ${pl(n, 'punição', 'punições')}</b> na lista oficial da FIFA de clubes proibidos de registrar jogadores. A mais antiga começou em ${fmtData(f.desde)}.</p>
-    <ul class="pun">${itens}</ul>
+    <ul class="pun">${itensF.slice(0, 3).join('')}</ul>
+    ${restoF.length ? `<details class="mais"><summary>${restoF.length === 1 ? 'Ver a outra punição' : `Ver as outras ${restoF.length} punições`}</summary><ul class="pun">${restoF.join('')}</ul></details>` : ''}
     <p class="miudo">A FIFA não divulga quem está cobrando. Cada cobrança vira uma punição separada, e o clube só volta a registrar quando resolver todas. <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">Lista oficial da FIFA</a></p>`;
   } else {
     blocoFifa = `<p>${N} não aparece na lista oficial da FIFA de clubes proibidos de registrar jogadores.</p>
@@ -194,10 +196,11 @@ function pagina(x) {
   const noticias = (merc.itens || []).filter((m) => m.id === x.id);
   if (noticias.length || acompanhado) {
     const reforco = ban && noticias.some((m) => m.tipo === 'chegada' && m.sujeito && !m.comissao);
-    const lis = noticias.slice(0, 6).map((m) => `<li><span><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span></span><a class="tit" href="${esc(m.link)}" rel="nofollow noopener" target="_blank">${esc(m.titulo)}</a><small>${esc(m.fonte)} · ${fmtData(m.data)}${m.outros ? ` · e mais ${m.outros} ${pl(m.outros, 'veículo', 'veículos')}` : ''}</small></li>`).join('');
+    const lisM = noticias.slice(0, 10).map((m) => `<li><span><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span></span><a class="tit" href="${esc(m.link)}" rel="nofollow noopener" target="_blank">${esc(m.titulo)}</a><small>${esc(m.fonte)} · ${fmtData(m.data)}${m.outros ? ` · e mais ${m.outros} ${pl(m.outros, 'veículo', 'veículos')}` : ''}</small></li>`);
+    const restoM = lisM.slice(3);
     blocoMerc = `<section class="bloco" id="mercado" aria-labelledby="t-mercado"><h2 id="t-mercado">Mercado</h2>
     ${reforco ? '<p class="alerta"><b>Contratou, mas não pode registrar.</b> Com punição em vigor, reforço novo só é inscrito depois que todas caírem.</p>' : ''}
-    ${lis ? `<ul class="feed">${lis}</ul>` : `<p>Nenhuma manchete de contratação ou venda nos últimos ${merc.janela_dias || 21} dias.</p>`}
+    ${lisM.length ? `<ul class="feed">${lisM.slice(0, 3).join('')}</ul>${restoM.length ? `<details class="mais"><summary>Ver mais ${restoM.length} ${pl(restoM.length, 'manchete', 'manchetes')}</summary><ul class="feed">${restoM.join('')}</ul></details>` : ''}` : `<p>Nenhuma manchete de contratação ou venda nos últimos ${merc.janela_dias || 21} dias.</p>`}
     <p class="miudo">Manchetes do Google Notícias dos últimos ${merc.janela_dias || 21} dias, com link para o veículo que publicou.</p>
   </section>`;
   }
@@ -209,9 +212,11 @@ function pagina(x) {
     const saiu = transf.itens.filter((t) => t.vendedor && t.vendedor.id === x.id);
     if (chegou.length || saiu.length) {
       const li = (t, chegada) => `<li>${esc(t.jogador)} <small>${chegada ? 'chegou' : 'saiu'} · ${esc(String(t.tipo || '').toLowerCase())} · ${chegada ? 'de' : 'para'} ${esc(chegada ? t.vendedor.nome : t.comprador.nome)}</small></li>`;
+      const movs = [...chegou.map((t) => li(t, true)), ...saiu.map((t) => li(t, false))];
       blocoJanela = `<section class="bloco" id="janela" aria-labelledby="t-janela"><h2 id="t-janela">Janela de transferências</h2>
     <p>Na janela de ${esc(transf.datas || transf.periodo)}, ${N} registrou na CBF ${chegou.length} ${pl(chegou.length, 'chegada', 'chegadas')} e ${saiu.length} ${pl(saiu.length, 'saída', 'saídas')}.</p>
-    <ul class="nomes">${chegou.map((t) => li(t, true)).join('')}${saiu.map((t) => li(t, false)).join('')}</ul>
+    <ul class="nomes">${movs.slice(0, 6).join('')}</ul>
+    ${movs.length > 6 ? `<details class="mais"><summary>${movs.length === 7 ? 'Ver a outra transferência' : `Ver as outras ${movs.length - 6} transferências`}</summary><ul class="nomes">${movs.slice(6).join('')}</ul></details>` : ''}
     <p class="miudo">Lista oficial de monitoramento da Anresf, sem valores. <a href="${esc(transf.fonte_url)}" rel="nofollow">Ver na Anresf</a></p>
   </section>`;
     }
@@ -300,6 +305,7 @@ function pagina(x) {
   ${nota ? `<p class="homonimo">${esc(nota)}</p>` : ''}
   <div class="placar" role="group" aria-label="Placar de ${N}">${ledFifa}${ledAn}${ledDv}</div>
   <p class="carimbo"><!--v-->Lista da FIFA conferida em ${hora(fifa.verificado_em)}.<!--/v--> Dados da Anresf revisados em ${fmtData(anresf.atualizado_em)}.</p>
+  <div class="acoes partilha"><a class="btn cheio" href="https://wa.me/?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Mandar no WhatsApp</a><button class="btn" id="copiar" type="button" data-texto="${esc(msg)}">Copiar texto</button><span class="aviso" id="copiado" role="status"></span></div>
 </div></section>
 <main class="wrap pag" id="conteudo">
   <section class="bloco" id="fifa" aria-labelledby="t-fifa"><h2 id="t-fifa">Na FIFA</h2>
@@ -313,9 +319,6 @@ function pagina(x) {
   ${blocoJanela}
   ${blocoLoja(x)}
   ${blocoFaq}
-  <section class="bloco" id="mandar" aria-labelledby="t-mandar"><h2 id="t-mandar">Mandar para a galera</h2>
-    <div class="acoes"><a class="btn cheio" href="https://wa.me/?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Mandar no WhatsApp</a><button class="btn" id="copiar" type="button" data-texto="${esc(msg)}">Copiar texto</button><span class="aviso" id="copiado" role="status"></span></div>
-  </section>
   <section class="bloco" id="clubes" aria-labelledby="t-clubes"><h2 id="t-clubes">Outros clubes</h2>
     <p class="miudo">Com bolinha vermelha, quem está proibido de registrar jogadores.</p>
     ${listaClubes('../', x.id)}
@@ -416,7 +419,7 @@ gravar('sobre/index.html', casca('Sobre o Time no Vermelho: fontes, atualizaçã
 </div></section>
 <main class="wrap pag" id="conteudo">
   <section class="bloco" aria-labelledby="t-fontes"><h2 id="t-fontes">De onde vêm os dados</h2>
-    <ul class="feed">
+    <ul class="fontes">
       <li><b>Punições da FIFA:</b> a <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">lista oficial de clubes proibidos de registrar jogadores</a>, conferida por um robô a cada 6 horas.</li>
       <li><b>Dívidas e atrasos:</b> o <a href="${esc(anresf.dividas.fonte_url)}" rel="nofollow">painel de solvência da Anresf</a>, a agência de fair play financeiro da CBF, revisado a cada nova publicação.</li>
       <li><b>Punições da Anresf:</b> decisões publicadas pela agência e noticiadas pela imprensa, com link para a fonte.</li>

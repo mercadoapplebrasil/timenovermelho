@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const RAIZ = new URL('../', import.meta.url);
 const arq = (p) => new URL(p, RAIZ);
-const VERSAO = 'v1'; // mude quando o desenho mudar, para redesenhar todas
+const VERSAO = 'v2'; // mude quando o desenho mudar, para redesenhar todas
 const cartoes = JSON.parse(readFileSync(arq('data/cartoes.json'), 'utf8'));
 let feitas = {};
 try { feitas = JSON.parse(readFileSync(arq('data/imagens.json'), 'utf8')); } catch (e) { feitas = {}; }
@@ -39,24 +39,25 @@ function html(c) {
 <style>
 *{box-sizing:border-box;margin:0}
 html,body{width:1200px;height:630px}
-body{background:#c8102e;color:#fff;font-family:Barlow,system-ui,sans-serif;position:relative;overflow:hidden}
-body::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(118deg,rgb(0 0 0/.08) 0 40px,transparent 40px 100px)}
+body{background:radial-gradient(90% 110% at 0% 0%,rgb(200 16 46/.5),transparent 60%),#141012;color:#fff;font-family:Barlow,system-ui,sans-serif;position:relative;overflow:hidden}
+body::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:#c8102e}
 .in{position:relative;height:100%;padding:44px 56px 48px;display:flex;flex-direction:column}
 .topo{display:flex;align-items:center;justify-content:space-between;gap:20px}
 .marca{display:flex;align-items:center;gap:12px;font-family:'Barlow Condensed';font-weight:800;font-size:34px;white-space:nowrap}
 .marca svg{width:50px;height:50px}
-.marca i{font-style:normal;color:#2a0a10}
-.url{font-weight:700;font-size:26px;color:#ffe2e6;white-space:nowrap}
+.marca i{font-style:normal;color:#ff4a5c}
+.url{font-weight:700;font-size:26px;color:#bdb1b4;white-space:nowrap}
 h1{font-family:'Barlow Condensed';font-weight:800;font-size:78px;line-height:.98;margin-top:26px;letter-spacing:-.01em;max-width:1040px}
 .resp{display:flex;align-items:center;gap:16px;margin-top:18px;font-size:30px;font-weight:700}
-.resp b{font-family:'Barlow Condensed';font-weight:800;font-size:40px;background:#fff;color:#c8102e;padding:2px 18px;border-radius:12px}
-.resp b.nao,.resp b.mira{background:#160b0d;color:#fff}
-.placar{margin-top:auto;background:#160b0d;border-radius:20px;padding:14px;display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:12px}
+.resp b{font-family:'Barlow Condensed';font-weight:800;font-size:40px;background:#c8102e;color:#fff;padding:2px 18px;border-radius:12px}
+.resp b.nao{background:#1e7a4c}
+.resp b.mira{background:#9a5b00}
+.placar{margin-top:auto;background:#0b0809;border:1px solid rgb(255 255 255/.08);border-radius:20px;padding:14px;display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:12px}
 .cel{background-color:#0d0506;background-image:radial-gradient(rgb(255 255 255/.07) 1px,transparent 1.5px);background-size:8px 8px;border-radius:12px;padding:14px 18px 16px}
 .led{font-family:Doto;font-weight:900;font-size:80px;line-height:1;color:#ff4a5c;text-shadow:0 0 18px rgb(255 40 60/.4);white-space:nowrap}
 .led small{font-size:.42em;margin:0 .08em}
 .led.apagado{color:#6d5458;text-shadow:none}
-.cel p{font-size:21px;color:#f2d6da;margin-top:8px;line-height:1.25}
+.cel p{font-size:21px;color:#d8cdcf;margin-top:8px;line-height:1.25}
 </style></head><body><div class="in">
 <div class="topo"><div class="marca">${MARCA}<span>Time no <i>Vermelho</i></span></div><div class="url">${esc(c.url)}</div></div>
 <h1>${esc(c.nome)} tem transfer ban?</h1>

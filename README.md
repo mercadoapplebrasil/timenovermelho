@@ -1,4 +1,4 @@
-# Time no Vermelho (timenovermelho.com.br) · versão 4
+# Time no Vermelho (timenovermelho.com.br) · versão 5
 
 Site de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores
 (transfer ban) pela FIFA e pela Anresf, e quanto cada clube das Séries A e B deve.
@@ -6,11 +6,17 @@ Tudo se atualiza sozinho, menos `data/anresf.json`.
 
 ## Páginas
 
-- `index.html`: página inicial (placar, lista da FIFA, radar de mercado, Anresf, dívidas, histórico, perguntas e a lista de clubes).
-- `<clube>/index.html`: uma página por clube (ex.: `/corinthians/`), com a resposta "tem transfer ban?", placar, punições, dívida, mercado, janela e perguntas. **Geradas pelo robô.**
+- `index.html`: página inicial, nesta ordem: manchete com placar → "E o seu time?" (escolha da divisão e do clube; a ficha só aparece depois da escolha) → "Proibidos agora" (FIFA + Anresf numa lista só, cada linha leva à página do clube; "Na mira da Anresf" e "Quem entrou e quem saiu" dobrados) → radar de mercado (6 manchetes + "ver mais") → dívidas (10 maiores + "ver os outros") → perguntas → página de cada clube.
+- `<clube>/index.html`: uma página por clube (ex.: `/corinthians/`), com a resposta "tem transfer ban?" (selo Sim/Não/Na mira), placar e botões de mandar no WhatsApp no topo; depois punições (3 + "ver as outras"), Anresf, dívida, mercado (3 + "ver mais"), janela, loja e perguntas. **Geradas pelo robô.**
 - `<clube>/og.jpg`: imagem do clube que aparece quando o link é mandado no WhatsApp. **Desenhada pelo robô quando o placar muda.**
 - `sobre/index.html` (fontes, atualização e privacidade) e `404.html` (página de erro). **Geradas pelo robô.**
 - `clube.css`: visual das páginas geradas. `og.png`: imagem da página inicial.
+
+## Cores (versão 5)
+
+- Base neutra (branco/cinza no claro, quase preto no escuro) e manchete escura de placar de estádio.
+- Vermelho só para alarme: proibido, atraso, punição. Âmbar para "na mira" e negociação. Verde para "sem punição" e "sem atraso".
+- Os tokens ficam no `:root` de `index.html` e de `clube.css` (`--red`, `--red-txt`, `--red-soft`, `--amber`, `--ok`…); a imagem de compartilhamento usa as mesmas cores (`gerar-imagens.mjs`, `VERSAO = 'v2'`).
 
 ## Dados (`data/`)
 
