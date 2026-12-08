@@ -141,6 +141,10 @@ button:active,.btn:active{transform:scale(.98)}
 .card{border:1.5px solid var(--ink);border-radius:16px;overflow:hidden;background:var(--bg)}
 .card-top{background:var(--soft);padding:18px;border-bottom:1px solid var(--line)}
 .card-top label{display:block;font-weight:600;color:var(--mut);margin:6px 0 8px}
+.div-time{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0 0 10px;border:1.5px solid var(--ink);border-radius:12px;padding:3px}
+.div-time button{min-height:44px;border:0;border-radius:9px;background:transparent;font:inherit;font-weight:700;font-size:15px;cursor:pointer;color:var(--ink)}
+.div-time button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.div-time button[hidden]{display:none}
 .sel{width:100%;min-height:50px;font-size:17px;font-weight:600;padding:0 42px 0 14px;border-radius:10px;border:1.5px solid var(--ink);background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c8102e' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/16px;appearance:none;cursor:pointer}
 .ficha{padding:18px}
 .ficha h3{font-size:clamp(30px,3.4vw,38px);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -171,7 +175,8 @@ button:active,.btn:active{transform:scale(.98)}
   <div class="card">
     <div class="card-top">
       <h2 id="t-meu">E o seu time?</h2>
-      <label for="time">Escolha o clube para ver a ficha e mandar para a galera</label>
+      <label for="time">Escolha a divisão e o clube para ver a ficha e mandar para a galera</label>
+      <div class="div-time" id="div-time" role="group" aria-label="Filtrar clubes por divisão"><button type="button" data-d="A" aria-pressed="false">Série A</button><button type="button" data-d="B" aria-pressed="false">Série B</button><button type="button" data-d="C" aria-pressed="false">Série C</button><button type="button" data-d="O" aria-pressed="false">Outros</button></div>
       <select id="time" class="sel"><option>Carregando…</option></select>
     </div>
     <div class="ficha" id="ficha" aria-live="polite"><p class="vazio">Carregando a ficha…</p></div>
@@ -352,6 +357,9 @@ const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SITE = 'https://timenovermelho.com.br/';
 const ATR = { a: 'em atraso', p: 'em plano de pagamento', s: 'sem atraso' };
 const REC = { RJ: 'Recuperação judicial', PC: 'Plano de credores' };
+const SERIE_C = new Set(['amazonas', 'figueirense', 'guarani', 'ituano', 'paysandu']); // Série C 2026
+const divisao = (x) => (x.divida && x.divida.serie) || (SERIE_C.has(x.id) ? 'C' : 'O');
+let divSel = 'A';
 let D = null, IDX = new Map(), serie = 'todos', tipoMerc = 'todos', primeira = true, escolhido = null;
 const ROT = { chegada: 'Contratação', saida: 'Saída', negociacao: 'Negociação', punicao: 'Transfer ban', resumo: 'Resumo do mercado' };
 
@@ -463,16 +471,26 @@ function montar() {
   $('#lista-hist2').innerHTML = ev.slice(10, 80).map(li).join('');
   $('#hist-mais').hidden = ev.length <= 10;
 
-  const sel = $('#time');
   const todos = [...IDX.values()].sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
-  const opt = (x) => `<option value="${esc(x.id)}">${esc(x.nome)}</option>`;
-  const punidos = todos.filter((x) => x.fifa || x.anresf);
-  const demais = todos.filter((x) => !(x.fifa || x.anresf));
-  sel.innerHTML = `<optgroup label="Proibidos de registrar (${punidos.length})">${punidos.map(opt).join('')}</optgroup><optgroup label="Demais clubes">${demais.map(opt).join('')}</optgroup>`;
+  document.querySelectorAll('#div-time button').forEach((b) => { b.hidden = !todos.some((x) => divisao(x) === b.dataset.d); });
   let salvo = null;
   try { salvo = localStorage.getItem('tnv-time'); } catch (e) { salvo = null; }
   const inicial = lerHash() || escolhido || (IDX.has(salvo) ? salvo : null) || (top ? top.id : todos[0].id);
+  divSel = divisao(IDX.get(inicial));
+  preencherTimes();
   escolher(inicial);
+}
+
+function preencherTimes() {
+  const sel = $('#time');
+  const lista = [...IDX.values()].filter((x) => divisao(x) === divSel).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
+  const opt = (x) => `<option value="${esc(x.id)}">${esc(x.nome)}</option>`;
+  const punidos = lista.filter((x) => x.fifa || x.anresf);
+  const demais = lista.filter((x) => !(x.fifa || x.anresf));
+  sel.innerHTML = (punidos.length ? `<optgroup label="Proibidos de registrar (${punidos.length})">${punidos.map(opt).join('')}</optgroup>` : '')
+    + (demais.length ? `<optgroup label="${punidos.length ? 'Demais clubes' : 'Clubes'}">${demais.map(opt).join('')}</optgroup>` : '');
+  document.querySelectorAll('#div-time button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.d === divSel)));
+  return punidos[0] || demais[0];
 }
 
 function dividas() {
@@ -488,7 +506,7 @@ function dividas() {
     <span class="dn"><a href="#${esc(c.id)}">${esc(c.nome)}</a>${[c.sal, c.tra, c.imp].includes('a') ? '<span class="dot" title="Declarou conta em atraso"></span>' : ''}</span>
     <span class="bar"><i style="width:${Math.max(0.8, (c.valor / max) * 100).toFixed(1)}%"></i></span>
     <span class="dvv">${fmtValor(c.valor)}</span></li>`).join('');
-  document.querySelectorAll('.seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === serie)));
+  document.querySelectorAll('#dividas .seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === serie)));
 }
 
 const outros = (m) => (m.outros ? `<span class="outros">e mais ${m.outros} ${pl(m.outros, 'veículo', 'veículos')}</span>` : '');
@@ -525,6 +543,7 @@ function escolher(id) {
   const x = IDX.get(id);
   if (!x) return;
   escolhido = id;
+  if (divisao(x) !== divSel) { divSel = divisao(x); preencherTimes(); }
   $('#time').value = id;
   try { localStorage.setItem('tnv-time', id); } catch (e) { /* sem armazenamento */ }
   const f = x.fifa, an = x.anresf, mi = x.mira, dv = x.divida;
@@ -581,7 +600,13 @@ function escolher(id) {
 
 $('#time').addEventListener('change', (e) => { escolher(e.target.value); try { history.replaceState(null, '', `#${e.target.value}`); } catch (er) { location.hash = e.target.value; } });
 window.addEventListener('hashchange', () => { const id = lerHash(); if (id) { escolher(id); $('#meu-time').scrollIntoView({ behavior: reduz ? 'auto' : 'smooth', block: 'start' }); } });
-document.querySelectorAll('.seg button').forEach((b) => b.addEventListener('click', () => { serie = b.dataset.s; if (D) dividas(); }));
+document.querySelectorAll('#dividas .seg button').forEach((b) => b.addEventListener('click', () => { serie = b.dataset.s; if (D) dividas(); }));
+document.querySelectorAll('#div-time button').forEach((b) => b.addEventListener('click', () => {
+  if (!D) return;
+  divSel = b.dataset.d;
+  const pri = preencherTimes();
+  if (pri) { escolher(pri.id); try { history.replaceState(null, '', `#${pri.id}`); } catch (er) { /* sem histórico */ } }
+}));
 document.querySelectorAll('.filtros button').forEach((b) => b.addEventListener('click', () => { tipoMerc = b.dataset.t; if (D) radar(); }));
 
 const botao = $('#atualizar'), rotulo = $('#atualizar-t');
