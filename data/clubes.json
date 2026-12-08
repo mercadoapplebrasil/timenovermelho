@@ -1,0 +1,330 @@
+{
+ "temporada": 2027,
+ "painel_dividas": 2026,
+ "clubes": [
+  {
+   "id": "amazonas",
+   "nome": "Amazonas",
+   "uf": "AM",
+   "serie": "C"
+  },
+  {
+   "id": "america-mg",
+   "nome": "América-MG",
+   "uf": "MG",
+   "serie": "C"
+  },
+  {
+   "id": "athletic-club",
+   "nome": "Athletic Club",
+   "uf": "MG",
+   "serie": "B"
+  },
+  {
+   "id": "athletico-pr",
+   "nome": "Athletico-PR",
+   "uf": "PR",
+   "serie": "A"
+  },
+  {
+   "id": "atletico-go",
+   "nome": "Atlético-GO",
+   "uf": "GO",
+   "serie": "B"
+  },
+  {
+   "id": "atletico-mg",
+   "nome": "Atlético-MG",
+   "uf": "MG",
+   "serie": "A"
+  },
+  {
+   "id": "avai",
+   "nome": "Avaí",
+   "uf": "SC",
+   "serie": "C"
+  },
+  {
+   "id": "bahia",
+   "nome": "Bahia",
+   "uf": "BA",
+   "serie": "A"
+  },
+  {
+   "id": "botafogo",
+   "nome": "Botafogo",
+   "uf": "RJ",
+   "serie": "B"
+  },
+  {
+   "id": "botafogo-sp",
+   "nome": "Botafogo-SP",
+   "uf": "SP",
+   "serie": "B"
+  },
+  {
+   "id": "ceara",
+   "nome": "Ceará",
+   "uf": "CE",
+   "serie": "B"
+  },
+  {
+   "id": "chapecoense",
+   "nome": "Chapecoense",
+   "uf": "SC",
+   "serie": "B"
+  },
+  {
+   "id": "colorado-pr",
+   "nome": "Colorado-PR",
+   "uf": "PR",
+   "serie": "O"
+  },
+  {
+   "id": "corinthians",
+   "nome": "Corinthians",
+   "uf": "SP",
+   "serie": "A"
+  },
+  {
+   "id": "coritiba",
+   "nome": "Coritiba",
+   "uf": "PR",
+   "serie": "A"
+  },
+  {
+   "id": "crb",
+   "nome": "CRB",
+   "uf": "AL",
+   "serie": "B"
+  },
+  {
+   "id": "criciuma",
+   "nome": "Criciúma",
+   "uf": "SC",
+   "serie": "B"
+  },
+  {
+   "id": "cruzeiro",
+   "nome": "Cruzeiro",
+   "uf": "MG",
+   "serie": "A"
+  },
+  {
+   "id": "cuiaba",
+   "nome": "Cuiabá",
+   "uf": "MT",
+   "serie": "B"
+  },
+  {
+   "id": "ferroviaria",
+   "nome": "Ferroviária",
+   "uf": "SP",
+   "serie": "B"
+  },
+  {
+   "id": "figueirense",
+   "nome": "Figueirense",
+   "uf": "SC",
+   "serie": "C"
+  },
+  {
+   "id": "flamengo",
+   "nome": "Flamengo",
+   "uf": "RJ",
+   "serie": "A"
+  },
+  {
+   "id": "flamengo-se",
+   "nome": "Flamengo-SE",
+   "uf": "SE",
+   "serie": "O"
+  },
+  {
+   "id": "fluminense",
+   "nome": "Fluminense",
+   "uf": "RJ",
+   "serie": "A"
+  },
+  {
+   "id": "fortaleza",
+   "nome": "Fortaleza",
+   "uf": "CE",
+   "serie": "A"
+  },
+  {
+   "id": "goias",
+   "nome": "Goiás",
+   "uf": "GO",
+   "serie": "B"
+  },
+  {
+   "id": "gremio",
+   "nome": "Grêmio",
+   "uf": "RS",
+   "serie": "A"
+  },
+  {
+   "id": "guarani",
+   "nome": "Guarani",
+   "uf": "SP",
+   "serie": "C"
+  },
+  {
+   "id": "inter-de-limeira",
+   "nome": "Inter de Limeira",
+   "uf": "SP",
+   "serie": "B"
+  },
+  {
+   "id": "internacional",
+   "nome": "Internacional",
+   "uf": "RS",
+   "serie": "B"
+  },
+  {
+   "id": "ituano",
+   "nome": "Ituano",
+   "uf": "SP",
+   "serie": "C"
+  },
+  {
+   "id": "juventude",
+   "nome": "Juventude",
+   "uf": "RS",
+   "serie": "A"
+  },
+  {
+   "id": "londrina",
+   "nome": "Londrina",
+   "uf": "PR",
+   "serie": "C"
+  },
+  {
+   "id": "maringa",
+   "nome": "Maringá",
+   "uf": "PR",
+   "serie": "B"
+  },
+  {
+   "id": "miramar-pb",
+   "nome": "Miramar-PB",
+   "uf": "PB",
+   "serie": "O"
+  },
+  {
+   "id": "mirassol",
+   "nome": "Mirassol",
+   "uf": "SP",
+   "serie": "A"
+  },
+  {
+   "id": "nautico",
+   "nome": "Náutico",
+   "uf": "PE",
+   "serie": "B"
+  },
+  {
+   "id": "novorizontino",
+   "nome": "Novorizontino",
+   "uf": "SP",
+   "serie": "A"
+  },
+  {
+   "id": "operario-pr",
+   "nome": "Operário-PR",
+   "uf": "PR",
+   "serie": "B"
+  },
+  {
+   "id": "palmeiras",
+   "nome": "Palmeiras",
+   "uf": "SP",
+   "serie": "A"
+  },
+  {
+   "id": "paysandu",
+   "nome": "Paysandu",
+   "uf": "PA",
+   "serie": "C"
+  },
+  {
+   "id": "ponte-preta",
+   "nome": "Ponte Preta",
+   "uf": "SP",
+   "serie": "C"
+  },
+  {
+   "id": "portuguesa",
+   "nome": "Portuguesa",
+   "uf": "SP",
+   "serie": "O"
+  },
+  {
+   "id": "rb-bragantino",
+   "nome": "RB Bragantino",
+   "uf": "SP",
+   "serie": "A"
+  },
+  {
+   "id": "remo",
+   "nome": "Remo",
+   "uf": "PA",
+   "serie": "B"
+  },
+  {
+   "id": "retro",
+   "nome": "Retrô",
+   "uf": "PE",
+   "serie": "O"
+  },
+  {
+   "id": "santa-cruz",
+   "nome": "Santa Cruz",
+   "uf": "PE",
+   "serie": "B"
+  },
+  {
+   "id": "santos",
+   "nome": "Santos",
+   "uf": "SP",
+   "serie": "A"
+  },
+  {
+   "id": "sao-bernardo",
+   "nome": "São Bernardo",
+   "uf": "SP",
+   "serie": "B"
+  },
+  {
+   "id": "sao-paulo",
+   "nome": "São Paulo",
+   "uf": "SP",
+   "serie": "A"
+  },
+  {
+   "id": "sport",
+   "nome": "Sport",
+   "uf": "PE",
+   "serie": "B"
+  },
+  {
+   "id": "vasco",
+   "nome": "Vasco",
+   "uf": "RJ",
+   "serie": "A"
+  },
+  {
+   "id": "vila-nova",
+   "nome": "Vila Nova",
+   "uf": "GO",
+   "serie": "A"
+  },
+  {
+   "id": "vitoria",
+   "nome": "Vitória",
+   "uf": "BA",
+   "serie": "A"
+  }
+ ]
+}

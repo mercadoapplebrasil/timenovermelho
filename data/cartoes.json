@@ -239,6 +239,15 @@
   "url": "timenovermelho.com.br/cuiaba"
  },
  {
+  "id": "ferroviaria",
+  "nome": "Ferroviária",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/ferroviaria"
+ },
+ {
   "id": "figueirense",
   "nome": "Figueirense",
   "resposta": "sim",
@@ -331,6 +340,15 @@
   "url": "timenovermelho.com.br/guarani"
  },
  {
+  "id": "inter-de-limeira",
+  "nome": "Inter de Limeira",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/inter-de-limeira"
+ },
+ {
   "id": "internacional",
   "nome": "Internacional",
   "resposta": "sim",
@@ -377,6 +395,15 @@
    "rank": 32
   },
   "url": "timenovermelho.com.br/londrina"
+ },
+ {
+  "id": "maringa",
+  "nome": "Maringá",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/maringa"
  },
  {
   "id": "miramar-pb",
@@ -517,6 +544,15 @@
   "anresf": 0,
   "divida": null,
   "url": "timenovermelho.com.br/retro"
+ },
+ {
+  "id": "santa-cruz",
+  "nome": "Santa Cruz",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/santa-cruz"
  },
  {
   "id": "santos",

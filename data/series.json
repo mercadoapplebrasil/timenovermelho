@@ -1,0 +1,15 @@
+{
+  "_leia": "Divisão de cada clube na temporada atual. Os filtros por série, a lista Todos os times e o Seu time usam este arquivo. O painel de dívidas da Anresf (anresf.json) é outra coisa: cobre os clubes das Séries A e B de 2026 (balanço de 31/12/2025). Em C só entram os clubes que têm página no site; os outros da Série C ficam em C_outros, só para conferência. Trocar quando a CBF fechar a temporada seguinte.",
+  "temporada": 2027,
+  "atualizado_em": "2026-12-08",
+  "fontes": [
+    { "nome": "Tribuna de Jundiaí: os 20 clubes do Brasileirão 2027", "url": "https://tribunadejundiai.com.br/mais/esportes/confira-os-20-clubes-do-brasileirao-2027/" },
+    { "nome": "Correio: rebaixados e promovidos nas quatro divisões", "url": "https://www.correio24horas.com.br/esportes/veja-rebaixados-e-promovidos-nas-quatro-divisoes-do-brasileirao-1226" },
+    { "nome": "Flashscore: Série B de 2027 tem todos os 20 clubes definidos", "url": "https://www.flashscore.com.br/noticias/futebol-brasileirao-serie-a-serie-b-de-2027-tem-todos-os-20-clubes-definidos-veja-lista/KnWahiZa/" },
+    { "nome": "ABC do ABC: Série C 2027 tem todos os times definidos", "url": "https://abcdoabc.com.br/serie-c-2027-tem-todos-os-times-definidos" }
+  ],
+  "A": ["athletico-pr", "atletico-mg", "bahia", "corinthians", "coritiba", "cruzeiro", "flamengo", "fluminense", "fortaleza", "gremio", "juventude", "mirassol", "novorizontino", "palmeiras", "rb-bragantino", "santos", "sao-paulo", "vasco", "vila-nova", "vitoria"],
+  "B": ["athletic-club", "atletico-go", "botafogo", "botafogo-sp", "ceara", "chapecoense", "crb", "criciuma", "cuiaba", "ferroviaria", "goias", "inter-de-limeira", "internacional", "maringa", "nautico", "operario-pr", "remo", "santa-cruz", "sao-bernardo", "sport"],
+  "C": ["amazonas", "america-mg", "avai", "figueirense", "guarani", "ituano", "londrina", "paysandu", "ponte-preta"],
+  "C_outros": ["ABC", "Anápolis", "ASA", "Barra-SC", "Botafogo-PB", "Brusque", "Caxias", "Floresta", "Gama", "Goiatuba", "Maranhão", "Nacional-AM", "Uberlândia", "Volta Redonda", "Ypiranga-RS"]
+}

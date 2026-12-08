@@ -13,7 +13,6 @@ const lerTexto = (p) => { try { return readFileSync(arq(p), 'utf8'); } catch (e)
 const gravar = (p, txt) => { if (lerTexto(p) === txt) return false; writeFileSync(arq(p), txt); return true; };
 
 const SITE = 'https://timenovermelho.com.br/';
-const SERIE_C = new Set(['amazonas', 'figueirense', 'guarani', 'ituano', 'paysandu']); // Série C 2026
 const DIVISOES = [['A', 'Série A'], ['B', 'Série B'], ['C', 'Série C'], ['O', 'Outras divisões']];
 const ATR = { a: 'em atraso', p: 'em plano de pagamento', s: 'sem atraso' };
 const REC = { RJ: 'Recuperação judicial', PC: 'Plano de credores' };
@@ -27,11 +26,18 @@ const anresf = ler('data/anresf.json', null);
 const hist = ler('data/historico.json', { eventos: [] });
 const merc = ler('data/mercado.json', { itens: [] });
 const transf = ler('data/transferencias.json', null);
+// Divisão de cada clube na temporada atual (data/series.json). O painel de dívidas da Anresf é de outra temporada.
+const series = ler('data/series.json', null);
+const SERIE = new Map();
+if (series) for (const d of ['A', 'B', 'C']) for (const id of series[d] || []) SERIE.set(id, d);
+const TEMPORADA = series?.temporada || '';
 const loja = ler('data/loja.json', { netshoes_rakuten: {}, mercadolivre_links: {} });
 if (!fifa || !anresf) { console.error('Faltam data/fifa.json ou data/anresf.json.'); process.exit(1); }
 
 const agora = process.env.AGORA ? new Date(process.env.AGORA) : new Date();
 const hoje = agora.toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+// O painel de dívidas usa o balanço de um ano e cobre os clubes das Séries A e B do ano seguinte.
+const ANO_PAINEL = Number(String(anresf.dividas?.data_balanco || '2025').slice(0, 4)) + 1;
 
 // ---------- ajudantes de texto ----------
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -83,7 +89,7 @@ const punicoesAntigas = (x) => {
     <ul class="ant">${l.map((p) => `<li>${quando(p)}${p.motivo ? `: ${esc(p.motivo)}` : ''}.${fonte(p)}</li>`).join('')}</ul>`;
 };
 
-const divisao = (x) => (x.divida && x.divida.serie) || (SERIE_C.has(x.id) ? 'C' : 'O');
+const divisao = (x) => (series ? SERIE.get(x.id) || 'O' : (x.divida && x.divida.serie) || 'O');
 const proibido = (x) => !!(x.fifa || (x.anresf && x.anresf.length));
 const porNome = (a, b) => a.nome.localeCompare(b.nome, 'pt-BR');
 const todos = [...IDX.values()].sort(porNome);
@@ -108,7 +114,8 @@ const TERMO = {
   'fortaleza': 'camisa fortaleza ec', 'guarani': 'camisa guarani campinas', 'juventude': 'camisa juventude caxias',
   'operario-pr': 'camisa operario ferroviario', 'rb-bragantino': 'camisa red bull bragantino', 'remo': 'camisa clube do remo',
   'santos': 'camisa santos fc', 'sao-bernardo': 'camisa sao bernardo fc', 'sao-paulo': 'camisa sao paulo fc',
-  'sport': 'camisa sport recife', 'vasco': 'camisa vasco da gama', 'vila-nova': 'camisa vila nova goiania', 'vitoria': 'camisa ec vitoria'
+  'sport': 'camisa sport recife', 'vasco': 'camisa vasco da gama', 'vila-nova': 'camisa vila nova goiania', 'vitoria': 'camisa ec vitoria',
+  'maringa': 'camisa maringa fc', 'ferroviaria': 'camisa ferroviaria araraquara', 'santa-cruz': 'camisa santa cruz recife', 'inter-de-limeira': 'camisa inter de limeira'
 };
 const semAcentoTexto = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 function blocoLoja(x) {
@@ -181,9 +188,9 @@ function pagina(x) {
   if (dv) {
     const bi = dv.valor >= 1000;
     const num = bi ? (dv.valor / 1000).toFixed(2).replace('.', ',') : (dv.valor >= 10 ? String(Math.round(dv.valor)) : dv.valor.toFixed(1).replace('.', ','));
-    ledDv = `<div class="cel"><div class="led"><small>R$</small>${num}<small>${bi ? 'bi' : 'mi'}</small></div><p>de dívida no balanço de 2025, a ${x.rank}ª maior das Séries A e B</p></div>`;
+    ledDv = `<div class="cel"><div class="led"><small>R$</small>${num}<small>${bi ? 'bi' : 'mi'}</small></div><p>de dívida no balanço de 2025, a ${x.rank}ª maior das Séries A e B de ${ANO_PAINEL}</p></div>`;
   } else {
-    ledDv = '<div class="cel"><div class="led apagado">--</div><p>dívida fora do painel da Anresf, que cobre só as Séries A e B</p></div>';
+    ledDv = `<div class="cel"><div class="led apagado">--</div><p>dívida fora do painel da Anresf, que cobre os clubes das Séries A e B de ${ANO_PAINEL}</p></div>`;
   }
 
   // FIFA
@@ -229,7 +236,7 @@ function pagina(x) {
   if (dv) {
     const chips = [['Salários', dv.sal], ['Transferências', dv.tra], ['Impostos', dv.imp]].map(([k, v]) => `<span class="chip ${esc(v)}">${k}: ${ATR[v] || esc(v)}</span>`).join('') + (dv.rec || []).map((r) => `<span class="chip">${esc(REC[r] || r)}</span>`).join('');
     blocoDv = `<section class="bloco" id="divida" aria-labelledby="t-divida"><h2 id="t-divida">Dívida</h2>
-    <p><b>${fmtValor(dv.valor)}</b> no balanço de ${fmtData(anresf.dividas.data_balanco)}, a ${x.rank}ª maior entre os ${ordem.length} clubes das Séries A e B.</p>
+    <p><b>${fmtValor(dv.valor)}</b> no balanço de ${fmtData(anresf.dividas.data_balanco)}, a ${x.rank}ª maior entre os ${ordem.length} clubes das Séries A e B de ${ANO_PAINEL}.</p>
     <p>Contas vencidas declaradas à Anresf (situação em 30/06/2026):</p>
     <div class="chips">${chips}</div>
     <p class="miudo">Dívida não é o mesmo que atraso: o balanço soma também o que ainda vai vencer nos próximos anos. Fonte: <a href="${esc(anresf.dividas.fonte_url)}" rel="nofollow">Painel de Solvência da Anresf</a>.</p>
@@ -298,7 +305,7 @@ function pagina(x) {
   const partesMsg = [];
   if (f) partesMsg.push(`${n} ${pl(n, 'punição', 'punições')} da FIFA em vigor`);
   if (an.length) partesMsg.push('bloqueio da Anresf');
-  if (dv) partesMsg.push(`dívida de ${fmtValor(dv.valor)} no fim de 2025, a ${x.rank}ª maior das Séries A e B`);
+  if (dv) partesMsg.push(`dívida de ${fmtValor(dv.valor)} no fim de ${ANO_PAINEL - 1}, a ${x.rank}ª maior das Séries A e B de ${ANO_PAINEL}`);
   const msg = partesMsg.length
     ? `${nome} no Time no Vermelho: ${partesMsg.join(', ')}. E o seu time? ${url}`
     : `${nome} está fora das listas de punição da FIFA e da Anresf. E o seu time? ${url}`;
@@ -351,7 +358,7 @@ function pagina(x) {
   <button class="btn icone" type="button" aria-label="Atualizar a página" onclick="location.reload()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
 </div></header>
 <section class="hero" aria-labelledby="manchete"><div class="wrap">
-  <nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › <a href="../#clubes">Clubes</a> › ${N}</nav>
+  <nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › <a href="../#clubes">Clubes</a> › ${divisao(x) === 'O' ? 'Outras divisões' : `Série ${divisao(x)}${TEMPORADA ? ` ${TEMPORADA}` : ''}`} › ${N}</nav>
   <h1 id="manchete">${N} tem transfer ban?</h1>
   <p class="resposta">${resposta}</p>
   ${nota ? `<p class="homonimo">${esc(nota)}</p>` : ''}
@@ -420,6 +427,8 @@ for (const x of todos) {
 
 // Dados das imagens de compartilhamento (o script gerar-imagens.mjs desenha as que mudaram).
 gravar('data/cartoes.json', JSON.stringify(todos.map(cartao), null, 1) + '\n');
+// Clubes com página e a divisão de cada um, para a página inicial (Seu time e filtros por série).
+gravar('data/clubes.json', JSON.stringify({ temporada: TEMPORADA || null, painel_dividas: ANO_PAINEL, clubes: todos.map((x) => ({ id: x.id, nome: x.nome, uf: x.uf, serie: divisao(x) })) }, null, 1) + '\n');
 
 // Página de erro (404) e página Sobre, com o mesmo visual das páginas de clube.
 const casca = (titulo, descricao, canonico, base, corpo) => `<!doctype html>
@@ -520,7 +529,8 @@ function tabelaTimes() {
     const [c, r, tx] = situacao(x);
     return `<li><a href="${x.id}/"><span class="tn">${esc(x.nome)}</span><span class="pill p-${c}">${r}</span>${x.divida ? `<span class="vl">${fmtValor(x.divida.valor)}</span>` : '<span></span>'}<span class="tx">${tx}</span></a></li>`;
   }).join('')}</ul></div>`).join('\n');
-  return `<div class="seg" id="seg-times" role="group" aria-label="Divisão">${botoes}</div>\n${grupos}`;
+  const intro = `<p class="sec-p">A situação de cada clube das Séries A e B${TEMPORADA ? ` de ${TEMPORADA}` : ''} e dos outros que já apareceram nas listas. Toque no time para abrir a página dele, com punições, dívida, mercado e quanto tempo está sem transfer ban.</p>`;
+  return `${intro}\n<div class="seg" id="seg-times" role="group" aria-label="Divisão">${botoes}</div>\n${grupos}`;
 }
 if (inicial && inicial.includes('<!--clubes-->') && inicial.includes('<!--/clubes-->')) {
   const nova = inicial.replace(/<!--clubes-->[\s\S]*?<!--\/clubes-->/, `<!--clubes-->\n${tabelaTimes()}\n<!--/clubes-->`);

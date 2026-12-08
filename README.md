@@ -1,4 +1,4 @@
-# Time no Vermelho (timenovermelho.com.br) · versão 5.2 (08/12/2026)
+# Time no Vermelho (timenovermelho.com.br) · versão 5.3 (08/12/2026)
 
 Site de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores
 (transfer ban) pela FIFA e pela Anresf, e quanto cada clube das Séries A e B deve.
@@ -23,6 +23,8 @@ Tudo se atualiza sozinho, menos `data/anresf.json`.
 
 - `passado.json` (manual, com fonte): punições antigas da FIFA, de antes de o robô começar (07/12/2026). É daqui que sai o "há quanto tempo está sem transfer ban"; as saídas novas da lista o robô anota sozinho em `historico.json`.
 
+- `series.json` (manual, com fonte): divisão de cada clube na temporada atual (2027). Os filtros por série, Todos os times e Seu time usam este arquivo. O painel de dívidas da Anresf continua sendo o dos clubes das Séries A e B de 2026. Trocar quando a CBF fechar a temporada seguinte; clube novo nas Séries A ou B entra também em `scripts/clubes.mjs` para ganhar página.
+- `clubes.json`: clubes com página e a série de cada um, para a página inicial. Feito pelo gerador.
 - `fifa.json`: punições da FIFA contra clubes do Brasil. Robô.
 - `historico.json`: quem entrou e quem saiu da lista. Robô.
 - `mercado.json`: radar de mercado dos clubes punidos (Google Notícias, só título e link). Robô.
