@@ -518,7 +518,7 @@ function tabelaTimes() {
   const botoes = usadas.map(([d, rot], i) => `<button type="button" data-g="${d}" aria-pressed="${i === 0}">${rot === 'Outras divisões' ? 'Outras' : rot}</button>`).join('');
   const grupos = usadas.map(([d, rot]) => `<div class="grupo" data-g="${d}"><h3>${rot}</h3><ul class="times-st">${todos.filter((x) => divisao(x) === d).map((x) => {
     const [c, r, tx] = situacao(x);
-    return `<li><a href="${x.id}/"><span class="tn">${esc(x.nome)}</span><span class="pill ${c}">${r}</span>${x.divida ? `<span class="vl">${fmtValor(x.divida.valor)}</span>` : '<span></span>'}<span class="tx">${tx}</span></a></li>`;
+    return `<li><a href="${x.id}/"><span class="tn">${esc(x.nome)}</span><span class="pill p-${c}">${r}</span>${x.divida ? `<span class="vl">${fmtValor(x.divida.valor)}</span>` : '<span></span>'}<span class="tx">${tx}</span></a></li>`;
   }).join('')}</ul></div>`).join('\n');
   return `<div class="seg" id="seg-times" role="group" aria-label="Divisão">${botoes}</div>\n${grupos}`;
 }

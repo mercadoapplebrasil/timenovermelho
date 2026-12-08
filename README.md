@@ -1,4 +1,4 @@
-# Time no Vermelho (timenovermelho.com.br) · versão 5
+# Time no Vermelho (timenovermelho.com.br) · versão 5.1 (08/12/2026)
 
 Site de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores
 (transfer ban) pela FIFA e pela Anresf, e quanto cada clube das Séries A e B deve.
