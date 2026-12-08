@@ -508,6 +508,9 @@ function situacao(x) {
   if (x.mira) return ['mira', 'Na mira', `Prazo da Anresf para pagar venceu em ${fmtData(somaDias(anresf.na_mira.notificados_em, anresf.na_mira.prazo_dias))}`];
   const fim = ultimoFim(x);
   if (fim) return ['livre', 'Livre', `Há <!--v-->${duracao(diasDesde(fim))}<!--/v--> sem transfer ban`];
+  const ult = (x.passado || [])[0];
+  if (ult) return ['livre', 'Livre', `Último transfer ban conhecido: ${ult.ano || fmtData(ult.inicio).slice(3)}`];
+  if (passado.sem_registro?.[x.id]) return ['livre', 'Livre', 'Nenhum transfer ban encontrado'];
   return ['livre', 'Livre', 'Sem transfer ban registrado'];
 }
 function tabelaTimes() {

@@ -168,6 +168,7 @@
     ],
     "sao-paulo": [
       {
+        "inicio": "2026-10-02",
         "fim": "2026-11-12",
         "motivo": "dívida com um empresário ligado a Giuliano Galoppo",
         "fonte": "Gazeta Esportiva",
@@ -215,13 +216,20 @@
   "sem_registro": {
     "america-mg": "2026-12-08",
     "avai": "2026-12-08",
+    "bahia": "2026-12-08",
     "botafogo-sp": "2026-12-08",
     "chapecoense": "2026-12-08",
     "criciuma": "2026-12-08",
+    "flamengo": "2026-12-08",
     "fluminense": "2026-12-08",
     "juventude": "2026-12-08",
+    "mirassol": "2026-12-08",
+    "novorizontino": "2026-12-08",
     "operario-pr": "2026-12-08",
+    "palmeiras": "2026-12-08",
+    "rb-bragantino": "2026-12-08",
     "remo": "2026-12-08",
+    "sao-bernardo": "2026-12-08",
     "vila-nova": "2026-12-08"
   }
 }
