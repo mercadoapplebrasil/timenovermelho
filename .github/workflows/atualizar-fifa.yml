@@ -40,11 +40,15 @@ jobs:
         continue-on-error: true
         run: node scripts/atualizar-mercado.mjs
 
+      - name: Gerar as páginas de cada clube e o sitemap
+        continue-on-error: true
+        run: node scripts/gerar-paginas.mjs
+
       - name: Salvar no site se algo mudou
         run: |
           git config user.name "robo-time-no-vermelho"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add -A
           if git diff --cached --quiet; then
             echo "Nada para salvar."
             exit 0

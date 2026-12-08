@@ -1,0 +1,329 @@
+// Gera as páginas de cada clube (timenovermelho.com.br/<clube>/), a lista de clubes da
+// página inicial e o sitemap.xml, a partir dos arquivos em data/.
+// O robô roda este script depois de atualizar os dados. Uso: node scripts/gerar-paginas.mjs
+// Nunca apaga página: um clube que sai da lista continua com a página dele ("Não tem transfer ban").
+
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { CANON, NOTAS } from './clubes.mjs';
+
+const RAIZ = new URL('../', import.meta.url);
+const arq = (p) => new URL(p, RAIZ);
+const ler = (p, padrao) => { try { return JSON.parse(readFileSync(arq(p), 'utf8')); } catch (e) { return padrao; } };
+const lerTexto = (p) => { try { return readFileSync(arq(p), 'utf8'); } catch (e) { return null; } };
+const gravar = (p, txt) => { if (lerTexto(p) === txt) return false; writeFileSync(arq(p), txt); return true; };
+
+const SITE = 'https://timenovermelho.com.br/';
+const SERIE_C = new Set(['amazonas', 'figueirense', 'guarani', 'ituano', 'paysandu']); // Série C 2026
+const DIVISOES = [['A', 'Série A'], ['B', 'Série B'], ['C', 'Série C'], ['O', 'Outras divisões']];
+const ATR = { a: 'em atraso', p: 'em plano de pagamento', s: 'sem atraso' };
+const REC = { RJ: 'Recuperação judicial', PC: 'Plano de credores' };
+const ROT = { chegada: 'Contratação', saida: 'Saída', negociacao: 'Negociação', punicao: 'Transfer ban', resumo: 'Resumo do mercado' };
+
+const fifa = ler('data/fifa.json', null);
+const anresf = ler('data/anresf.json', null);
+const hist = ler('data/historico.json', { eventos: [] });
+const merc = ler('data/mercado.json', { itens: [] });
+const transf = ler('data/transferencias.json', null);
+if (!fifa || !anresf) { console.error('Faltam data/fifa.json ou data/anresf.json.'); process.exit(1); }
+
+const agora = process.env.AGORA ? new Date(process.env.AGORA) : new Date();
+const hoje = agora.toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+
+// ---------- ajudantes de texto ----------
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmtData = (iso) => { if (!iso) return ''; const [y, m, d] = String(iso).slice(0, 10).split('-'); return `${d}/${m}/${y}`; };
+const hora = (iso) => (iso ? `${fmtData(iso)} às ${String(iso).slice(11, 16)}` : '');
+const pl = (n, s, p) => (n === 1 ? s : p);
+const fmtValor = (v) => (v >= 1000 ? `R$ ${(v / 1000).toFixed(2).replace('.', ',')} bi` : `R$ ${v >= 10 ? Math.round(v) : v.toFixed(1).replace('.', ',')} mi`);
+const somaDias = (iso, n) => { const [y, m, d] = String(iso).slice(0, 10).split('-').map(Number); return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10); };
+const semVolatil = (s) => String(s || '').replace(/<!--v-->[\s\S]*?<!--\/v-->/g, '');
+
+// ---------- índice de clubes ----------
+const IDX = new Map();
+const pega = (id, nome, uf) => {
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(String(id || ''))) return null;
+  if (!IDX.has(id)) IDX.set(id, { id, nome, uf });
+  return IDX.get(id);
+};
+for (const c of CANON) pega(c.id, c.nome, c.uf);
+for (const e of hist.eventos || []) pega(e.id, e.nome, e.uf);
+for (const c of fifa.clubes || []) { const x = pega(c.id, c.nome, c.uf); if (x) x.fifa = c; }
+const ordem = [...(anresf.dividas?.clubes || [])].sort((a, b) => b.valor - a.valor);
+for (const c of ordem) { const x = pega(c.id, c.nome, c.uf); if (x) { x.divida = c; x.rank = 1 + ordem.filter((o) => o.valor > c.valor).length; } }
+for (const p of anresf.punicoes || []) { const x = pega(p.id, p.nome, p.uf); if (x) (x.anresf ||= []).push(p); }
+for (const c of anresf.na_mira?.clubes || []) { const x = pega(c.id, c.nome, c.uf); if (x) x.mira = c; }
+
+const divisao = (x) => (x.divida && x.divida.serie) || (SERIE_C.has(x.id) ? 'C' : 'O');
+const proibido = (x) => !!(x.fifa || (x.anresf && x.anresf.length));
+const porNome = (a, b) => a.nome.localeCompare(b.nome, 'pt-BR');
+const todos = [...IDX.values()].sort(porNome);
+
+// Lista de clubes por divisão. base = caminho até a raiz do site ('' na inicial, '../' nas páginas).
+function listaClubes(base, atual) {
+  return DIVISOES.map(([d, nome]) => {
+    const lista = todos.filter((x) => divisao(x) === d);
+    if (!lista.length) return '';
+    const itens = lista.map((x) => `<li><a href="${base}${x.id}/"${proibido(x) ? ' class="punido"' : ''}${x.id === atual ? ' aria-current="page"' : ''}>${esc(x.nome)}</a></li>`).join('');
+    return `<div class="grupo"><h3>${nome}</h3><ul class="times">${itens}</ul></div>`;
+  }).join('\n');
+}
+
+const MARCA = '<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="nivel"><path d="M0 35 Q8 30 16 35 T32 35 T48 35 T64 35 V64 H0Z"/></clipPath></defs><circle cx="32" cy="32" r="28" fill="#fff"/><path d="M32 18.5l10.3 7.5-3.9 12.1H25.6L21.7 26z" fill="#1d1415"/><path d="M32 4v8.5M55 18.5l-7.6 4.6M9 18.5l7.6 4.6M57.5 42l-8-2.5M6.5 42l8-2.5" stroke="#1d1415" stroke-width="3"/><circle cx="32" cy="32" r="28" fill="#c8102e" clip-path="url(#nivel)"/><circle cx="32" cy="32" r="28" fill="none" stroke="#1d1415" stroke-width="3.2"/></svg>';
+
+// ---------- página de um clube ----------
+function pagina(x) {
+  const f = x.fifa, an = x.anresf || [], mi = x.mira, dv = x.divida;
+  const nome = x.nome, N = esc(nome);
+  const ban = proibido(x);
+  const n = f ? f.punicoes : 0;
+  const url = `${SITE}${x.id}/`;
+  const nota = NOTAS[x.id] || (f && f.nota) || '';
+
+  // Resposta curta (manchete) e descrição para o Google.
+  let resposta, descricao;
+  if (ban) {
+    const partes = [];
+    if (f) partes.push(`${n} ${pl(n, 'punição', 'punições')} da FIFA em vigor`);
+    if (an.length) partes.push('bloqueio da Anresf, a agência de fair play financeiro da CBF');
+    resposta = `<b>Sim.</b> ${N} não pode registrar jogadores novos: tem ${partes.join(' e ')}.`;
+    descricao = `Sim: ${nome} tem ${partes.join(' e ').replace(', a agência de fair play financeiro da CBF', '')} e não pode registrar jogadores novos.${dv ? ` Dívida de ${fmtValor(dv.valor)}.` : ''} Veja datas, mercado e dívida.`;
+  } else if (mi) {
+    resposta = `<b>Não, mas está na mira.</b> ${N} não tem punição em vigor, mas recebeu da Anresf, em ${fmtData(anresf.na_mira.notificados_em)}, prazo de ${anresf.na_mira.prazo_dias} dias, até ${fmtData(somaDias(anresf.na_mira.notificados_em, anresf.na_mira.prazo_dias))}, para pagar dívida com ${esc(mi.credores)}.`;
+    descricao = `${nome} não tem transfer ban em vigor, mas está na mira da Anresf por dívida com ${mi.credores}. Veja dívida, prazo e mercado.`;
+  } else {
+    resposta = `<b>Não.</b> ${N} não aparece na lista de punições da FIFA e não tem bloqueio da Anresf.`;
+    descricao = `${nome} não tem transfer ban da FIFA nem da Anresf. Veja a situação${dv ? ' e a dívida' : ''} do clube, atualizada todo dia.`;
+  }
+
+  // Placar de LED.
+  const ledFifa = `<div class="cel"><div class="led${n ? '' : ' apagado'}">${n}</div><p>${pl(n, 'punição', 'punições')} da FIFA em vigor</p></div>`;
+  const ledAn = `<div class="cel"><div class="led${an.length ? '' : ' apagado'}">${an.length}</div><p>${pl(an.length, 'bloqueio', 'bloqueios')} da Anresf, a agência da CBF${!an.length && mi ? ' · na mira' : ''}</p></div>`;
+  let ledDv;
+  if (dv) {
+    const bi = dv.valor >= 1000;
+    const num = bi ? (dv.valor / 1000).toFixed(2).replace('.', ',') : (dv.valor >= 10 ? String(Math.round(dv.valor)) : dv.valor.toFixed(1).replace('.', ','));
+    ledDv = `<div class="cel"><div class="led"><small>R$</small>${num}<small>${bi ? 'bi' : 'mi'}</small></div><p>de dívida no balanço de 2025, a ${x.rank}ª maior das Séries A e B</p></div>`;
+  } else {
+    ledDv = '<div class="cel"><div class="led apagado">--</div><p>dívida fora do painel da Anresf, que cobre só as Séries A e B</p></div>';
+  }
+
+  // FIFA
+  let blocoFifa;
+  if (f) {
+    const itens = (f.lista || []).map((l) => `<li><span>${fmtData(l.inicio)}</span><span>${l.periodos === 'ate-quitar' ? 'Só cai quando a dívida for paga' : `Dura até ${esc(l.periodos)} janelas, ou menos se a dívida for paga`}${l.publico && l.publico !== 'Masculino' ? ` · futebol ${esc(l.publico.toLowerCase())}` : ''}</span></li>`).join('');
+    blocoFifa = `<p>${N} aparece com <b>${n} ${pl(n, 'punição', 'punições')}</b> na lista oficial da FIFA de clubes proibidos de registrar jogadores. A mais antiga começou em ${fmtData(f.desde)}.</p>
+    <ul class="pun">${itens}</ul>
+    <p class="miudo">A FIFA não divulga quem está cobrando. Cada cobrança vira uma punição separada, e o clube só volta a registrar quando resolver todas. <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">Lista oficial da FIFA</a></p>`;
+  } else {
+    blocoFifa = `<p>${N} não aparece na lista oficial da FIFA de clubes proibidos de registrar jogadores.</p>
+    <p class="miudo">O robô do site confere a lista a cada 6 horas. <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">Lista oficial da FIFA</a></p>`;
+  }
+
+  // Anresf
+  const pAn = [];
+  for (const p of an) {
+    pAn.push(`<p><b>Bloqueio em vigor</b> desde ${fmtData(p.anunciado)}, por dívida com ${esc(p.credor)}${p.motivo ? `: ${esc(p.motivo)}` : ''}.</p>${p.obs ? `<p class="miudo">${esc(p.obs)}</p>` : ''}${p.fonte_url ? `<p class="miudo">Fonte: <a href="${esc(p.fonte_url)}" rel="nofollow noopener" target="_blank">${esc(p.fonte || 'notícia')}</a></p>` : ''}`);
+  }
+  if (mi) {
+    const nm = anresf.na_mira;
+    pAn.push(`<p>${an.length ? 'Também recebeu' : 'Recebeu'} da Anresf, em ${fmtData(nm.notificados_em)}, advertência pública e prazo de ${nm.prazo_dias} dias, até ${fmtData(somaDias(nm.notificados_em, nm.prazo_dias))}, para pagar dívida com ${esc(mi.credores)}, sob risco de transfer ban.</p>${nm.fonte_url ? `<p class="miudo">Fonte: <a href="${esc(nm.fonte_url)}" rel="nofollow noopener" target="_blank">${esc(nm.fonte || 'notícia')}</a></p>` : ''}`);
+  }
+  if (!pAn.length) pAn.push('<p>Sem bloqueio nem prazo publicado pela Anresf, a agência de fair play financeiro da CBF.</p>');
+
+  // Dívida
+  let blocoDv = '';
+  if (dv) {
+    const chips = [['Salários', dv.sal], ['Transferências', dv.tra], ['Impostos', dv.imp]].map(([k, v]) => `<span class="chip ${esc(v)}">${k}: ${ATR[v] || esc(v)}</span>`).join('') + (dv.rec || []).map((r) => `<span class="chip">${esc(REC[r] || r)}</span>`).join('');
+    blocoDv = `<section class="bloco" id="divida" aria-labelledby="t-divida"><h2 id="t-divida">Dívida</h2>
+    <p><b>${fmtValor(dv.valor)}</b> no balanço de ${fmtData(anresf.dividas.data_balanco)}, a ${x.rank}ª maior entre os ${ordem.length} clubes das Séries A e B.</p>
+    <p>Contas vencidas declaradas à Anresf (situação em 30/06/2026):</p>
+    <div class="chips">${chips}</div>
+    <p class="miudo">Dívida não é o mesmo que atraso: o balanço soma também o que ainda vai vencer nos próximos anos. Fonte: <a href="${esc(anresf.dividas.fonte_url)}" rel="nofollow">Painel de Solvência da Anresf</a>.</p>
+  </section>`;
+  }
+
+  // Mercado (só existe para os clubes que o radar acompanha)
+  let blocoMerc = '';
+  const acompanhado = (merc.clubes || []).includes(x.id);
+  const noticias = (merc.itens || []).filter((m) => m.id === x.id);
+  if (noticias.length || acompanhado) {
+    const reforco = ban && noticias.some((m) => m.tipo === 'chegada' && m.sujeito && !m.comissao);
+    const lis = noticias.slice(0, 6).map((m) => `<li><span><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span></span><a class="tit" href="${esc(m.link)}" rel="nofollow noopener" target="_blank">${esc(m.titulo)}</a><small>${esc(m.fonte)} · ${fmtData(m.data)}${m.outros ? ` · e mais ${m.outros} ${pl(m.outros, 'veículo', 'veículos')}` : ''}</small></li>`).join('');
+    blocoMerc = `<section class="bloco" id="mercado" aria-labelledby="t-mercado"><h2 id="t-mercado">Mercado</h2>
+    ${reforco ? '<p class="alerta"><b>Contratou, mas não pode registrar.</b> Com punição em vigor, reforço novo só é inscrito depois que todas caírem.</p>' : ''}
+    ${lis ? `<ul class="feed">${lis}</ul>` : `<p>Nenhuma manchete de contratação ou venda nos últimos ${merc.janela_dias || 21} dias.</p>`}
+    <p class="miudo">Manchetes do Google Notícias dos últimos ${merc.janela_dias || 21} dias, com link para o veículo que publicou.</p>
+  </section>`;
+  }
+
+  // Janela de transferências (lista oficial da Anresf)
+  let blocoJanela = '';
+  if (transf && transf.itens) {
+    const chegou = transf.itens.filter((t) => t.comprador && t.comprador.id === x.id);
+    const saiu = transf.itens.filter((t) => t.vendedor && t.vendedor.id === x.id);
+    if (chegou.length || saiu.length) {
+      const li = (t, chegada) => `<li>${esc(t.jogador)} <small>${chegada ? 'chegou' : 'saiu'} · ${esc(String(t.tipo || '').toLowerCase())} · ${chegada ? 'de' : 'para'} ${esc(chegada ? t.vendedor.nome : t.comprador.nome)}</small></li>`;
+      blocoJanela = `<section class="bloco" id="janela" aria-labelledby="t-janela"><h2 id="t-janela">Janela de transferências</h2>
+    <p>Na janela de ${esc(transf.datas || transf.periodo)}, ${N} registrou na CBF ${chegou.length} ${pl(chegou.length, 'chegada', 'chegadas')} e ${saiu.length} ${pl(saiu.length, 'saída', 'saídas')}.</p>
+    <ul class="nomes">${chegou.map((t) => li(t, true)).join('')}${saiu.map((t) => li(t, false)).join('')}</ul>
+    <p class="miudo">Lista oficial de monitoramento da Anresf, sem valores. <a href="${esc(transf.fonte_url)}" rel="nofollow">Ver na Anresf</a></p>
+  </section>`;
+    }
+  }
+
+  // Perguntas (aparecem na página e no dado estruturado para o Google)
+  const faq = [];
+  if (ban) {
+    faq.push([`${nome} pode contratar?`, 'Pode negociar e assinar contrato, mas o jogador novo só é registrado quando todas as punições caírem. Vender e emprestar jogadores continua permitido.']);
+    const quando = [];
+    if (f) {
+      const q = f.ate_quitar || 0, tres = n - q;
+      if (q === n) quando.push(`${n === 1 ? 'A punição da FIFA só cai' : `As ${n} punições da FIFA só caem`} quando ${nome} pagar ou fizer acordo com quem está cobrando.`);
+      else if (q === 0) quando.push(`${n === 1 ? 'A punição da FIFA dura' : `Cada uma das ${n} punições da FIFA dura`} até 3 janelas de transferência e cai antes se ${nome} pagar ou fizer acordo com quem está cobrando.`);
+      else quando.push(`${q} das ${n} punições da FIFA só caem com o pagamento ou um acordo. ${tres === 1 ? 'A outra dura' : `As outras ${tres} duram`} até 3 janelas e também caem antes se a dívida for paga.`);
+    }
+    for (const p of an) quando.push(`O bloqueio da Anresf cai quando ${nome} quitar a dívida com ${p.credor}.`);
+    quando.push('O registro de reforços só volta quando todas as punições caírem.');
+    faq.push(['Quando acaba a punição?', quando.join(' ')]);
+  } else {
+    faq.push([`${nome} pode contratar?`, `Sim. Sem punição em vigor, ${nome} registra reforços normalmente na janela de transferências.${mi ? ' Se não pagar a dívida cobrada pela Anresf, pode ser bloqueado.' : ''}`]);
+  }
+  faq.push(['O que é transfer ban?', 'É a punição que impede o clube de registrar jogadores novos. A FIFA aplica quando o clube deixa de pagar outro clube ou um jogador em negócio com o exterior. No Brasil, a Anresf, agência de fair play financeiro da CBF, também pode bloquear o registro.']);
+  const blocoFaq = `<section class="bloco faq" id="perguntas" aria-labelledby="t-perguntas"><h2 id="t-perguntas">Perguntas</h2>
+    ${faq.map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n    ')}
+  </section>`;
+
+  // Texto para mandar no WhatsApp
+  const partesMsg = [];
+  if (f) partesMsg.push(`${n} ${pl(n, 'punição', 'punições')} da FIFA em vigor`);
+  if (an.length) partesMsg.push('bloqueio da Anresf');
+  if (dv) partesMsg.push(`dívida de ${fmtValor(dv.valor)} no fim de 2025, a ${x.rank}ª maior das Séries A e B`);
+  const msg = partesMsg.length
+    ? `${nome} no Time no Vermelho: ${partesMsg.join(', ')}. E o seu time? ${url}`
+    : `${nome} está fora das listas de punição da FIFA e da Anresf. E o seu time? ${url}`;
+
+  const titulo = `${nome} tem transfer ban? Punições da FIFA e dívida | Time no Vermelho`;
+  const ld = [
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Time no Vermelho', item: SITE },
+      { '@type': 'ListItem', position: 2, name: nome, item: url }
+    ] },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }
+  ];
+
+  return `<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(titulo)}</title>
+<meta name="description" content="${esc(descricao)}">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Time no Vermelho">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="${esc(`${nome} tem transfer ban?`)}">
+<meta property="og:description" content="${esc(descricao)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${SITE}og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#c8102e">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600;700&family=Doto:wght@900&display=swap">
+<link rel="stylesheet" href="../clube.css">
+<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../" aria-label="Time no Vermelho, início">${MARCA}<b>Time no <span>Vermelho</span></b></a>
+  <a class="btn" href="#clubes">Clubes</a>
+</div></header>
+<section class="hero" aria-labelledby="manchete"><div class="wrap">
+  <nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › <a href="../#clubes">Clubes</a> › ${N}</nav>
+  <h1 id="manchete">${N} tem transfer ban?</h1>
+  <p class="resposta">${resposta}</p>
+  ${nota ? `<p class="homonimo">${esc(nota)}</p>` : ''}
+  <div class="placar" role="group" aria-label="Placar de ${N}">${ledFifa}${ledAn}${ledDv}</div>
+  <p class="carimbo"><!--v-->Lista da FIFA conferida em ${hora(fifa.verificado_em)}.<!--/v--> Dados da Anresf revisados em ${fmtData(anresf.atualizado_em)}.</p>
+</div></section>
+<main class="wrap pag" id="conteudo">
+  <section class="bloco" id="fifa" aria-labelledby="t-fifa"><h2 id="t-fifa">Na FIFA</h2>
+    ${blocoFifa}
+  </section>
+  <section class="bloco" id="anresf" aria-labelledby="t-anresf"><h2 id="t-anresf">Na Anresf (CBF)</h2>
+    ${pAn.join('\n    ')}
+  </section>
+  ${blocoDv}
+  ${blocoMerc}
+  ${blocoJanela}
+  ${blocoFaq}
+  <section class="bloco" id="mandar" aria-labelledby="t-mandar"><h2 id="t-mandar">Mandar para a galera</h2>
+    <div class="acoes"><a class="btn cheio" href="https://wa.me/?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Mandar no WhatsApp</a><button class="btn" id="copiar" type="button" data-texto="${esc(msg)}">Copiar texto</button><span class="aviso" id="copiado" role="status"></span></div>
+  </section>
+  <section class="bloco" id="clubes" aria-labelledby="t-clubes"><h2 id="t-clubes">Outros clubes</h2>
+    <p class="miudo">Com bolinha vermelha, quem está proibido de registrar jogadores.</p>
+    ${listaClubes('../', x.id)}
+  </section>
+</main>
+<footer class="rod"><div class="wrap">
+  <div>
+    <p><b>Time no Vermelho</b></p>
+    <p>Site independente de torcedor, sem ligação com FIFA, CBF ou Anresf. Os dados são públicos e vêm da <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">lista de punições da FIFA</a>, do <a href="${esc(anresf.dividas.fonte_url)}" rel="nofollow">painel de solvência da Anresf</a> e de manchetes do Google Notícias, sempre com link para o veículo que publicou.</p>
+  </div>
+  <div>
+    <p><a href="../">Ver todos os clubes punidos</a></p>
+    <p>Do mesmo criador: <a href="https://goldopeixe.com.br">Gol do Peixe</a> · <a href="https://bolaoloteca.com.br">Bolão Loteca</a></p>
+  </div>
+</div></footer>
+<script>
+(function () {
+  var b = document.getElementById('copiar'); if (!b) return;
+  var t = b.getAttribute('data-texto'), s = document.getElementById('copiado');
+  if (navigator.share) b.textContent = 'Compartilhar';
+  function copiar() { if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { s.textContent = 'Texto copiado.'; }, function () { s.textContent = t; }); else s.textContent = t; }
+  b.addEventListener('click', function () { if (navigator.share) navigator.share({ title: document.title, text: t }).catch(function (e) { if (e && e.name !== 'AbortError') copiar(); }); else copiar(); });
+})();
+</script>
+</body>
+</html>
+`;
+}
+
+// ---------- gerar tudo ----------
+const anteriores = new Map();
+for (const m of (lerTexto('sitemap.xml') || '').matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) anteriores.set(m[1], m[2]);
+
+let novas = 0, mudaram = 0;
+const urls = [];
+for (const x of todos) {
+  const html = pagina(x);
+  const caminho = `${x.id}/index.html`;
+  const antes = lerTexto(caminho);
+  const url = `${SITE}${x.id}/`;
+  const mesmoConteudo = antes !== null && semVolatil(antes) === semVolatil(html);
+  if (!existsSync(arq(`${x.id}/`))) mkdirSync(arq(`${x.id}/`), { recursive: true });
+  if (gravar(caminho, html)) { if (antes === null) novas++; else if (!mesmoConteudo) mudaram++; }
+  urls.push([url, mesmoConteudo && anteriores.get(url) ? anteriores.get(url) : hoje]);
+}
+
+// Lista de clubes na página inicial, entre <!--clubes--> e <!--/clubes-->.
+const inicial = lerTexto('index.html');
+if (inicial && inicial.includes('<!--clubes-->') && inicial.includes('<!--/clubes-->')) {
+  const nova = inicial.replace(/<!--clubes-->[\s\S]*?<!--\/clubes-->/, `<!--clubes-->\n${listaClubes('', null)}\n<!--/clubes-->`);
+  if (gravar('index.html', nova)) console.log('Página inicial: lista de clubes atualizada.');
+}
+
+const ultima = urls.reduce((m, [, d]) => (d > m ? d : m), anteriores.get(SITE) || '2026-12-07');
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>${SITE}</loc><lastmod>${ultima}</lastmod></url>
+${urls.map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}
+</urlset>
+`;
+gravar('sitemap.xml', sitemap);
+console.log(`Páginas de clube: ${todos.length} (${novas} novas, ${mudaram} com conteúdo novo).`);
