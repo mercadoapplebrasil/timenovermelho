@@ -44,6 +44,15 @@ jobs:
         continue-on-error: true
         run: node scripts/gerar-paginas.mjs
 
+      - name: Imagens de compartilhamento (só as dos clubes que mudaram)
+        continue-on-error: true
+        run: |
+          if node scripts/gerar-imagens.mjs --checar; then exit 0; fi
+          npm install --no-save --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+          node scripts/gerar-imagens.mjs
+          node scripts/gerar-paginas.mjs
+
       - name: Salvar no site se algo mudou
         run: |
           git config user.name "robo-time-no-vermelho"

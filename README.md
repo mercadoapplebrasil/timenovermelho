@@ -1,40 +1,56 @@
-# Time no Vermelho (timenovermelho.com.br) · v3 (versão final)
+# Time no Vermelho (timenovermelho.com.br) · versão 4
 
 Site de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores
 (transfer ban) pela FIFA e pela Anresf, e quanto cada clube das Séries A e B deve.
+Tudo se atualiza sozinho, menos `data/anresf.json`.
 
-## O que tem aqui
+## Páginas
 
-- `index.html`: o site inteiro (uma página).
-- `data/fifa.json`: punições da FIFA contra clubes do Brasil. **O robô atualiza sozinho.**
-- `data/historico.json`: quem entrou e quem saiu da lista. **O robô atualiza sozinho.**
-- `data/mercado.json`: radar de mercado, manchetes de contratação, venda e negociação dos clubes punidos (Google Notícias, só título e link). **O robô atualiza sozinho.**
-- `data/transferencias.json`: lista oficial da Anresf das transferências registradas na janela. **O robô atualiza sozinho.**
-- `data/anresf.json`: dívidas, atrasos, bloqueios e prazos da Anresf. Atualização manual, quando a Anresf publicar algo novo.
-- `scripts/atualizar-fifa.mjs` e `scripts/atualizar-mercado.mjs`: os robôs. `scripts/clubes.mjs`: nomes dos clubes.
-- `.github/workflows/atualizar-fifa.yml`: agenda o robô 4 vezes por dia (22h23, 4h23, 10h23 e 16h23 de Brasília).
-- `CNAME`, `robots.txt`, `sitemap.xml`, `favicon.svg`, `apple-touch-icon.png`, `og.png` (imagem que aparece quando o link é mandado no WhatsApp).
+- `index.html`: página inicial (placar, lista da FIFA, radar de mercado, Anresf, dívidas, histórico, perguntas e a lista de clubes).
+- `<clube>/index.html`: uma página por clube (ex.: `/corinthians/`), com a resposta "tem transfer ban?", placar, punições, dívida, mercado, janela e perguntas. **Geradas pelo robô.**
+- `<clube>/og.jpg`: imagem do clube que aparece quando o link é mandado no WhatsApp. **Desenhada pelo robô quando o placar muda.**
+- `sobre/index.html` (fontes, atualização e privacidade) e `404.html` (página de erro). **Geradas pelo robô.**
+- `clube.css`: visual das páginas geradas. `og.png`: imagem da página inicial.
 
-## Como colocar no ar (mesmo esquema dos outros sites)
+## Dados (`data/`)
 
-1. Registro.br: pagar a fatura do `timenovermelho.com.br` quando chegar.
-2. GitHub (conta mercadoapplebrasil): criar o repositório **público** `timenovermelho` e subir todos os arquivos.
-   - A pasta `.github` é escondida no Mac. No Finder, aperte Cmd + Shift + . (ponto) para ela aparecer antes de arrastar.
-   - Se preferir, crie o arquivo pelo GitHub: Add file › Create new file, nome `.github/workflows/atualizar-fifa.yml`, e cole o conteúdo.
-3. GitHub › Settings › Pages: Deploy from a branch, `main`, pasta `/ (root)`. Custom domain: `timenovermelho.com.br`.
-4. Cloudflare: zona `timenovermelho.com.br` com 4 registros A (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) e CNAME `www` → `mercadoapplebrasil.github.io`, tudo "Somente DNS". No Registro.br, trocar os servidores DNS para os da Cloudflare.
-5. Depois que o GitHub confirmar o DNS: marcar **Enforce HTTPS**.
-6. GitHub › Actions › "Atualizar lista da FIFA" › **Run workflow** para rodar o robô a primeira vez. Se der certo, aparece um commit "Lista da FIFA conferida em …".
-   - Se der erro de permissão: Settings › Actions › General › Workflow permissions › "Read and write permissions".
+- `fifa.json`: punições da FIFA contra clubes do Brasil. Robô.
+- `historico.json`: quem entrou e quem saiu da lista. Robô.
+- `mercado.json`: radar de mercado dos clubes punidos (Google Notícias, só título e link). Robô.
+- `transferencias.json`: lista oficial da Anresf das transferências registradas na janela. Robô.
+- `cartoes.json` e `imagens.json`: controle das imagens de compartilhamento. Robô.
+- `anresf.json`: dívidas, atrasos, bloqueios e prazos da Anresf. **Manual**, quando a Anresf publicar algo novo. Depois de editar, rode `node scripts/gerar-paginas.mjs` (ou espere o robô).
 
-## transferbans.com.br
+## Scripts (`scripts/`)
 
-Serve como atalho: quem digitar `transferbans.com.br` cai no Time no Vermelho.
-Na Cloudflare: criar a zona, um registro A `@` → `192.0.2.1` com a nuvem laranja (Proxied) e,
+- `atualizar-fifa.mjs`: baixa a lista da FIFA (direto pela API; se falhar, pelo navegador com `--navegador`).
+- `atualizar-mercado.mjs`: radar de manchetes e lista de transferências da Anresf.
+- `gerar-paginas.mjs`: páginas dos clubes, lista de clubes da inicial, Sobre, 404, `sitemap.xml` e `data/cartoes.json`.
+- `gerar-imagens.mjs`: desenha `<clube>/og.jpg` dos clubes que mudaram (precisa do Playwright; `--checar` só confere).
+- `clubes.mjs`: nomes, UF e ids dos clubes.
+
+## Robô
+
+`.github/workflows/atualizar-fifa.yml` roda 4 vezes por dia (22h23, 4h23, 10h23 e 16h23 de Brasília) e também pelo botão
+**Run workflow** em Actions. Ordem: FIFA → mercado → páginas → imagens → salva no repositório se algo mudou.
+O GitHub Pages publica sozinho a cada commit.
+
+## Infraestrutura
+
+- Domínio: `timenovermelho.com.br` no Registro.br, com os servidores DNS da Cloudflare (`dolly.ns.cloudflare.com` e `zac.ns.cloudflare.com`).
+- DNS na Cloudflare, tudo "Somente DNS": 4 registros A (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) e CNAME `www` → `mercadoapplebrasil.github.io`.
+- Hospedagem: GitHub Pages, conta `mercadoapplebrasil`, repositório público `timenovermelho`, branch `main`, pasta raiz. Domínio no arquivo `CNAME`. Marcar **Enforce HTTPS** em Settings › Pages.
+- Google: cadastrar no Search Console (propriedade de domínio, verificação por TXT na Cloudflare) e enviar `sitemap.xml`.
+- Se o robô der erro de permissão: Settings › Actions › General › Workflow permissions › "Read and write permissions".
+
+## transferbans.com.br (opcional)
+
+Atalho para o site: na Cloudflare, criar a zona, um registro A `@` → `192.0.2.1` com a nuvem laranja (Proxied) e,
 em Rules › Redirect Rules, redirecionar tudo para `https://timenovermelho.com.br` (301).
 
 ## Fontes
 
 - FIFA Registration Ban List: https://knowledge.fifa.com/registration-bans
 - Anresf, Painel de Solvência: https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso/painel-de-solvencia
+- Anresf, monitoramento das transferências: https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso
 - Bloqueios e prazos da Anresf: links dentro de `data/anresf.json`.

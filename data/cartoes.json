@@ -1,0 +1,612 @@
+[
+ {
+  "id": "amazonas",
+  "nome": "Amazonas",
+  "resposta": "sim",
+  "fifa": 8,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/amazonas"
+ },
+ {
+  "id": "america-mg",
+  "nome": "América-MG",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "182",
+   "unidade": "mi",
+   "rank": 23
+  },
+  "url": "timenovermelho.com.br/america-mg"
+ },
+ {
+  "id": "athletic-club",
+  "nome": "Athletic Club",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "72",
+   "unidade": "mi",
+   "rank": 31
+  },
+  "url": "timenovermelho.com.br/athletic-club"
+ },
+ {
+  "id": "athletico-pr",
+  "nome": "Athletico-PR",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "374",
+   "unidade": "mi",
+   "rank": 14
+  },
+  "url": "timenovermelho.com.br/athletico-pr"
+ },
+ {
+  "id": "atletico-go",
+  "nome": "Atlético-GO",
+  "resposta": "sim",
+  "fifa": 1,
+  "anresf": 0,
+  "divida": {
+   "num": "42",
+   "unidade": "mi",
+   "rank": 33
+  },
+  "url": "timenovermelho.com.br/atletico-go"
+ },
+ {
+  "id": "atletico-mg",
+  "nome": "Atlético-MG",
+  "resposta": "mira",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "2,21",
+   "unidade": "bi",
+   "rank": 1
+  },
+  "url": "timenovermelho.com.br/atletico-mg"
+ },
+ {
+  "id": "avai",
+  "nome": "Avaí",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "266",
+   "unidade": "mi",
+   "rank": 20
+  },
+  "url": "timenovermelho.com.br/avai"
+ },
+ {
+  "id": "bahia",
+  "nome": "Bahia",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "357",
+   "unidade": "mi",
+   "rank": 15
+  },
+  "url": "timenovermelho.com.br/bahia"
+ },
+ {
+  "id": "botafogo",
+  "nome": "Botafogo",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "1,78",
+   "unidade": "bi",
+   "rank": 3
+  },
+  "url": "timenovermelho.com.br/botafogo"
+ },
+ {
+  "id": "botafogo-sp",
+  "nome": "Botafogo-SP",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "89",
+   "unidade": "mi",
+   "rank": 29
+  },
+  "url": "timenovermelho.com.br/botafogo-sp"
+ },
+ {
+  "id": "ceara",
+  "nome": "Ceará",
+  "resposta": "sim",
+  "fifa": 0,
+  "anresf": 1,
+  "divida": {
+   "num": "217",
+   "unidade": "mi",
+   "rank": 22
+  },
+  "url": "timenovermelho.com.br/ceara"
+ },
+ {
+  "id": "chapecoense",
+  "nome": "Chapecoense",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "171",
+   "unidade": "mi",
+   "rank": 24
+  },
+  "url": "timenovermelho.com.br/chapecoense"
+ },
+ {
+  "id": "colorado-pr",
+  "nome": "Colorado-PR",
+  "resposta": "sim",
+  "fifa": 1,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/colorado-pr"
+ },
+ {
+  "id": "corinthians",
+  "nome": "Corinthians",
+  "resposta": "sim",
+  "fifa": 8,
+  "anresf": 0,
+  "divida": {
+   "num": "2,08",
+   "unidade": "bi",
+   "rank": 2
+  },
+  "url": "timenovermelho.com.br/corinthians"
+ },
+ {
+  "id": "coritiba",
+  "nome": "Coritiba",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "155",
+   "unidade": "mi",
+   "rank": 26
+  },
+  "url": "timenovermelho.com.br/coritiba"
+ },
+ {
+  "id": "crb",
+  "nome": "CRB",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "0,9",
+   "unidade": "mi",
+   "rank": 40
+  },
+  "url": "timenovermelho.com.br/crb"
+ },
+ {
+  "id": "criciuma",
+  "nome": "Criciúma",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "30",
+   "unidade": "mi",
+   "rank": 36
+  },
+  "url": "timenovermelho.com.br/criciuma"
+ },
+ {
+  "id": "cruzeiro",
+  "nome": "Cruzeiro",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "1,28",
+   "unidade": "bi",
+   "rank": 4
+  },
+  "url": "timenovermelho.com.br/cruzeiro"
+ },
+ {
+  "id": "cuiaba",
+  "nome": "Cuiabá",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "40",
+   "unidade": "mi",
+   "rank": 34
+  },
+  "url": "timenovermelho.com.br/cuiaba"
+ },
+ {
+  "id": "figueirense",
+  "nome": "Figueirense",
+  "resposta": "sim",
+  "fifa": 1,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/figueirense"
+ },
+ {
+  "id": "flamengo",
+  "nome": "Flamengo",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "950",
+   "unidade": "mi",
+   "rank": 10
+  },
+  "url": "timenovermelho.com.br/flamengo"
+ },
+ {
+  "id": "flamengo-se",
+  "nome": "Flamengo-SE",
+  "resposta": "sim",
+  "fifa": 1,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/flamengo-se"
+ },
+ {
+  "id": "fluminense",
+  "nome": "Fluminense",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "1,04",
+   "unidade": "bi",
+   "rank": 7
+  },
+  "url": "timenovermelho.com.br/fluminense"
+ },
+ {
+  "id": "fortaleza",
+  "nome": "Fortaleza",
+  "resposta": "sim",
+  "fifa": 2,
+  "anresf": 0,
+  "divida": {
+   "num": "276",
+   "unidade": "mi",
+   "rank": 19
+  },
+  "url": "timenovermelho.com.br/fortaleza"
+ },
+ {
+  "id": "goias",
+  "nome": "Goiás",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "114",
+   "unidade": "mi",
+   "rank": 28
+  },
+  "url": "timenovermelho.com.br/goias"
+ },
+ {
+  "id": "gremio",
+  "nome": "Grêmio",
+  "resposta": "sim",
+  "fifa": 5,
+  "anresf": 0,
+  "divida": {
+   "num": "811",
+   "unidade": "mi",
+   "rank": 12
+  },
+  "url": "timenovermelho.com.br/gremio"
+ },
+ {
+  "id": "guarani",
+  "nome": "Guarani",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/guarani"
+ },
+ {
+  "id": "internacional",
+  "nome": "Internacional",
+  "resposta": "sim",
+  "fifa": 4,
+  "anresf": 0,
+  "divida": {
+   "num": "1,05",
+   "unidade": "bi",
+   "rank": 6
+  },
+  "url": "timenovermelho.com.br/internacional"
+ },
+ {
+  "id": "ituano",
+  "nome": "Ituano",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/ituano"
+ },
+ {
+  "id": "juventude",
+  "nome": "Juventude",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "22",
+   "unidade": "mi",
+   "rank": 37
+  },
+  "url": "timenovermelho.com.br/juventude"
+ },
+ {
+  "id": "londrina",
+  "nome": "Londrina",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "44",
+   "unidade": "mi",
+   "rank": 32
+  },
+  "url": "timenovermelho.com.br/londrina"
+ },
+ {
+  "id": "miramar-pb",
+  "nome": "Miramar-PB",
+  "resposta": "sim",
+  "fifa": 1,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/miramar-pb"
+ },
+ {
+  "id": "mirassol",
+  "nome": "Mirassol",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "7,4",
+   "unidade": "mi",
+   "rank": 38
+  },
+  "url": "timenovermelho.com.br/mirassol"
+ },
+ {
+  "id": "nautico",
+  "nome": "Náutico",
+  "resposta": "sim",
+  "fifa": 0,
+  "anresf": 1,
+  "divida": {
+   "num": "291",
+   "unidade": "mi",
+   "rank": 17
+  },
+  "url": "timenovermelho.com.br/nautico"
+ },
+ {
+  "id": "novorizontino",
+  "nome": "Novorizontino",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "167",
+   "unidade": "mi",
+   "rank": 25
+  },
+  "url": "timenovermelho.com.br/novorizontino"
+ },
+ {
+  "id": "operario-pr",
+  "nome": "Operário-PR",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "4,2",
+   "unidade": "mi",
+   "rank": 39
+  },
+  "url": "timenovermelho.com.br/operario-pr"
+ },
+ {
+  "id": "palmeiras",
+  "nome": "Palmeiras",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "1,13",
+   "unidade": "bi",
+   "rank": 5
+  },
+  "url": "timenovermelho.com.br/palmeiras"
+ },
+ {
+  "id": "paysandu",
+  "nome": "Paysandu",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/paysandu"
+ },
+ {
+  "id": "ponte-preta",
+  "nome": "Ponte Preta",
+  "resposta": "mira",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "235",
+   "unidade": "mi",
+   "rank": 21
+  },
+  "url": "timenovermelho.com.br/ponte-preta"
+ },
+ {
+  "id": "portuguesa",
+  "nome": "Portuguesa",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/portuguesa"
+ },
+ {
+  "id": "rb-bragantino",
+  "nome": "RB Bragantino",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "727",
+   "unidade": "mi",
+   "rank": 13
+  },
+  "url": "timenovermelho.com.br/rb-bragantino"
+ },
+ {
+  "id": "remo",
+  "nome": "Remo",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "37",
+   "unidade": "mi",
+   "rank": 35
+  },
+  "url": "timenovermelho.com.br/remo"
+ },
+ {
+  "id": "retro",
+  "nome": "Retrô",
+  "resposta": "sim",
+  "fifa": 1,
+  "anresf": 0,
+  "divida": null,
+  "url": "timenovermelho.com.br/retro"
+ },
+ {
+  "id": "santos",
+  "nome": "Santos",
+  "resposta": "sim",
+  "fifa": 5,
+  "anresf": 0,
+  "divida": {
+   "num": "999",
+   "unidade": "mi",
+   "rank": 8
+  },
+  "url": "timenovermelho.com.br/santos"
+ },
+ {
+  "id": "sao-bernardo",
+  "nome": "São Bernardo",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "77",
+   "unidade": "mi",
+   "rank": 30
+  },
+  "url": "timenovermelho.com.br/sao-bernardo"
+ },
+ {
+  "id": "sao-paulo",
+  "nome": "São Paulo",
+  "resposta": "mira",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "917",
+   "unidade": "mi",
+   "rank": 11
+  },
+  "url": "timenovermelho.com.br/sao-paulo"
+ },
+ {
+  "id": "sport",
+  "nome": "Sport",
+  "resposta": "sim",
+  "fifa": 1,
+  "anresf": 0,
+  "divida": {
+   "num": "324",
+   "unidade": "mi",
+   "rank": 16
+  },
+  "url": "timenovermelho.com.br/sport"
+ },
+ {
+  "id": "vasco",
+  "nome": "Vasco",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "963",
+   "unidade": "mi",
+   "rank": 9
+  },
+  "url": "timenovermelho.com.br/vasco"
+ },
+ {
+  "id": "vila-nova",
+  "nome": "Vila Nova",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "155",
+   "unidade": "mi",
+   "rank": 26
+  },
+  "url": "timenovermelho.com.br/vila-nova"
+ },
+ {
+  "id": "vitoria",
+  "nome": "Vitória",
+  "resposta": "nao",
+  "fifa": 0,
+  "anresf": 0,
+  "divida": {
+   "num": "288",
+   "unidade": "mi",
+   "rank": 18
+  },
+  "url": "timenovermelho.com.br/vitoria"
+ }
+]

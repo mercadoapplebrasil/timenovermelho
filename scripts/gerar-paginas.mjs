@@ -70,6 +70,19 @@ function listaClubes(base, atual) {
 
 const MARCA = '<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="nivel"><path d="M0 35 Q8 30 16 35 T32 35 T48 35 T64 35 V64 H0Z"/></clipPath></defs><circle cx="32" cy="32" r="28" fill="#fff"/><path d="M32 18.5l10.3 7.5-3.9 12.1H25.6L21.7 26z" fill="#1d1415"/><path d="M32 4v8.5M55 18.5l-7.6 4.6M9 18.5l7.6 4.6M57.5 42l-8-2.5M6.5 42l8-2.5" stroke="#1d1415" stroke-width="3"/><circle cx="32" cy="32" r="28" fill="#c8102e" clip-path="url(#nivel)"/><circle cx="32" cy="32" r="28" fill="none" stroke="#1d1415" stroke-width="3.2"/></svg>';
 
+// ---------- dados do cartão de compartilhamento (imagem de cada clube) ----------
+function cartao(x) {
+  const f = x.fifa, an = x.anresf || [], dv = x.divida;
+  const resposta = proibido(x) ? 'sim' : x.mira ? 'mira' : 'nao';
+  let divida = null;
+  if (dv) {
+    const bi = dv.valor >= 1000;
+    divida = { num: bi ? (dv.valor / 1000).toFixed(2).replace('.', ',') : (dv.valor >= 10 ? String(Math.round(dv.valor)) : dv.valor.toFixed(1).replace('.', ',')), unidade: bi ? 'bi' : 'mi', rank: x.rank };
+  }
+  return { id: x.id, nome: x.nome, resposta, fifa: f ? f.punicoes : 0, anresf: an.length, divida, url: `timenovermelho.com.br/${x.id}` };
+}
+const imagemDe = (x) => (existsSync(arq(`${x.id}/og.jpg`)) ? `${SITE}${x.id}/og.jpg` : `${SITE}og.png`);
+
 // ---------- página de um clube ----------
 function pagina(x) {
   const f = x.fifa, an = x.anresf || [], mi = x.mira, dv = x.divida;
@@ -225,7 +238,10 @@ function pagina(x) {
 <meta property="og:title" content="${esc(`${nome} tem transfer ban?`)}">
 <meta property="og:description" content="${esc(descricao)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE}og.png">
+<meta property="og:image" content="${imagemDe(x)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(`Placar de ${nome} no Time no Vermelho`)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#c8102e">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -242,6 +258,7 @@ function pagina(x) {
 <header class="top"><div class="wrap">
   <a class="brand" href="../" aria-label="Time no Vermelho, início">${MARCA}<b>Time no <span>Vermelho</span></b></a>
   <a class="btn" href="#clubes">Clubes</a>
+  <button class="btn icone" type="button" aria-label="Atualizar a página" onclick="location.reload()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
 </div></header>
 <section class="hero" aria-labelledby="manchete"><div class="wrap">
   <nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › <a href="../#clubes">Clubes</a> › ${N}</nav>
@@ -276,7 +293,7 @@ function pagina(x) {
     <p>Site independente de torcedor, sem ligação com FIFA, CBF ou Anresf. Os dados são públicos e vêm da <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">lista de punições da FIFA</a>, do <a href="${esc(anresf.dividas.fonte_url)}" rel="nofollow">painel de solvência da Anresf</a> e de manchetes do Google Notícias, sempre com link para o veículo que publicou.</p>
   </div>
   <div>
-    <p><a href="../">Ver todos os clubes punidos</a></p>
+    <p><a href="../">Ver todos os clubes punidos</a> · <a href="../sobre/">Sobre o site e privacidade</a></p>
     <p>Do mesmo criador: <a href="https://goldopeixe.com.br">Gol do Peixe</a> · <a href="https://bolaoloteca.com.br">Bolão Loteca</a></p>
   </div>
 </div></footer>
@@ -311,6 +328,81 @@ for (const x of todos) {
   urls.push([url, mesmoConteudo && anteriores.get(url) ? anteriores.get(url) : hoje]);
 }
 
+// Dados das imagens de compartilhamento (o script gerar-imagens.mjs desenha as que mudaram).
+gravar('data/cartoes.json', JSON.stringify(todos.map(cartao), null, 1) + '\n');
+
+// Página de erro (404) e página Sobre, com o mesmo visual das páginas de clube.
+const casca = (titulo, descricao, canonico, base, corpo) => `<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(titulo)}</title>
+<meta name="description" content="${esc(descricao)}">
+${canonico ? `<link rel="canonical" href="${canonico}">` : '<meta name="robots" content="noindex">'}
+<meta name="theme-color" content="#c8102e">
+<link rel="icon" href="${base}favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${base}apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600;700&family=Doto:wght@900&display=swap">
+<link rel="stylesheet" href="${base}clube.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="${base}" aria-label="Time no Vermelho, início">${MARCA}<b>Time no <span>Vermelho</span></b></a>
+  <a class="btn" href="${base}#clubes">Clubes</a>
+  <button class="btn icone" type="button" aria-label="Atualizar a página" onclick="location.reload()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
+</div></header>
+${corpo}
+<footer class="rod"><div class="wrap">
+  <div><p><b>Time no Vermelho</b></p><p>Site independente de torcedor, sem ligação com FIFA, CBF, Anresf ou clubes.</p></div>
+  <div><p><a href="${base}">Página inicial</a> · <a href="${base}sobre/">Sobre o site e privacidade</a></p></div>
+</div></footer>
+</body>
+</html>
+`;
+
+gravar('404.html', casca('Página não encontrada | Time no Vermelho', 'Página não encontrada no Time no Vermelho.', null, '/', `<section class="hero"><div class="wrap">
+  <h1>Página não encontrada</h1>
+  <p class="resposta">O endereço pode ter mudado. Escolha o clube abaixo ou volte para a <a href="/" style="color:#fff">página inicial</a>.</p>
+</div></section>
+<main class="wrap pag" id="conteudo">
+  <section class="bloco" id="clubes" aria-labelledby="t-clubes"><h2 id="t-clubes">Clubes</h2>
+    <p class="miudo">Com bolinha vermelha, quem está proibido de registrar jogadores.</p>
+    ${listaClubes('/', null)}
+  </section>
+</main>`));
+
+if (!existsSync(arq('sobre/'))) mkdirSync(arq('sobre/'), { recursive: true });
+gravar('sobre/index.html', casca('Sobre o Time no Vermelho: fontes, atualização e privacidade', 'De onde vêm os dados do Time no Vermelho, como o site se atualiza sozinho e o que ele guarda no seu navegador.', `${SITE}sobre/`, '../', `<section class="hero"><div class="wrap">
+  <nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › Sobre</nav>
+  <h1>Sobre o Time no Vermelho</h1>
+  <p class="resposta">Site independente de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores e quanto cada um deve.</p>
+</div></section>
+<main class="wrap pag" id="conteudo">
+  <section class="bloco" aria-labelledby="t-fontes"><h2 id="t-fontes">De onde vêm os dados</h2>
+    <ul class="feed">
+      <li><b>Punições da FIFA:</b> a <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">lista oficial de clubes proibidos de registrar jogadores</a>, conferida por um robô a cada 6 horas.</li>
+      <li><b>Dívidas e atrasos:</b> o <a href="${esc(anresf.dividas.fonte_url)}" rel="nofollow">painel de solvência da Anresf</a>, a agência de fair play financeiro da CBF, revisado a cada nova publicação.</li>
+      <li><b>Punições da Anresf:</b> decisões publicadas pela agência e noticiadas pela imprensa, com link para a fonte.</li>
+      <li><b>Mercado:</b> manchetes do Google Notícias sobre os clubes punidos, sempre com link para o veículo que publicou.</li>
+      <li><b>Janela de transferências:</b> a lista oficial de monitoramento da Anresf, sem valores.</li>
+    </ul>
+  </section>
+  <section class="bloco" aria-labelledby="t-atual"><h2 id="t-atual">Como o site se atualiza</h2>
+    <p>Um robô baixa as listas, compara com a versão anterior e anota cada mudança no dia em que ela aparece. Cada página mostra quando a lista da FIFA foi conferida pela última vez.</p>
+    <p>A FIFA não divulga quem está cobrando cada punição. Quando a imprensa revela o credor, o site mostra com link para a notícia.</p>
+  </section>
+  <section class="bloco" aria-labelledby="t-priv"><h2 id="t-priv">Privacidade</h2>
+    <p>O site não pede cadastro e não usa cookies de rastreamento. Ele só guarda, no seu próprio navegador, o time que você escolheu, para abrir direto nele na próxima visita.</p>
+    <p>As fontes de letra vêm do Google Fonts. Os links de notícias e fontes levam a outros sites, que têm regras próprias.</p>
+  </section>
+  <section class="bloco" aria-labelledby="t-indep"><h2 id="t-indep">Independência</h2>
+    <p>O Time no Vermelho não tem ligação com FIFA, CBF, Anresf ou clubes. Os dados são públicos e cada página indica a fonte.</p>
+  </section>
+</main>`));
+
 // Lista de clubes na página inicial, entre <!--clubes--> e <!--/clubes-->.
 const inicial = lerTexto('index.html');
 if (inicial && inicial.includes('<!--clubes-->') && inicial.includes('<!--/clubes-->')) {
@@ -322,6 +414,7 @@ const ultima = urls.reduce((m, [, d]) => (d > m ? d : m), anteriores.get(SITE) |
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${SITE}</loc><lastmod>${ultima}</lastmod></url>
+  <url><loc>${SITE}sobre/</loc><lastmod>${anteriores.get(`${SITE}sobre/`) || hoje}</lastmod></url>
 ${urls.map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}
 </urlset>
 `;
