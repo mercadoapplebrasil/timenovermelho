@@ -6,7 +6,8 @@ Tudo se atualiza sozinho, menos `data/anresf.json`.
 
 ## Páginas
 
-- `index.html`: página inicial, nesta ordem: manchete com placar → "E o seu time?" (escolha da divisão e do clube; a ficha só aparece depois da escolha) → "Proibidos agora" (FIFA + Anresf numa lista só, cada linha leva à página do clube; "Na mira da Anresf" e "Quem entrou e quem saiu" dobrados) → radar de mercado (6 manchetes + "ver mais") → dívidas (10 maiores + "ver os outros") → perguntas → página de cada clube.
+- Todas as páginas têm no topo o botão de modo claro/escuro (lembra a escolha no aparelho) e o de atualizar.
+- `index.html`: página inicial, nesta ordem: manchete com placar → "E o seu time?" (escolha da divisão e do clube; a ficha só aparece depois da escolha) → "Proibidos agora" (FIFA + Anresf numa lista só, cada linha leva à página do clube; "Na mira da Anresf" e "Quem entrou e quem saiu" dobrados) → radar de mercado (6 manchetes + "ver mais") → dívidas (10 maiores + "ver os outros") → todos os times (abas Série A/B/C/Outras, com situação, dívida e há quanto tempo está sem transfer ban) → perguntas.
 - `<clube>/index.html`: uma página por clube (ex.: `/corinthians/`), com a resposta "tem transfer ban?" (selo Sim/Não/Na mira), placar e botões de mandar no WhatsApp no topo; depois punições (3 + "ver as outras"), Anresf, dívida, mercado (3 + "ver mais"), janela, loja e perguntas. **Geradas pelo robô.**
 - `<clube>/og.jpg`: imagem do clube que aparece quando o link é mandado no WhatsApp. **Desenhada pelo robô quando o placar muda.**
 - `sobre/index.html` (fontes, atualização e privacidade) e `404.html` (página de erro). **Geradas pelo robô.**
@@ -19,6 +20,8 @@ Tudo se atualiza sozinho, menos `data/anresf.json`.
 - Os tokens ficam no `:root` de `index.html` e de `clube.css` (`--red`, `--red-txt`, `--red-soft`, `--amber`, `--ok`…); a imagem de compartilhamento usa as mesmas cores (`gerar-imagens.mjs`, `VERSAO = 'v2'`).
 
 ## Dados (`data/`)
+
+- `passado.json` (manual, com fonte): punições antigas da FIFA, de antes de o robô começar (07/12/2026). É daqui que sai o "há quanto tempo está sem transfer ban"; as saídas novas da lista o robô anota sozinho em `historico.json`.
 
 - `fifa.json`: punições da FIFA contra clubes do Brasil. Robô.
 - `historico.json`: quem entrou e quem saiu da lista. Robô.

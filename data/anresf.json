@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07",
+  "atualizado_em": "2026-12-08",
   "dividas": {
     "fonte": "Anresf, Painel de Solvência",
     "fonte_url": "https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso/painel-de-solvencia",
@@ -10,51 +10,492 @@
     "atrasos_ref": "Declaração entregue no ciclo de julho de 2026, com as contas vencidas até 30/06/2026",
     "legenda": "Códigos de atraso: s = sem atraso declarado, a = em atraso, p = em plano de pagamento. rec: RJ = recuperação judicial, PC = plano de credores.",
     "clubes": [
-      {"id": "atletico-mg", "nome": "Atlético-MG", "uf": "MG", "serie": "A", "valor": 2210, "sal": "a", "tra": "a", "imp": "a", "rec": ["PC"]},
-      {"id": "corinthians", "nome": "Corinthians", "uf": "SP", "serie": "A", "valor": 2080, "sal": "a", "tra": "a", "imp": "a", "rec": ["PC"]},
-      {"id": "botafogo", "nome": "Botafogo", "uf": "RJ", "serie": "A", "valor": 1780, "sal": "a", "tra": "p", "imp": "a", "rec": ["RJ", "PC"]},
-      {"id": "cruzeiro", "nome": "Cruzeiro", "uf": "MG", "serie": "A", "valor": 1280, "sal": "p", "tra": "p", "imp": "s", "rec": ["RJ", "PC"]},
-      {"id": "palmeiras", "nome": "Palmeiras", "uf": "SP", "serie": "A", "valor": 1130, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "internacional", "nome": "Internacional", "uf": "RS", "serie": "A", "valor": 1050, "sal": "a", "tra": "a", "imp": "a", "rec": ["PC"]},
-      {"id": "fluminense", "nome": "Fluminense", "uf": "RJ", "serie": "A", "valor": 1040, "sal": "a", "tra": "a", "imp": "a", "rec": []},
-      {"id": "santos", "nome": "Santos", "uf": "SP", "serie": "A", "valor": 999, "sal": "a", "tra": "p", "imp": "a", "rec": ["PC"]},
-      {"id": "vasco", "nome": "Vasco", "uf": "RJ", "serie": "A", "valor": 963, "sal": "p", "tra": "p", "imp": "a", "rec": ["RJ", "PC"]},
-      {"id": "flamengo", "nome": "Flamengo", "uf": "RJ", "serie": "A", "valor": 950, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "sao-paulo", "nome": "São Paulo", "uf": "SP", "serie": "A", "valor": 917, "sal": "a", "tra": "a", "imp": "s", "rec": []},
-      {"id": "gremio", "nome": "Grêmio", "uf": "RS", "serie": "A", "valor": 811, "sal": "a", "tra": "a", "imp": "a", "rec": ["PC"]},
-      {"id": "rb-bragantino", "nome": "RB Bragantino", "uf": "SP", "serie": "A", "valor": 727, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "athletico-pr", "nome": "Athletico-PR", "uf": "PR", "serie": "A", "valor": 374, "sal": "s", "tra": "a", "imp": "s", "rec": []},
-      {"id": "bahia", "nome": "Bahia", "uf": "BA", "serie": "A", "valor": 357, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "vitoria", "nome": "Vitória", "uf": "BA", "serie": "A", "valor": 288, "sal": "a", "tra": "a", "imp": "a", "rec": ["PC"]},
-      {"id": "chapecoense", "nome": "Chapecoense", "uf": "SC", "serie": "A", "valor": 171, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "coritiba", "nome": "Coritiba", "uf": "PR", "serie": "A", "valor": 155, "sal": "p", "tra": "p", "imp": "a", "rec": ["RJ", "PC"]},
-      {"id": "remo", "nome": "Remo", "uf": "PA", "serie": "A", "valor": 37, "sal": "s", "tra": "s", "imp": "a", "rec": []},
-      {"id": "mirassol", "nome": "Mirassol", "uf": "SP", "serie": "A", "valor": 7.4, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "sport", "nome": "Sport", "uf": "PE", "serie": "B", "valor": 324, "sal": "a", "tra": "a", "imp": "a", "rec": ["RJ", "PC"]},
-      {"id": "nautico", "nome": "Náutico", "uf": "PE", "serie": "B", "valor": 291, "sal": "a", "tra": "a", "imp": "a", "rec": ["RJ", "PC"]},
-      {"id": "fortaleza", "nome": "Fortaleza", "uf": "CE", "serie": "B", "valor": 276, "sal": "a", "tra": "a", "imp": "s", "rec": []},
-      {"id": "avai", "nome": "Avaí", "uf": "SC", "serie": "B", "valor": 266, "sal": "a", "tra": "a", "imp": "a", "rec": ["RJ", "PC"]},
-      {"id": "ponte-preta", "nome": "Ponte Preta", "uf": "SP", "serie": "B", "valor": 235, "sal": "a", "tra": "a", "imp": "a", "rec": ["PC"]},
-      {"id": "ceara", "nome": "Ceará", "uf": "CE", "serie": "B", "valor": 217, "sal": "a", "tra": "a", "imp": "a", "rec": ["PC"]},
-      {"id": "america-mg", "nome": "América-MG", "uf": "MG", "serie": "B", "valor": 182, "sal": "a", "tra": "a", "imp": "a", "rec": ["PC"]},
-      {"id": "novorizontino", "nome": "Novorizontino", "uf": "SP", "serie": "B", "valor": 167, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "vila-nova", "nome": "Vila Nova", "uf": "GO", "serie": "B", "valor": 155, "sal": "a", "tra": "a", "imp": "a", "rec": []},
-      {"id": "goias", "nome": "Goiás", "uf": "GO", "serie": "B", "valor": 114, "sal": "s", "tra": "s", "imp": "a", "rec": []},
-      {"id": "botafogo-sp", "nome": "Botafogo-SP", "uf": "SP", "serie": "B", "valor": 89, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "sao-bernardo", "nome": "São Bernardo", "uf": "SP", "serie": "B", "valor": 77, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "athletic-club", "nome": "Athletic Club", "uf": "MG", "serie": "B", "valor": 72, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "londrina", "nome": "Londrina", "uf": "PR", "serie": "B", "valor": 44, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "atletico-go", "nome": "Atlético-GO", "uf": "GO", "serie": "B", "valor": 42, "sal": "a", "tra": "s", "imp": "a", "rec": []},
-      {"id": "cuiaba", "nome": "Cuiabá", "uf": "MT", "serie": "B", "valor": 40, "sal": "a", "tra": "a", "imp": "a", "rec": []},
-      {"id": "criciuma", "nome": "Criciúma", "uf": "SC", "serie": "B", "valor": 30, "sal": "a", "tra": "s", "imp": "s", "rec": []},
-      {"id": "juventude", "nome": "Juventude", "uf": "RS", "serie": "B", "valor": 22, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "operario-pr", "nome": "Operário-PR", "uf": "PR", "serie": "B", "valor": 4.2, "sal": "s", "tra": "s", "imp": "s", "rec": []},
-      {"id": "crb", "nome": "CRB", "uf": "AL", "serie": "B", "valor": 0.9, "sal": "s", "tra": "s", "imp": "s", "rec": []}
+      {
+        "id": "atletico-mg",
+        "nome": "Atlético-MG",
+        "uf": "MG",
+        "serie": "A",
+        "valor": 2210,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": [
+          "PC"
+        ]
+      },
+      {
+        "id": "corinthians",
+        "nome": "Corinthians",
+        "uf": "SP",
+        "serie": "A",
+        "valor": 2080,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": [
+          "PC"
+        ]
+      },
+      {
+        "id": "botafogo",
+        "nome": "Botafogo",
+        "uf": "RJ",
+        "serie": "A",
+        "valor": 1780,
+        "sal": "a",
+        "tra": "p",
+        "imp": "a",
+        "rec": [
+          "RJ",
+          "PC"
+        ]
+      },
+      {
+        "id": "cruzeiro",
+        "nome": "Cruzeiro",
+        "uf": "MG",
+        "serie": "A",
+        "valor": 1280,
+        "sal": "p",
+        "tra": "p",
+        "imp": "s",
+        "rec": [
+          "RJ",
+          "PC"
+        ]
+      },
+      {
+        "id": "palmeiras",
+        "nome": "Palmeiras",
+        "uf": "SP",
+        "serie": "A",
+        "valor": 1130,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "internacional",
+        "nome": "Internacional",
+        "uf": "RS",
+        "serie": "A",
+        "valor": 1050,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": [
+          "PC"
+        ]
+      },
+      {
+        "id": "fluminense",
+        "nome": "Fluminense",
+        "uf": "RJ",
+        "serie": "A",
+        "valor": 1040,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": []
+      },
+      {
+        "id": "santos",
+        "nome": "Santos",
+        "uf": "SP",
+        "serie": "A",
+        "valor": 999,
+        "sal": "a",
+        "tra": "p",
+        "imp": "a",
+        "rec": [
+          "PC"
+        ]
+      },
+      {
+        "id": "vasco",
+        "nome": "Vasco",
+        "uf": "RJ",
+        "serie": "A",
+        "valor": 963,
+        "sal": "p",
+        "tra": "p",
+        "imp": "a",
+        "rec": [
+          "RJ",
+          "PC"
+        ]
+      },
+      {
+        "id": "flamengo",
+        "nome": "Flamengo",
+        "uf": "RJ",
+        "serie": "A",
+        "valor": 950,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "sao-paulo",
+        "nome": "São Paulo",
+        "uf": "SP",
+        "serie": "A",
+        "valor": 917,
+        "sal": "a",
+        "tra": "a",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "gremio",
+        "nome": "Grêmio",
+        "uf": "RS",
+        "serie": "A",
+        "valor": 811,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": [
+          "PC"
+        ]
+      },
+      {
+        "id": "rb-bragantino",
+        "nome": "RB Bragantino",
+        "uf": "SP",
+        "serie": "A",
+        "valor": 727,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "athletico-pr",
+        "nome": "Athletico-PR",
+        "uf": "PR",
+        "serie": "A",
+        "valor": 374,
+        "sal": "s",
+        "tra": "a",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "bahia",
+        "nome": "Bahia",
+        "uf": "BA",
+        "serie": "A",
+        "valor": 357,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "vitoria",
+        "nome": "Vitória",
+        "uf": "BA",
+        "serie": "A",
+        "valor": 288,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": [
+          "PC"
+        ]
+      },
+      {
+        "id": "chapecoense",
+        "nome": "Chapecoense",
+        "uf": "SC",
+        "serie": "A",
+        "valor": 171,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "coritiba",
+        "nome": "Coritiba",
+        "uf": "PR",
+        "serie": "A",
+        "valor": 155,
+        "sal": "p",
+        "tra": "p",
+        "imp": "a",
+        "rec": [
+          "RJ",
+          "PC"
+        ]
+      },
+      {
+        "id": "remo",
+        "nome": "Remo",
+        "uf": "PA",
+        "serie": "A",
+        "valor": 37,
+        "sal": "s",
+        "tra": "s",
+        "imp": "a",
+        "rec": []
+      },
+      {
+        "id": "mirassol",
+        "nome": "Mirassol",
+        "uf": "SP",
+        "serie": "A",
+        "valor": 7.4,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "sport",
+        "nome": "Sport",
+        "uf": "PE",
+        "serie": "B",
+        "valor": 324,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": [
+          "RJ",
+          "PC"
+        ]
+      },
+      {
+        "id": "nautico",
+        "nome": "Náutico",
+        "uf": "PE",
+        "serie": "B",
+        "valor": 291,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": [
+          "RJ",
+          "PC"
+        ]
+      },
+      {
+        "id": "fortaleza",
+        "nome": "Fortaleza",
+        "uf": "CE",
+        "serie": "B",
+        "valor": 276,
+        "sal": "a",
+        "tra": "a",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "avai",
+        "nome": "Avaí",
+        "uf": "SC",
+        "serie": "B",
+        "valor": 266,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": [
+          "RJ",
+          "PC"
+        ]
+      },
+      {
+        "id": "ponte-preta",
+        "nome": "Ponte Preta",
+        "uf": "SP",
+        "serie": "B",
+        "valor": 235,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": [
+          "PC"
+        ]
+      },
+      {
+        "id": "ceara",
+        "nome": "Ceará",
+        "uf": "CE",
+        "serie": "B",
+        "valor": 217,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": [
+          "PC"
+        ]
+      },
+      {
+        "id": "america-mg",
+        "nome": "América-MG",
+        "uf": "MG",
+        "serie": "B",
+        "valor": 182,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": [
+          "PC"
+        ]
+      },
+      {
+        "id": "novorizontino",
+        "nome": "Novorizontino",
+        "uf": "SP",
+        "serie": "B",
+        "valor": 167,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "vila-nova",
+        "nome": "Vila Nova",
+        "uf": "GO",
+        "serie": "B",
+        "valor": 155,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": []
+      },
+      {
+        "id": "goias",
+        "nome": "Goiás",
+        "uf": "GO",
+        "serie": "B",
+        "valor": 114,
+        "sal": "s",
+        "tra": "s",
+        "imp": "a",
+        "rec": []
+      },
+      {
+        "id": "botafogo-sp",
+        "nome": "Botafogo-SP",
+        "uf": "SP",
+        "serie": "B",
+        "valor": 89,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "sao-bernardo",
+        "nome": "São Bernardo",
+        "uf": "SP",
+        "serie": "B",
+        "valor": 77,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "athletic-club",
+        "nome": "Athletic Club",
+        "uf": "MG",
+        "serie": "B",
+        "valor": 72,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "londrina",
+        "nome": "Londrina",
+        "uf": "PR",
+        "serie": "B",
+        "valor": 44,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "atletico-go",
+        "nome": "Atlético-GO",
+        "uf": "GO",
+        "serie": "B",
+        "valor": 42,
+        "sal": "a",
+        "tra": "s",
+        "imp": "a",
+        "rec": []
+      },
+      {
+        "id": "cuiaba",
+        "nome": "Cuiabá",
+        "uf": "MT",
+        "serie": "B",
+        "valor": 40,
+        "sal": "a",
+        "tra": "a",
+        "imp": "a",
+        "rec": []
+      },
+      {
+        "id": "criciuma",
+        "nome": "Criciúma",
+        "uf": "SC",
+        "serie": "B",
+        "valor": 30,
+        "sal": "a",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "juventude",
+        "nome": "Juventude",
+        "uf": "RS",
+        "serie": "B",
+        "valor": 22,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "operario-pr",
+        "nome": "Operário-PR",
+        "uf": "PR",
+        "serie": "B",
+        "valor": 4.2,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      },
+      {
+        "id": "crb",
+        "nome": "CRB",
+        "uf": "AL",
+        "serie": "B",
+        "valor": 0.9,
+        "sal": "s",
+        "tra": "s",
+        "imp": "s",
+        "rec": []
+      }
     ]
   },
   "punicoes": [
     {
-      "id": "nautico", "nome": "Náutico", "uf": "PE",
+      "id": "nautico",
+      "nome": "Náutico",
+      "uf": "PE",
       "anunciado": "2026-11-26",
       "credor": "Botafogo-SP",
       "motivo": "parcelas não pagas da compra do atacante Jonas Toró",
@@ -63,7 +504,9 @@
       "fonte_url": "https://maquinadoesporte.com.br/?p=249275"
     },
     {
-      "id": "ceara", "nome": "Ceará", "uf": "CE",
+      "id": "ceara",
+      "nome": "Ceará",
+      "uf": "CE",
       "anunciado": "2026-11-27",
       "credor": "Atlético-CE",
       "motivo": "saldo não pago da venda do atacante Erick Pulga",
@@ -79,14 +522,57 @@
     "fonte": "Máquina do Esporte",
     "fonte_url": "https://maquinadoesporte.com.br/?p=245451",
     "clubes": [
-      {"id": "atletico-mg", "nome": "Atlético-MG", "uf": "MG", "credores": "Bahia e Santos"},
-      {"id": "gremio", "nome": "Grêmio", "uf": "RS", "credores": "Capivariano e Votuporanguense"},
-      {"id": "internacional", "nome": "Internacional", "uf": "RS", "credores": "Juazeiro e Athletico-PR"},
-      {"id": "sao-paulo", "nome": "São Paulo", "uf": "SP", "credores": "São José"},
-      {"id": "ceara", "nome": "Ceará", "uf": "CE", "credores": "Santos"},
-      {"id": "fortaleza", "nome": "Fortaleza", "uf": "CE", "credores": "Tombense"},
-      {"id": "nautico", "nome": "Náutico", "uf": "PE", "credores": "quatro clubes"},
-      {"id": "ponte-preta", "nome": "Ponte Preta", "uf": "SP", "credores": "Coritiba, Fluminense e RB Bragantino"}
+      {
+        "id": "atletico-mg",
+        "nome": "Atlético-MG",
+        "uf": "MG",
+        "credores": "Bahia e Santos"
+      },
+      {
+        "id": "gremio",
+        "nome": "Grêmio",
+        "uf": "RS",
+        "credores": "Capivariano e Votuporanguense"
+      },
+      {
+        "id": "internacional",
+        "nome": "Internacional",
+        "uf": "RS",
+        "credores": "Juazeiro e Athletico-PR"
+      },
+      {
+        "id": "sao-paulo",
+        "nome": "São Paulo",
+        "uf": "SP",
+        "credores": "São José",
+        "quitou": "2026-10-20",
+        "quitou_fonte": "Gazeta Esportiva",
+        "quitou_url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-quita-divida-evita-transfer-ban/"
+      },
+      {
+        "id": "ceara",
+        "nome": "Ceará",
+        "uf": "CE",
+        "credores": "Santos"
+      },
+      {
+        "id": "fortaleza",
+        "nome": "Fortaleza",
+        "uf": "CE",
+        "credores": "Tombense"
+      },
+      {
+        "id": "nautico",
+        "nome": "Náutico",
+        "uf": "PE",
+        "credores": "quatro clubes"
+      },
+      {
+        "id": "ponte-preta",
+        "nome": "Ponte Preta",
+        "uf": "SP",
+        "credores": "Coritiba, Fluminense e RB Bragantino"
+      }
     ]
   }
 }

@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<script>try{var t=localStorage.getItem('tnv-tema');if(t)document.documentElement.dataset.tema=t}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Time no Vermelho</title>
 <meta name="claude:search" content="Site de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores (transfer ban) pela FIFA e pela Anresf, e quanto cada clube das Séries A e B deve. Abre com um placar eletrônico vermelho com os totais, tem a ficha de cada time para mandar no WhatsApp, um radar de manchetes de contratações e vendas dos clubes punidos, o ranking das dívidas em barras e o histórico de quem entrou e saiu da lista. Lembra um placar de estádio e um painel de dados de jornal esportivo.">
@@ -84,10 +85,11 @@ button:active,.btn:active{transform:scale(.98)}
     <svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="nivel"><path d="M0 35 Q8 30 16 35 T32 35 T48 35 T64 35 V64 H0Z"/></clipPath></defs><circle cx="32" cy="32" r="28" fill="#fff"/><path d="M32 18.5l10.3 7.5-3.9 12.1H25.6L21.7 26z" fill="#1d1415"/><path d="M32 4v8.5M55 18.5l-7.6 4.6M9 18.5l7.6 4.6M57.5 42l-8-2.5M6.5 42l8-2.5" stroke="#1d1415" stroke-width="3"/><circle cx="32" cy="32" r="28" fill="#c8102e" clip-path="url(#nivel)"/><circle cx="32" cy="32" r="28" fill="none" stroke="#1d1415" stroke-width="3.2"/></svg>
     <b>Time no <span>Vermelho</span></b>
   </a>
-  <nav class="nav" aria-label="Seções"><a href="#meu-time">Seu time</a><a href="#proibidos">Proibidos</a><a href="#mercado">Mercado</a><a href="#dividas">Dívidas</a><a href="#entenda">Entenda</a><a href="#clubes">Clubes</a></nav>
+  <nav class="nav" aria-label="Seções"><a href="#meu-time">Seu time</a><a href="#proibidos">Proibidos</a><a href="#mercado">Mercado</a><a href="#dividas">Dívidas</a><a href="#clubes">Times</a><a href="#entenda">Entenda</a></nav>
+  <button class="btn icone tema" id="tema" type="button" aria-label="Mudar o tema"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
   <button class="btn" id="atualizar" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg><span id="atualizar-t">Atualizar</span></button>
 </div>
-<nav class="abas" aria-label="Seções"><div class="abas-in" id="abas"><a href="#meu-time">Seu time</a><a href="#proibidos">Proibidos</a><a href="#mercado">Mercado</a><a href="#dividas">Dívidas</a><a href="#entenda">Entenda</a><a href="#clubes">Clubes</a></div></nav>
+<nav class="abas" aria-label="Seções"><div class="abas-in" id="abas"><a href="#meu-time">Seu time</a><a href="#proibidos">Proibidos</a><a href="#mercado">Mercado</a><a href="#dividas">Dívidas</a><a href="#clubes">Times</a><a href="#entenda">Entenda</a></div></nav>
 </header>
 
 <style>
@@ -266,6 +268,13 @@ button:active,.btn:active{transform:scale(.98)}
 <style>
 .dividas{background:var(--soft);border-block:1px solid var(--line)}
 .dividas .wrap{padding-block:clamp(28px,4vw,56px)}
+:root[data-tema="claro"]{color-scheme:light}
+:root[data-tema="escuro"]{color-scheme:dark}
+.tema .sol{display:none}
+:root[data-tema="escuro"] .tema .sol{display:block}
+:root[data-tema="escuro"] .tema .lua{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-tema="claro"]) .tema .sol{display:block}:root:not([data-tema="claro"]) .tema .lua{display:none}}
+@keyframes gira{to{transform:rotate(360deg)}}
 .seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;padding:3px;gap:2px}
 .seg button{min-height:44px;padding:0 14px;border:0;border-radius:999px;background:transparent;font-weight:700;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -313,6 +322,18 @@ button:active,.btn:active{transform:scale(.98)}
 .solo{padding-block:clamp(28px,4vw,56px)}
 .solo>section{max-width:820px}
 </style>
+<section class="clubes" id="clubes" aria-labelledby="t-clubes"><div class="wrap">
+  <h2 id="t-clubes">Todos os times</h2>
+  <p class="sec-p">A situação de cada clube das Séries A e B e dos outros que já apareceram nas listas. Toque no time para abrir a página dele, com punições, dívida, mercado e quanto tempo está sem transfer ban.</p>
+<!--clubes-->
+<div class="seg" id="seg-times" role="group" aria-label="Divisão"><button type="button" data-g="A" aria-pressed="true">Série A</button><button type="button" data-g="B" aria-pressed="false">Série B</button><button type="button" data-g="C" aria-pressed="false">Série C</button><button type="button" data-g="O" aria-pressed="false">Outras</button></div>
+<div class="grupo" data-g="A"><h3>Série A</h3><ul class="times-st"><li><a href="athletico-pr/"><span class="tn">Athletico-PR</span><span class="pill livre">Livre</span><span class="vl">R$ 374 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="atletico-mg/"><span class="tn">Atlético-MG</span><span class="pill mira">Na mira</span><span class="vl">R$ 2,21 bi</span><span class="tx">Prazo da Anresf para pagar venceu em 03/12/2026</span></a></li><li><a href="bahia/"><span class="tn">Bahia</span><span class="pill livre">Livre</span><span class="vl">R$ 357 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="botafogo/"><span class="tn">Botafogo</span><span class="pill livre">Livre</span><span class="vl">R$ 1,78 bi</span><span class="tx">Há <!--v-->4 meses<!--/v--> sem transfer ban</span></a></li><li><a href="chapecoense/"><span class="tn">Chapecoense</span><span class="pill livre">Livre</span><span class="vl">R$ 171 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="corinthians/"><span class="tn">Corinthians</span><span class="pill proibido">Proibido</span><span class="vl">R$ 2,08 bi</span><span class="tx">FIFA: 8 punições desde 21/05/2026</span></a></li><li><a href="coritiba/"><span class="tn">Coritiba</span><span class="pill livre">Livre</span><span class="vl">R$ 155 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="cruzeiro/"><span class="tn">Cruzeiro</span><span class="pill livre">Livre</span><span class="vl">R$ 1,28 bi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="flamengo/"><span class="tn">Flamengo</span><span class="pill livre">Livre</span><span class="vl">R$ 950 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="fluminense/"><span class="tn">Fluminense</span><span class="pill livre">Livre</span><span class="vl">R$ 1,04 bi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="gremio/"><span class="tn">Grêmio</span><span class="pill proibido">Proibido</span><span class="vl">R$ 811 mi</span><span class="tx">FIFA: 5 punições desde 09/10/2026</span></a></li><li><a href="internacional/"><span class="tn">Internacional</span><span class="pill proibido">Proibido</span><span class="vl">R$ 1,05 bi</span><span class="tx">FIFA: 4 punições desde 25/08/2026</span></a></li><li><a href="mirassol/"><span class="tn">Mirassol</span><span class="pill livre">Livre</span><span class="vl">R$ 7,4 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="palmeiras/"><span class="tn">Palmeiras</span><span class="pill livre">Livre</span><span class="vl">R$ 1,13 bi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="rb-bragantino/"><span class="tn">RB Bragantino</span><span class="pill livre">Livre</span><span class="vl">R$ 727 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="remo/"><span class="tn">Remo</span><span class="pill livre">Livre</span><span class="vl">R$ 37 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="santos/"><span class="tn">Santos</span><span class="pill proibido">Proibido</span><span class="vl">R$ 999 mi</span><span class="tx">FIFA: 5 punições desde 08/10/2026</span></a></li><li><a href="sao-paulo/"><span class="tn">São Paulo</span><span class="pill livre">Livre</span><span class="vl">R$ 917 mi</span><span class="tx">Há <!--v-->26 dias<!--/v--> sem transfer ban</span></a></li><li><a href="vasco/"><span class="tn">Vasco</span><span class="pill livre">Livre</span><span class="vl">R$ 963 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="vitoria/"><span class="tn">Vitória</span><span class="pill livre">Livre</span><span class="vl">R$ 288 mi</span><span class="tx">Sem transfer ban registrado</span></a></li></ul></div>
+<div class="grupo" data-g="B"><h3>Série B</h3><ul class="times-st"><li><a href="america-mg/"><span class="tn">América-MG</span><span class="pill livre">Livre</span><span class="vl">R$ 182 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="athletic-club/"><span class="tn">Athletic Club</span><span class="pill livre">Livre</span><span class="vl">R$ 72 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="atletico-go/"><span class="tn">Atlético-GO</span><span class="pill proibido">Proibido</span><span class="vl">R$ 42 mi</span><span class="tx">FIFA: 1 punição desde 26/10/2026</span></a></li><li><a href="avai/"><span class="tn">Avaí</span><span class="pill livre">Livre</span><span class="vl">R$ 266 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="botafogo-sp/"><span class="tn">Botafogo-SP</span><span class="pill livre">Livre</span><span class="vl">R$ 89 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="ceara/"><span class="tn">Ceará</span><span class="pill proibido">Proibido</span><span class="vl">R$ 217 mi</span><span class="tx">Anresf: bloqueado desde 27/11/2026</span></a></li><li><a href="crb/"><span class="tn">CRB</span><span class="pill livre">Livre</span><span class="vl">R$ 0,9 mi</span><span class="tx">Há <!--v-->4 meses<!--/v--> sem transfer ban</span></a></li><li><a href="criciuma/"><span class="tn">Criciúma</span><span class="pill livre">Livre</span><span class="vl">R$ 30 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="cuiaba/"><span class="tn">Cuiabá</span><span class="pill livre">Livre</span><span class="vl">R$ 40 mi</span><span class="tx">Há <!--v-->54 dias<!--/v--> sem transfer ban</span></a></li><li><a href="fortaleza/"><span class="tn">Fortaleza</span><span class="pill proibido">Proibido</span><span class="vl">R$ 276 mi</span><span class="tx">FIFA: 2 punições desde 08/10/2026</span></a></li><li><a href="goias/"><span class="tn">Goiás</span><span class="pill livre">Livre</span><span class="vl">R$ 114 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="juventude/"><span class="tn">Juventude</span><span class="pill livre">Livre</span><span class="vl">R$ 22 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="londrina/"><span class="tn">Londrina</span><span class="pill livre">Livre</span><span class="vl">R$ 44 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="nautico/"><span class="tn">Náutico</span><span class="pill proibido">Proibido</span><span class="vl">R$ 291 mi</span><span class="tx">Anresf: bloqueado desde 26/11/2026</span></a></li><li><a href="novorizontino/"><span class="tn">Novorizontino</span><span class="pill livre">Livre</span><span class="vl">R$ 167 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="operario-pr/"><span class="tn">Operário-PR</span><span class="pill livre">Livre</span><span class="vl">R$ 4,2 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="ponte-preta/"><span class="tn">Ponte Preta</span><span class="pill mira">Na mira</span><span class="vl">R$ 235 mi</span><span class="tx">Prazo da Anresf para pagar venceu em 03/12/2026</span></a></li><li><a href="sao-bernardo/"><span class="tn">São Bernardo</span><span class="pill livre">Livre</span><span class="vl">R$ 77 mi</span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="sport/"><span class="tn">Sport</span><span class="pill proibido">Proibido</span><span class="vl">R$ 324 mi</span><span class="tx">FIFA: 1 punição desde 01/12/2026</span></a></li><li><a href="vila-nova/"><span class="tn">Vila Nova</span><span class="pill livre">Livre</span><span class="vl">R$ 155 mi</span><span class="tx">Sem transfer ban registrado</span></a></li></ul></div>
+<div class="grupo" data-g="C"><h3>Série C</h3><ul class="times-st"><li><a href="amazonas/"><span class="tn">Amazonas</span><span class="pill proibido">Proibido</span><span></span><span class="tx">FIFA: 8 punições desde 02/10/2026</span></a></li><li><a href="figueirense/"><span class="tn">Figueirense</span><span class="pill proibido">Proibido</span><span></span><span class="tx">FIFA: 1 punição desde 01/06/2026</span></a></li><li><a href="guarani/"><span class="tn">Guarani</span><span class="pill livre">Livre</span><span></span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="ituano/"><span class="tn">Ituano</span><span class="pill livre">Livre</span><span></span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="paysandu/"><span class="tn">Paysandu</span><span class="pill livre">Livre</span><span></span><span class="tx">Sem transfer ban registrado</span></a></li></ul></div>
+<div class="grupo" data-g="O"><h3>Outras divisões</h3><ul class="times-st"><li><a href="colorado-pr/"><span class="tn">Colorado-PR</span><span class="pill proibido">Proibido</span><span></span><span class="tx">FIFA: 1 punição desde 22/01/2020</span></a></li><li><a href="flamengo-se/"><span class="tn">Flamengo-SE</span><span class="pill proibido">Proibido</span><span></span><span class="tx">FIFA: 1 punição desde 05/11/2026</span></a></li><li><a href="miramar-pb/"><span class="tn">Miramar-PB</span><span class="pill proibido">Proibido</span><span></span><span class="tx">FIFA: 1 punição desde 12/09/2025</span></a></li><li><a href="portuguesa/"><span class="tn">Portuguesa</span><span class="pill livre">Livre</span><span></span><span class="tx">Sem transfer ban registrado</span></a></li><li><a href="retro/"><span class="tn">Retrô</span><span class="pill proibido">Proibido</span><span></span><span class="tx">FIFA: 1 punição desde 16/10/2026</span></a></li></ul></div>
+<!--/clubes-->
+</div></section>
+
 <div class="wrap solo">
   <section id="entenda" aria-labelledby="t-ent">
     <h2 id="t-ent">Entenda o transfer ban</h2>
@@ -337,17 +358,24 @@ button:active,.btn:active{transform:scale(.98)}
 .times a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px}
 .times a:hover{border-color:var(--ink)}
 .times a.punido::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--red);flex:none}
+#seg-times{margin-bottom:14px;max-width:100%;overflow-x:auto}
+.grupo h3{font-size:22px;margin:22px 0 8px}
+.js-tabs .grupo h3{display:none}
+.times-st{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink);display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));column-gap:32px}
+.times-st li{border-bottom:1px solid var(--line)}
+.times-st a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:10px;row-gap:2px;align-items:center;padding:10px 2px;min-height:58px;text-decoration:none;color:inherit}
+.times-st .tn{font-weight:700;font-size:17px}
+.times-st .pill{justify-self:start}
+.times-st .vl{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.times-st .tx{grid-column:1/-1;font-size:14px;color:var(--mut)}
+.times-st a:hover .tn{text-decoration:underline}
+.pill{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.pill.proibido{background:var(--red-soft);color:var(--red-txt)}
+.pill.mira{background:var(--amber-soft);color:var(--amber)}
+.pill.livre{background:var(--ok-soft);color:var(--ok)}
+#atualizar[aria-busy="true"] svg{animation:gira 1s linear infinite}
+@media(max-width:460px){#atualizar{width:44px;padding:0}#atualizar-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 </style>
-<section class="clubes" id="clubes" aria-labelledby="t-clubes"><div class="wrap">
-  <h2 id="t-clubes">Página de cada clube</h2>
-  <p class="sec-p">Punições, dívida, mercado e janela de cada time numa página só, boa para mandar no grupo. Com bolinha vermelha, quem está proibido de registrar jogadores.</p>
-<!--clubes-->
-<div class="grupo"><h3>Série A</h3><ul class="times"><li><a href="athletico-pr/">Athletico-PR</a></li><li><a href="atletico-mg/">Atlético-MG</a></li><li><a href="bahia/">Bahia</a></li><li><a href="botafogo/">Botafogo</a></li><li><a href="chapecoense/">Chapecoense</a></li><li><a href="corinthians/" class="punido">Corinthians</a></li><li><a href="coritiba/">Coritiba</a></li><li><a href="cruzeiro/">Cruzeiro</a></li><li><a href="flamengo/">Flamengo</a></li><li><a href="fluminense/">Fluminense</a></li><li><a href="gremio/" class="punido">Grêmio</a></li><li><a href="internacional/" class="punido">Internacional</a></li><li><a href="mirassol/">Mirassol</a></li><li><a href="palmeiras/">Palmeiras</a></li><li><a href="rb-bragantino/">RB Bragantino</a></li><li><a href="remo/">Remo</a></li><li><a href="santos/" class="punido">Santos</a></li><li><a href="sao-paulo/">São Paulo</a></li><li><a href="vasco/">Vasco</a></li><li><a href="vitoria/">Vitória</a></li></ul></div>
-<div class="grupo"><h3>Série B</h3><ul class="times"><li><a href="america-mg/">América-MG</a></li><li><a href="athletic-club/">Athletic Club</a></li><li><a href="atletico-go/" class="punido">Atlético-GO</a></li><li><a href="avai/">Avaí</a></li><li><a href="botafogo-sp/">Botafogo-SP</a></li><li><a href="ceara/" class="punido">Ceará</a></li><li><a href="crb/">CRB</a></li><li><a href="criciuma/">Criciúma</a></li><li><a href="cuiaba/">Cuiabá</a></li><li><a href="fortaleza/" class="punido">Fortaleza</a></li><li><a href="goias/">Goiás</a></li><li><a href="juventude/">Juventude</a></li><li><a href="londrina/">Londrina</a></li><li><a href="nautico/" class="punido">Náutico</a></li><li><a href="novorizontino/">Novorizontino</a></li><li><a href="operario-pr/">Operário-PR</a></li><li><a href="ponte-preta/">Ponte Preta</a></li><li><a href="sao-bernardo/">São Bernardo</a></li><li><a href="sport/" class="punido">Sport</a></li><li><a href="vila-nova/">Vila Nova</a></li></ul></div>
-<div class="grupo"><h3>Série C</h3><ul class="times"><li><a href="amazonas/" class="punido">Amazonas</a></li><li><a href="figueirense/" class="punido">Figueirense</a></li><li><a href="guarani/">Guarani</a></li><li><a href="ituano/">Ituano</a></li><li><a href="paysandu/">Paysandu</a></li></ul></div>
-<div class="grupo"><h3>Outras divisões</h3><ul class="times"><li><a href="colorado-pr/" class="punido">Colorado-PR</a></li><li><a href="flamengo-se/" class="punido">Flamengo-SE</a></li><li><a href="miramar-pb/" class="punido">Miramar-PB</a></li><li><a href="portuguesa/">Portuguesa</a></li><li><a href="retro/" class="punido">Retrô</a></li></ul></div>
-<!--/clubes-->
-</div></section>
 
 <style>
 .rod{background:var(--panel);color:#f1dfe2}
@@ -411,8 +439,8 @@ async function carregar() {
   const [fifa, anresf, hist] = await Promise.all(['fifa', 'anresf', 'historico'].map((n) =>
     fetch(`data/${n}.json${q}`, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error(n); return r.json(); })));
   const opcional = (n) => fetch(`data/${n}.json${q}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  const [merc, transf] = await Promise.all([opcional('mercado'), opcional('transferencias')]);
-  D = { fifa, anresf, hist, merc: merc || { itens: [] }, transf };
+  const [merc, transf, passado] = await Promise.all([opcional('mercado'), opcional('transferencias'), opcional('passado')]);
+  D = { fifa, anresf, hist, merc: merc || { itens: [] }, transf, passado };
   indexar();
   montar();
 }
@@ -424,8 +452,21 @@ function indexar() {
   const ordem = [...D.anresf.dividas.clubes].sort((a, b) => b.valor - a.valor);
   for (const c of ordem) { const x = pega(c.id, c.nome, c.uf); x.divida = c; x.rank = 1 + ordem.filter((o) => o.valor > c.valor).length; }
   for (const p of D.anresf.punicoes) (pega(p.id, p.nome, p.uf).anresf ||= []).push(p);
-  for (const c of D.anresf.na_mira.clubes) pega(c.id, c.nome, c.uf).mira = c;
+  for (const c of D.anresf.na_mira.clubes) { const x = pega(c.id, c.nome, c.uf); if (c.quitou) x.miraPaga = c; else x.mira = c; }
+  for (const [id, l] of Object.entries((D.passado && D.passado.clubes) || {})) { const x = IDX.get(id); if (x) x.passado = [...l]; }
+  for (const e of D.hist.eventos || []) if (e.tipo === 'saiu') { const x = IDX.get(e.id); if (x) (x.passado ||= []).push({ fim: e.data }); }
 }
+
+// Há quanto tempo o clube está sem transfer ban (última punição que caiu, com data completa).
+const ultimoFim = (x) => (x.passado || []).map((p) => p.fim).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d || '')).sort().pop() || null;
+const diasDesde = (iso) => { const [y, m, d] = iso.split('-').map(Number); const t = new Date(); return Math.max(0, Math.round((Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) - Date.UTC(y, m - 1, d)) / 864e5)); };
+const duracao = (d) => {
+  if (d < 60) return `${d} ${pl(d, 'dia', 'dias')}`;
+  const m = Math.floor(d / 30.44);
+  if (m < 12) return `${m} meses`;
+  const a = Math.floor(m / 12), r = m % 12;
+  return `${a} ${pl(a, 'ano', 'anos')}${r ? ` e ${r} ${pl(r, 'mês', 'meses')}` : ''}`;
+};
 
 function contar(el, alvo, casas) {
   const fim = alvo.toFixed(casas).replace('.', ',');
@@ -470,9 +511,11 @@ function montar() {
 
   const nm = anresf.na_mira;
   const venc = dia(nm.notificados_em); venc.setDate(venc.getDate() + nm.prazo_dias);
-  $('#mira-n').textContent = nm.clubes.length;
+  const ativos = nm.clubes.filter((c) => !c.quitou), pagos = nm.clubes.filter((c) => c.quitou);
+  $('#mira-n').textContent = ativos.length;
   $('#mira-p').innerHTML = `${esc(nm.texto)} Notificados em ${fmtData(nm.notificados_em)}; o prazo venceu por volta de ${venc.toLocaleDateString('pt-BR')}. <a class="link" href="${esc(nm.fonte_url)}">Fonte: ${esc(nm.fonte)}</a>`;
-  $('#lista-mira').innerHTML = nm.clubes.map((c) => `<li><b><a href="${esc(c.id)}/">${esc(c.nome)}</a></b><p>Dívida com ${esc(c.credores)}${idsAn.has(c.id) ? '. Já está bloqueado pela Anresf' : ''}</p></li>`).join('');
+  $('#lista-mira').innerHTML = ativos.map((c) => `<li><b><a href="${esc(c.id)}/">${esc(c.nome)}</a></b><p>Dívida com ${esc(c.credores)}${idsAn.has(c.id) ? '. Já está bloqueado pela Anresf' : ''}</p></li>`).join('')
+    + pagos.map((c) => `<li><b><a href="${esc(c.id)}/">${esc(c.nome)}</a></b><p>Pagou a dívida com ${esc(c.credores)} em ${fmtData(c.quitou)} e saiu da mira${c.quitou_url ? `. <a class="link" href="${esc(c.quitou_url)}">${esc(c.quitou_fonte || 'Fonte')}</a>` : ''}</p></li>`).join('');
 
   dividas();
   radar();
@@ -582,11 +625,13 @@ function escolher(id) {
     const quitar = f.ate_quitar ? ` ${f.ate_quitar === f.punicoes ? (f.punicoes === 1 ? 'Ela só cai' : 'Todas só caem') : `${f.ate_quitar} só ${pl(f.ate_quitar, 'cai', 'caem')}`} quando a dívida for paga.` : '';
     linhas.push(['FIFA', `<p><b>${f.punicoes} ${pl(f.punicoes, 'punição', 'punições')} em vigor.</b> A mais antiga é de ${fmtData(f.desde)}, ${haDias(f.desde)}.${quitar}</p>${f.nota ? `<p class="miudo">${esc(f.nota)}</p>` : ''}`]);
   } else {
-    linhas.push(['FIFA', '<p>Fora da lista de punições.</p>']);
+    const fim = ultimoFim(x);
+    linhas.push(['FIFA', fim && !an ? `<p><b>Há ${duracao(diasDesde(fim))} sem transfer ban.</b> A última punição caiu em ${fmtData(fim)}.</p>` : '<p>Fora da lista de punições.</p>']);
   }
   if (an) linhas.push(['Anresf', an.map((p) => `<p><b>Bloqueado</b> desde ${fmtData(p.anunciado)}, por dívida com ${esc(p.credor)}.</p>`).join('')]);
   if (mi) linhas.push([an ? '' : 'Anresf', `<p>${an ? 'Também está na mira: recebeu' : '<b>Na mira:</b> recebeu'} prazo de ${D.anresf.na_mira.prazo_dias} dias em ${fmtData(D.anresf.na_mira.notificados_em)} para pagar dívida com ${esc(mi.credores)}.</p>`]);
-  if (!an && !mi && dv) linhas.push(['Anresf', '<p>Sem bloqueio nem prazo publicado.</p>']);
+  if (!an && !mi && x.miraPaga) linhas.push(['Anresf', `<p>Pagou em ${fmtData(x.miraPaga.quitou)} a dívida com ${esc(x.miraPaga.credores)} que a Anresf cobrava.</p>`]);
+  else if (!an && !mi && dv) linhas.push(['Anresf', '<p>Sem bloqueio nem prazo publicado.</p>']);
   if (dv) {
     const chips = [['Salários', dv.sal], ['Transferências', dv.tra], ['Impostos', dv.imp]].map(([k, v]) => `<span class="chip ${esc(v)}">${k}: ${ATR[v] || v}</span>`).join('') + (dv.rec || []).map((r) => `<span class="chip">${esc(REC[r] || r)}</span>`).join('');
     linhas.push(['Dívida', `<p><b>${fmtValor(dv.valor)}</b> no balanço de 2025, a ${x.rank}ª maior entre os 40 clubes das Séries A e B.</p><div class="chips">${chips}</div><p class="miudo">Contas declaradas à Anresf em 30/06/2026.</p>`]);
@@ -631,6 +676,20 @@ document.querySelectorAll('#div-time button').forEach((b) => b.addEventListener(
 }));
 document.querySelectorAll('.filtros button').forEach((b) => b.addEventListener('click', () => { tipoMerc = b.dataset.t; if (D) radar(); }));
 
+// Abas da lista "Todos os times" (sem JavaScript, aparecem todas as divisões).
+const segT = document.querySelectorAll('#seg-times button');
+if (segT.length) {
+  $('#clubes').classList.add('js-tabs');
+  const mostra = (g) => {
+    document.querySelectorAll('#clubes .grupo').forEach((el) => { el.hidden = el.dataset.g !== g; });
+    segT.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.g === g)));
+  };
+  segT.forEach((b) => b.addEventListener('click', () => mostra(b.dataset.g)));
+  mostra(segT[0].dataset.g);
+}
+
+(function(){var b=document.getElementById('tema');if(!b)return;var r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');function escuro(){return(r.dataset.tema||(m.matches?'escuro':'claro'))==='escuro'}function rot(){b.setAttribute('aria-label',escuro()?'Mudar para o modo claro':'Mudar para o modo escuro')}b.addEventListener('click',function(){var n=escuro()?'claro':'escuro';r.dataset.tema=n;try{localStorage.setItem('tnv-tema',n)}catch(e){}rot()});rot()})();
+
 const botao = $('#atualizar'), rotulo = $('#atualizar-t');
 botao.addEventListener('click', async () => {
   botao.setAttribute('aria-busy', 'true'); rotulo.textContent = 'Atualizando';
@@ -645,7 +704,7 @@ $('#cta').addEventListener('click', (e) => {
   setTimeout(() => $('#time').focus({ preventScroll: true }), reduz ? 0 : 450);
 });
 
-const SECOES = ['meu-time', 'proibidos', 'mercado', 'dividas', 'entenda', 'clubes'];
+const SECOES = ['meu-time', 'proibidos', 'mercado', 'dividas', 'clubes', 'entenda'];
 const marcar = (id) => {
   document.querySelectorAll('.nav a, .abas a').forEach((a) => { if (a.getAttribute('href') === `#${id}`) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
   const ativa = document.querySelector(`.abas a[href="#${id}"]`), barra = $('#abas');

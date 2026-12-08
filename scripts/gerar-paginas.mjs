@@ -17,6 +17,9 @@ const SERIE_C = new Set(['amazonas', 'figueirense', 'guarani', 'ituano', 'paysan
 const DIVISOES = [['A', 'Série A'], ['B', 'Série B'], ['C', 'Série C'], ['O', 'Outras divisões']];
 const ATR = { a: 'em atraso', p: 'em plano de pagamento', s: 'sem atraso' };
 const REC = { RJ: 'Recuperação judicial', PC: 'Plano de credores' };
+const BOTAO_TEMA = '<button class="btn icone tema" id="tema" type="button" aria-label="Mudar o tema"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>';
+const TEMA_INI = "try{var t=localStorage.getItem('tnv-tema');if(t)document.documentElement.dataset.tema=t}catch(e){}";
+const TEMA_JS = "(function(){var b=document.getElementById('tema');if(!b)return;var r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');function escuro(){return(r.dataset.tema||(m.matches?'escuro':'claro'))==='escuro'}function rot(){b.setAttribute('aria-label',escuro()?'Mudar para o modo claro':'Mudar para o modo escuro')}b.addEventListener('click',function(){var n=escuro()?'claro':'escuro';r.dataset.tema=n;try{localStorage.setItem('tnv-tema',n)}catch(e){}rot()});rot()})();";
 const ROT = { chegada: 'Contratação', saida: 'Saída', negociacao: 'Negociação', punicao: 'Transfer ban', resumo: 'Resumo do mercado' };
 
 const fifa = ler('data/fifa.json', null);
@@ -52,7 +55,33 @@ for (const c of fifa.clubes || []) { const x = pega(c.id, c.nome, c.uf); if (x) 
 const ordem = [...(anresf.dividas?.clubes || [])].sort((a, b) => b.valor - a.valor);
 for (const c of ordem) { const x = pega(c.id, c.nome, c.uf); if (x) { x.divida = c; x.rank = 1 + ordem.filter((o) => o.valor > c.valor).length; } }
 for (const p of anresf.punicoes || []) { const x = pega(p.id, p.nome, p.uf); if (x) (x.anresf ||= []).push(p); }
-for (const c of anresf.na_mira?.clubes || []) { const x = pega(c.id, c.nome, c.uf); if (x) x.mira = c; }
+for (const c of anresf.na_mira?.clubes || []) { const x = pega(c.id, c.nome, c.uf); if (x) { if (c.quitou) x.miraPaga = c; else x.mira = c; } }
+
+// Punições antigas da FIFA (data/passado.json, com fonte) e saídas da lista que o robô viu.
+const passado = ler('data/passado.json', { clubes: {} });
+for (const [id, lista] of Object.entries(passado.clubes || {})) { const x = IDX.get(id); if (x) x.passado = lista.map((p) => ({ ...p })); }
+for (const e of hist.eventos || []) if (e.tipo === 'saiu') { const x = IDX.get(e.id); if (x) (x.passado ||= []).push({ fim: e.data, motivo: 'saiu da lista da FIFA', fonte: 'robô do Time no Vermelho' }); }
+for (const x of IDX.values()) if (x.passado) x.passado.sort((a, b) => String(b.fim || b.inicio || b.ano).localeCompare(String(a.fim || a.inicio || a.ano)));
+const diaUTC = (iso) => { const [y, m, d] = String(iso).slice(0, 10).split('-').map(Number); return Date.UTC(y, m - 1, d); };
+const diasDesde = (iso) => Math.max(0, Math.round((diaUTC(hoje) - diaUTC(iso)) / 86400000));
+const ultimoFim = (x) => (x.passado || []).map((p) => p.fim).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d || '')).sort().pop() || null;
+const duracao = (d) => {
+  if (d < 60) return `${d} ${pl(d, 'dia', 'dias')}`;
+  const m = Math.floor(d / 30.44);
+  if (m < 12) return `${m} meses`;
+  const a = Math.floor(m / 12), r = m % 12;
+  return `${a} ${pl(a, 'ano', 'anos')}${r ? ` e ${r} ${pl(r, 'mês', 'meses')}` : ''}`;
+};
+// Lista das punições anteriores, com fonte.
+const punicoesAntigas = (x) => {
+  const l = x.passado || [];
+  if (!l.length) return '';
+  const quando = (p) => (p.inicio && p.fim && p.inicio !== p.fim ? `De ${fmtData(p.inicio)} a ${fmtData(p.fim)}`
+    : p.fim ? `Caiu em ${fmtData(p.fim)}` : p.inicio ? `Começou em ${fmtData(p.inicio)}` : `Em ${p.ano}`);
+  const fonte = (p) => (p.link ? ` <a href="${esc(p.link)}" rel="nofollow noopener" target="_blank">${esc(p.fonte)}</a>` : p.fonte ? ` (${esc(p.fonte)})` : '');
+  return `<p class="sub-h">Punições anteriores que o site registrou</p>
+    <ul class="ant">${l.map((p) => `<li>${quando(p)}${p.motivo ? `: ${esc(p.motivo)}` : ''}.${fonte(p)}</li>`).join('')}</ul>`;
+};
 
 const divisao = (x) => (x.divida && x.divida.serie) || (SERIE_C.has(x.id) ? 'C' : 'O');
 const proibido = (x) => !!(x.fifa || (x.anresf && x.anresf.length));
@@ -137,12 +166,16 @@ function pagina(x) {
     resposta = `<b class="mira">Não, mas está na mira</b> ${N} não tem punição em vigor, mas recebeu da Anresf, em ${fmtData(anresf.na_mira.notificados_em)}, prazo de ${anresf.na_mira.prazo_dias} dias, até ${fmtData(somaDias(anresf.na_mira.notificados_em, anresf.na_mira.prazo_dias))}, para pagar dívida com ${esc(mi.credores)}.`;
     descricao = `${nome} não tem transfer ban em vigor, mas está na mira da Anresf por dívida com ${mi.credores}. Veja dívida, prazo e mercado.`;
   } else {
-    resposta = `<b class="nao">Não</b> ${N} não aparece na lista de punições da FIFA e não tem bloqueio da Anresf.`;
+    const fimR = ultimoFim(x);
+    resposta = `<b class="nao">Não</b> ${N} não aparece na lista de punições da FIFA e não tem bloqueio da Anresf.${fimR ? ` Está há <!--v-->${duracao(diasDesde(fimR))}<!--/v--> sem transfer ban.` : ''}`;
     descricao = `${nome} não tem transfer ban da FIFA nem da Anresf. Veja a situação${dv ? ' e a dívida' : ''} do clube, atualizada todo dia.`;
   }
 
   // Placar de LED.
-  const ledFifa = `<div class="cel"><div class="led${n ? '' : ' apagado'}">${n}</div><p>${pl(n, 'punição', 'punições')} da FIFA em vigor</p></div>`;
+  const semDias = !f && !an.length && ultimoFim(x) ? diasDesde(ultimoFim(x)) : null;
+  const ledFifa = semDias !== null
+    ? `<div class="cel"><div class="led verde"><!--v-->${semDias}<!--/v--></div><p>${pl(semDias, 'dia', 'dias')} sem transfer ban da FIFA</p></div>`
+    : `<div class="cel"><div class="led${n ? '' : ' apagado'}">${n}</div><p>${pl(n, 'punição', 'punições')} da FIFA em vigor</p></div>`;
   const ledAn = `<div class="cel"><div class="led${an.length ? '' : ' apagado'}">${an.length}</div><p>${pl(an.length, 'bloqueio', 'bloqueios')} da Anresf, a agência da CBF${!an.length && mi ? ' · na mira' : ''}</p></div>`;
   let ledDv;
   if (dv) {
@@ -161,9 +194,17 @@ function pagina(x) {
     blocoFifa = `<p>${N} aparece com <b>${n} ${pl(n, 'punição', 'punições')}</b> na lista oficial da FIFA de clubes proibidos de registrar jogadores. A mais antiga começou em ${fmtData(f.desde)}.</p>
     <ul class="pun">${itensF.slice(0, 3).join('')}</ul>
     ${restoF.length ? `<details class="mais"><summary>${restoF.length === 1 ? 'Ver a outra punição' : `Ver as outras ${restoF.length} punições`}</summary><ul class="pun">${restoF.join('')}</ul></details>` : ''}
+    ${punicoesAntigas(x)}
     <p class="miudo">A FIFA não divulga quem está cobrando. Cada cobrança vira uma punição separada, e o clube só volta a registrar quando resolver todas. <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">Lista oficial da FIFA</a></p>`;
   } else {
+    const fimF = ultimoFim(x), conhecido = (x.passado || [])[0];
+    const frase = fimF && !an.length ? `<p><b>Está há <!--v-->${duracao(diasDesde(fimF))}<!--/v--> sem transfer ban da FIFA.</b> A última punição caiu em ${fmtData(fimF)}.</p>`
+      : fimF ? `<p>A última punição da FIFA caiu em ${fmtData(fimF)}.</p>`
+      : conhecido ? `<p>O último transfer ban da FIFA que o site conhece é de ${conhecido.ano || fmtData(conhecido.inicio).slice(3)}.</p>`
+      : '<p>O site não tem registro de transfer ban da FIFA contra este clube.</p>';
     blocoFifa = `<p>${N} não aparece na lista oficial da FIFA de clubes proibidos de registrar jogadores.</p>
+    ${frase}
+    ${punicoesAntigas(x)}
     <p class="miudo">O robô do site confere a lista a cada 6 horas. <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">Lista oficial da FIFA</a></p>`;
   }
 
@@ -175,6 +216,10 @@ function pagina(x) {
   if (mi) {
     const nm = anresf.na_mira;
     pAn.push(`<p>${an.length ? 'Também recebeu' : 'Recebeu'} da Anresf, em ${fmtData(nm.notificados_em)}, advertência pública e prazo de ${nm.prazo_dias} dias, até ${fmtData(somaDias(nm.notificados_em, nm.prazo_dias))}, para pagar dívida com ${esc(mi.credores)}, sob risco de transfer ban.</p>${nm.fonte_url ? `<p class="miudo">Fonte: <a href="${esc(nm.fonte_url)}" rel="nofollow noopener" target="_blank">${esc(nm.fonte || 'notícia')}</a></p>` : ''}`);
+  }
+  if (x.miraPaga) {
+    const pg = x.miraPaga;
+    pAn.push(`<p>Recebeu da Anresf, em ${fmtData(anresf.na_mira.notificados_em)}, prazo para pagar dívida com ${esc(pg.credores)} e pagou em ${fmtData(pg.quitou)}.</p>${pg.quitou_url ? `<p class="miudo">Fonte: <a href="${esc(pg.quitou_url)}" rel="nofollow noopener" target="_blank">${esc(pg.quitou_fonte || 'notícia')}</a></p>` : ''}`);
   }
   if (!pAn.length) pAn.push('<p>Sem bloqueio nem prazo publicado pela Anresf, a agência de fair play financeiro da CBF.</p>');
 
@@ -238,6 +283,10 @@ function pagina(x) {
     faq.push(['Quando acaba a punição?', quando.join(' ')]);
   } else {
     faq.push([`${nome} pode contratar?`, `Sim. Sem punição em vigor, ${nome} registra reforços normalmente na janela de transferências.${mi ? ' Se não pagar a dívida cobrada pela Anresf, pode ser bloqueado.' : ''}`]);
+    const fimQ = ultimoFim(x), ult = (x.passado || [])[0];
+    if (fimQ) faq.push([`Há quanto tempo ${nome} está sem transfer ban?`, `Desde ${fmtData(fimQ)}, quando a FIFA tirou a última punição${ult && ult.fim === fimQ && ult.motivo && ult.fonte !== 'robô do Time no Vermelho' ? ` (${ult.motivo})` : ''}. O site confere a lista da FIFA a cada 6 horas.`]);
+    else if (ult) faq.push([`${nome} já teve transfer ban?`, `Sim. O último transfer ban da FIFA que o site conhece é de ${ult.ano || fmtData(ult.inicio).slice(3)}${ult.motivo ? `, por ${ult.motivo}` : ''}. Hoje ${nome} não aparece na lista.`]);
+    else faq.push([`${nome} já teve transfer ban?`, `O site não tem registro de transfer ban da FIFA contra ${nome}. O robô confere a lista oficial a cada 6 horas e anota qualquer punição nova.`]);
   }
   faq.push(['O que é transfer ban?', 'É a punição que impede o clube de registrar jogadores novos. A FIFA aplica quando o clube deixa de pagar outro clube ou um jogador em negócio com o exterior. No Brasil, a Anresf, agência de fair play financeiro da CBF, também pode bloquear o registro.']);
   const blocoFaq = `<section class="bloco faq" id="perguntas" aria-labelledby="t-perguntas"><h2 id="t-perguntas">Perguntas</h2>
@@ -289,13 +338,15 @@ function pagina(x) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600;700&family=Doto:wght@900&display=swap">
 <link rel="stylesheet" href="../clube.css">
+<script>${TEMA_INI}</script>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="../" aria-label="Time no Vermelho, início">${MARCA}<b>Time no <span>Vermelho</span></b></a>
-  <a class="btn" href="#clubes">Clubes</a>
+  <a class="btn so-largo" href="#clubes">Clubes</a>
+  ${BOTAO_TEMA}
   <button class="btn icone" type="button" aria-label="Atualizar a página" onclick="location.reload()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
 </div></header>
 <section class="hero" aria-labelledby="manchete"><div class="wrap">
@@ -343,6 +394,7 @@ function pagina(x) {
   b.addEventListener('click', function () { if (navigator.share) navigator.share({ title: document.title, text: t }).catch(function (e) { if (e && e.name !== 'AbortError') copiar(); }); else copiar(); });
 })();
 </script>
+<script>${TEMA_JS}</script>
 </body>
 </html>
 `;
@@ -384,11 +436,13 @@ ${canonico ? `<link rel="canonical" href="${canonico}">` : '<meta name="robots" 
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600;700&family=Doto:wght@900&display=swap">
 <link rel="stylesheet" href="${base}clube.css">
+<script>${TEMA_INI}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="${base}" aria-label="Time no Vermelho, início">${MARCA}<b>Time no <span>Vermelho</span></b></a>
-  <a class="btn" href="${base}#clubes">Clubes</a>
+  <a class="btn so-largo" href="${base}#clubes">Times</a>
+  ${BOTAO_TEMA}
   <button class="btn icone" type="button" aria-label="Atualizar a página" onclick="location.reload()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
 </div></header>
 ${corpo}
@@ -396,6 +450,7 @@ ${corpo}
   <div><p><b>Time no Vermelho</b></p><p>Site independente de torcedor, sem ligação com FIFA, CBF, Anresf ou clubes.</p></div>
   <div><p><a href="${base}">Página inicial</a> · <a href="${base}sobre/">Sobre o site e privacidade</a></p></div>
 </div></footer>
+<script>${TEMA_JS}</script>
 </body>
 </html>
 `;
@@ -443,8 +498,28 @@ gravar('sobre/index.html', casca('Sobre o Time no Vermelho: fontes, atualizaçã
 
 // Lista de clubes na página inicial, entre <!--clubes--> e <!--/clubes-->.
 const inicial = lerTexto('index.html');
+// Situação de cada clube para a lista "Todos os times" da página inicial.
+function situacao(x) {
+  if (proibido(x)) {
+    const f = x.fifa, an = x.anresf || [];
+    return ['proibido', 'Proibido', f ? `FIFA: ${f.punicoes} ${pl(f.punicoes, 'punição', 'punições')} desde ${fmtData(f.desde)}` : `Anresf: bloqueado desde ${fmtData(an[0].anunciado)}`];
+  }
+  if (x.mira) return ['mira', 'Na mira', `Prazo da Anresf para pagar venceu em ${fmtData(somaDias(anresf.na_mira.notificados_em, anresf.na_mira.prazo_dias))}`];
+  const fim = ultimoFim(x);
+  if (fim) return ['livre', 'Livre', `Há <!--v-->${duracao(diasDesde(fim))}<!--/v--> sem transfer ban`];
+  return ['livre', 'Livre', 'Sem transfer ban registrado'];
+}
+function tabelaTimes() {
+  const usadas = DIVISOES.filter(([d]) => todos.some((x) => divisao(x) === d));
+  const botoes = usadas.map(([d, rot], i) => `<button type="button" data-g="${d}" aria-pressed="${i === 0}">${rot === 'Outras divisões' ? 'Outras' : rot}</button>`).join('');
+  const grupos = usadas.map(([d, rot]) => `<div class="grupo" data-g="${d}"><h3>${rot}</h3><ul class="times-st">${todos.filter((x) => divisao(x) === d).map((x) => {
+    const [c, r, tx] = situacao(x);
+    return `<li><a href="${x.id}/"><span class="tn">${esc(x.nome)}</span><span class="pill ${c}">${r}</span>${x.divida ? `<span class="vl">${fmtValor(x.divida.valor)}</span>` : '<span></span>'}<span class="tx">${tx}</span></a></li>`;
+  }).join('')}</ul></div>`).join('\n');
+  return `<div class="seg" id="seg-times" role="group" aria-label="Divisão">${botoes}</div>\n${grupos}`;
+}
 if (inicial && inicial.includes('<!--clubes-->') && inicial.includes('<!--/clubes-->')) {
-  const nova = inicial.replace(/<!--clubes-->[\s\S]*?<!--\/clubes-->/, `<!--clubes-->\n${listaClubes('', null)}\n<!--/clubes-->`);
+  const nova = inicial.replace(/<!--clubes-->[\s\S]*?<!--\/clubes-->/, `<!--clubes-->\n${tabelaTimes()}\n<!--/clubes-->`);
   if (gravar('index.html', nova)) console.log('Página inicial: lista de clubes atualizada.');
 }
 
