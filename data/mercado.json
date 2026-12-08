@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-08T01:56:01-03:00",
+  "atualizado_em": "2026-12-08T02:11:31-03:00",
   "clubes": [
     "amazonas",
     "corinthians",
@@ -17,7 +17,8 @@
     "miramar-pb",
     "colorado-pr",
     "nautico",
-    "ceara"
+    "ceara",
+    "ponte-preta"
   ],
   "itens": [
     {
@@ -381,6 +382,66 @@
       "outros": 0
     },
     {
+      "id": "ponte-preta",
+      "nome": "Ponte Preta",
+      "data": "2026-12-07",
+      "titulo": "Juiz suspende execuções e transfer ban da Ponte Preta; dívida é de R$ 174,9 milhões",
+      "fonte": "Migalhas",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTHJpOVBfU01xcmdNOC01LXR6eHJrUG9PaTg1Rl9WU2VmWnBFN2paT1BSdlFEbkgxLTlQZWtHS3FhVVNBREx0cWFYWW9ZRjVlSlFNYnZWY3hsTFBJR2NwZl91WFZsT3ZJWlBHTlJCYXNHU0RsMGxrRmEzajB1OGx2c0IxNWJMcy13RDVsT0dUSVQzdV9ZeW80MXdqcGJFbnJLTU9IdXZZSUx2VlhCZWxR",
+      "tipo": "punicao",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "ponte-preta",
+      "nome": "Ponte Preta",
+      "data": "2026-12-07",
+      "titulo": "Ponte Preta encaminha contratações de Reginaldo e Vitor Feijão para 2027",
+      "fonte": "Band",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNC1OYXZkSU9PdENjOXFNSENLVV9MMjkwYzlueXMzUzZRLTc3NEFjZHlHZWpVTEI2cVhNYVlSR0JQM2ZNZUtRSHZvN3VfalhKdUV4OEx4SEVzQ2UteWM0NWhxMXRLUHBRTWtDTzNFRExHemsxNS1qODJyWVpUR1g3MllQVW50VXRXLVM4QzhYWVRoQ0xxOUJZUFRxeVRqNXBSWHVvVFRSY1Q",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "ponte-preta",
+      "nome": "Ponte Preta",
+      "data": "2026-12-07",
+      "titulo": "CBF quer cortar custeio aos clubes da Série B, após liminar da Justiça que livrou Ponte Preta de punições",
+      "fonte": "Máquina do Esporte",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYXMyRXpZcTlrRUJDaVhrdkRKZTZtckFGVlg4ZmhvU2toeWtoY2xYRm14TlktT1JkbG9wVUFPUWZpUEt4TnNsalFoUG9oU09GTVdXbGtCV21VWnF4d1ljSDJGY01iNWV0cEVFX3VYRmVmWF9XYUNZbmgyaVdVZzQzdVN5aDFuelZTSFdvTDIzazJjUlliLXhrS3BvTjVFeGYwam5vaUFtNnk2SG4zdzFWcVViZ294RnU2QmxzWkdDODBCcXB4RzMzb0ppU2NlNW5pREdWd1Axa2w4Z1Q5UkE",
+      "tipo": "negociacao",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "ponte-preta",
+      "nome": "Ponte Preta",
+      "data": "2026-12-07",
+      "titulo": "Ponte Preta anuncia pacotão com seis reforços para a temporada de 2027",
+      "fonte": "Futebol Interior",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcklQNzVZMlpUMmJTakdDRUdKLUFzQkRPVTRteE9PMVdQeDF2YURQcjBqN2RiNjZSRHZQMzhsbkZnWGZhbEFLeVRmMDhYaGpQRGU3RHBIN3ZkcXdLdTBSakJWN1JOeDlYa2pGNVRPNmNRMzI2WnhLNHd6WTJTX29HZm9lNFRPWk9CN2I0QUJWekloc1BBWlhmSk9yaWR6ZE5HRkdSdGpuNEsxdw",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "ponte-preta",
+      "nome": "Ponte Preta",
+      "data": "2026-12-07",
+      "titulo": "Ponte Preta busca experiência e acerta volta de Reginaldo",
+      "fonte": "Futebol Interior",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ra3pkcFEtcy1MYkkzMzhiMjRaSVpINFZMX0lTMXhaV0dxRlVDV0U1NlZxc3RyVTl0RXZSR05nUDE2a3lUZ25TRlpRVGJ4c0lvSkZoZHcwZGJmejFWRlpCbmVXeXFJMlJlQjFUTUh0UFBXRGdYVlM4Vlh3",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
       "id": "santos",
       "nome": "Santos",
       "data": "2026-12-07",
@@ -547,6 +608,18 @@
       "sujeito": true,
       "comissao": false,
       "outros": 0
+    },
+    {
+      "id": "ponte-preta",
+      "nome": "Ponte Preta",
+      "data": "2026-12-05",
+      "titulo": "Justiça suspende transfer ban e dá prazo para Ponte Preta pedir recuperação judicial",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZFR5QjVIcDBQU1J0VjF1TWpiME9UTmEybUNXcno0djhlNVMwOWVVWl9NMFNTdDdaSDZ0WG94aG96bkFFNFppcnIyTDU2WkRFR1hubVpaZXo1YllYNXZYYjZSY1ZZSk42SktnUEhnVEpmRm9nOENQNUFrU0F5UGw3eXljcVZtazN6Sm1XaUNTQ291VC1jbFlkYjRkQlBrM19MR1lUQ29Pb0o1eEJvOEtRUWFKWmNMaVRlM1g2d1NfRXNGdElVb1hYcjY0STExSnFkMVB2T1QwaTdJT0VPWE5FRkFGYk1pNWVsVHVwMkotUXJtZEVkejBmRDZCTnUwQjdIODU3Y0I5bUrSAZcCQVVfeXFMT0h0My1pbzgxV3NLVTc1VmxENEdlc0VKYm43X08xaFFZaUc2dUhHSHQzOHBvX0tzUnRhSjhsaUQwVFNkbHpkTnZWN05TdVFXQ2xRSU01ODhhdHMxS2tBZ3ZlRlFOTTZ3Ni1RMkc3RGtiMzdMcnJtekRzTlZCcUJDZl9yemRuMmQ1SkswSUdLbHhLeUhPZmFnN1g5NDRwcjNsWlppQ2x1anpwT1Z6UEJrNDR0NENTb3UwVXJPZFFZb0dsdzhRUHJPcXY1dWZFX0JoLW9fX2ViV0ZLbUVSNWNIZWZITktYY1RPYzRhNTNzRWFKMFU4UXZKclk1NlVaZTA1cGh1OXJaaXA2akgxS0lXUWR4RFhFekpn",
+      "tipo": "punicao",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 2
     },
     {
       "id": "sport",
