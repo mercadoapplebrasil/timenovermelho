@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-08T01:18:09-03:00",
+  "atualizado_em": "2026-12-08T01:56:01-03:00",
   "clubes": [
     "amazonas",
     "corinthians",
@@ -30,7 +30,7 @@
       "tipo": "punicao",
       "sujeito": true,
       "comissao": false,
-      "outros": 0
+      "outros": 1
     },
     {
       "id": "corinthians",
@@ -40,6 +40,18 @@
       "fonte": "ge",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNnVzVnFyR25qN21HZTYyNERMTFRQbThEMzdMeEl2RU5RUUhHcVRneFd1VFppS1VnVndHVWI2V294V1FDYmQwWU5WSWdmLWhBaUwtWC00Qk1LV2p0NEFPOXhWNE82YjVJVmloWnJ3Vl9sdFoyRjMxYVhYR1dISFFzSDZoTUQ0Z3F6TTlLcG9oRG9USmJ1VERJbUVXM19xSW5xSjFYMkx3M2JjaUJBLUFnMU1UNUo5TkhnT1lSaldaNzBSQ2ttUmNBcHlFVDdaV1dQV0s5clpjeHZFYzdV0gHrAUFVX3lxTE9FN1JiNVJucU82cW5oVVk0VXZmRmgxcGpuMGJBREFfRzBveEVMalVPNEs5NWdqRGYwRzlRM3lESUF0NkJOVEt6S2hIYjlSanpkRFFkTkttWWgtMnlZbG13ck5aSnBTREJHOGloVTZaZF9fVk4wYXJvQzF5ekFjaEtiYTFGR1BUOGJGMEttbW1KdVRGSFZ3c0JmQ0h1SmJlZVJZSW5vTmkxbHVuMGJUcHA3eWxCUGREckdVLTRsaFdMcFZMeTFUWlg3bmtRTHNtZGRjSzk3bjBaQkY0UTN5TnZ4UEplZElVeDRqX0k",
       "tipo": "punicao",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 1
+    },
+    {
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "data": "2026-12-08",
+      "titulo": "Pentacampeão mundial com a Seleção deixa a Globo e acerta com o Corinthians",
+      "fonte": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWdWWG5DdjdxTnM3SFkyZDBqSXV4S3N3dGdGdjNfZDJWM2ZRVjJ4NlhmTHVSQjJLa3BhNGJWQTVXR0FYTkJkM0JRRzBrSW5IbHRkT1lZSzBVZ0w3dHoyMlVOeWRjVGZHOUE3TEtlYkhYbENSemVaNU9xNjc3WDB3d0IxTXZsREhzREx2Y1N3Y0JLRVNkZ1pDekFaZkc3T0l1Z2swUUZoN1NjSGR6clRqOFpYa0o5ZG9yX0thMU94a3psWG5fVG80NmpsYVQ3TFF0aTVwV1VyanVtRnNfUWdTWEhlTHVTc3BadWpvSXVkanVxYzVsZnl5NW1qQjQ3YlQ4OTdaY0dB",
+      "tipo": "saida",
       "sujeito": false,
       "comissao": false,
       "outros": 0
@@ -66,7 +78,7 @@
       "tipo": "saida",
       "sujeito": true,
       "comissao": false,
-      "outros": 0
+      "outros": 1
     },
     {
       "id": "atletico-go",
@@ -141,6 +153,18 @@
       "outros": 1
     },
     {
+      "id": "ceara",
+      "nome": "Ceará",
+      "data": "2026-12-07",
+      "titulo": "Atlético-PI contrata atacante com passagem por Bahia, Fortaleza e Ceará para 2027",
+      "fonte": "Portal Lupa1",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ3FFQi1RYldHZXJjenBrMk5pakFiZ3dPSkpNd2xSVk9EUXVCbWNYNHFiSkhyU0pmejdrT1BsYmk4NUhsR0JUR2lzUnFKWkIweWYxd1NPaUhrUy0xRUx5WWNITTVjVkVDSWRUTHZwS3VLNjF4aGpJdER0NVEyZnpuWlhfOGg2N0RiYlJPNko2WFBvLVZ4Vk5LYmNTYmhHUng5SGt4LTNuTTd1Mi0xZ2xyX0h0R1R2d0ktckNPV09VZGtEMjlRS3fSAc4BQVVfeXFMTW1xUUJ0QlFOYmVBTVZvUWpWNkRORXFLZUgtekhfMW9SS0ROUmJXNlBQWDNNQXRoaHhWZnF0Zk1MQ2pWNVNWazZFX1B3bWZFUUtGMlBYR3c0TjBmTXhyZVphTkVYRmg2Y0FYd2hIZGlPSF9ZaDFrbDZueTFOeFBFY3lsa0RMcUoyZ2NyMlRHYWdXYzlfcy1ncXR2TVRCTFhRMTFySXJYYUwyRktESjZsN2oyQjRxMWhPNDhiSlk3d25BRzNyTzdYOXNUOVN2anc",
+      "tipo": "saida",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
+    },
+    {
       "id": "corinthians",
       "nome": "Corinthians",
       "data": "2026-12-07",
@@ -189,18 +213,6 @@
       "outros": 0
     },
     {
-      "id": "corinthians",
-      "nome": "Corinthians",
-      "data": "2026-12-07",
-      "titulo": "Pentacampeão mundial com a Seleção deixa a Globo e acerta com o Corinthians",
-      "fonte": "GZH",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWdWWG5DdjdxTnM3SFkyZDBqSXV4S3N3dGdGdjNfZDJWM2ZRVjJ4NlhmTHVSQjJLa3BhNGJWQTVXR0FYTkJkM0JRRzBrSW5IbHRkT1lZSzBVZ0w3dHoyMlVOeWRjVGZHOUE3TEtlYkhYbENSemVaNU9xNjc3WDB3d0IxTXZsREhzREx2Y1N3Y0JLRVNkZ1pDekFaZkc3T0l1Z2swUUZoN1NjSGR6clRqOFpYa0o5ZG9yX0thMU94a3psWG5fVG80NmpsYVQ3TFF0aTVwV1VyanVtRnNfUWdTWEhlTHVTc3BadWpvSXVkanVxYzVsZnl5NW1qQjQ3YlQ4OTdaY0dB",
-      "tipo": "saida",
-      "sujeito": false,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "fortaleza",
       "nome": "Fortaleza",
       "data": "2026-12-07",
@@ -209,6 +221,18 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaHFncTFQcXlJZlZ5NFBRY1NwdlBaQ05TbGN0YlNkMzlyYjVVY3NXWVA5QnZOejAzeWxrekZZVUFRamh0ZHY1cXVtSl9Vd3k5bFpYOXBnbE8xM2lQS1Q3aU1heVpPVlVzdFpxNG9ubHZhVnU3Vmx0bVZ5SGFEQUhudFg3YkszNmZ0Z0ZsRlBDTFVhcjVzbzZYZkxOMkJWQzJ1M2gxb1FOLWxxU2hqckF5cVJQY294SnNQZmhQNkFBQ3o4MEEzX3RJU1ZObEctd0YwSmZfSHVR",
       "tipo": "negociacao",
       "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-07",
+      "titulo": "Atlético-PI contrata atacante com passagem por Bahia, Fortaleza e Ceará para 2027",
+      "fonte": "Portal Lupa1",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ3FFQi1RYldHZXJjenBrMk5pakFiZ3dPSkpNd2xSVk9EUXVCbWNYNHFiSkhyU0pmejdrT1BsYmk4NUhsR0JUR2lzUnFKWkIweWYxd1NPaUhrUy0xRUx5WWNITTVjVkVDSWRUTHZwS3VLNjF4aGpJdER0NVEyZnpuWlhfOGg2N0RiYlJPNko2WFBvLVZ4Vk5LYmNTYmhHUng5SGt4LTNuTTd1Mi0xZ2xyX0h0R1R2d0ktckNPV09VZGtEMjlRS3fSAc4BQVVfeXFMTW1xUUJ0QlFOYmVBTVZvUWpWNkRORXFLZUgtekhfMW9SS0ROUmJXNlBQWDNNQXRoaHhWZnF0Zk1MQ2pWNVNWazZFX1B3bWZFUUtGMlBYR3c0TjBmTXhyZVphTkVYRmg2Y0FYd2hIZGlPSF9ZaDFrbDZueTFOeFBFY3lsa0RMcUoyZ2NyMlRHYWdXYzlfcy1ncXR2TVRCTFhRMTFySXJYYUwyRktESjZsN2oyQjRxMWhPNDhiSlk3d25BRzNyTzdYOXNUOVN2anc",
+      "tipo": "saida",
+      "sujeito": false,
       "comissao": false,
       "outros": 0
     },
@@ -267,6 +291,18 @@
       "titulo": "Francis Amuzu aguarda proposta do Grêmio para ficar em 2027",
       "fonte": "Terra",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQnBGRVhMcHJ3dGZoRjB6dzBUYm5HVzZVNHRKd1NWc1VqcVdxTkhXXzZ2UFd0SmhyZHRlZzFZdG40blh4MWZsek50UTJDcnRQY28yZ25fMmFaYk80bkx2TWIydFBxZFBYVVM0RG1UT3RzU2JqaFNlak9Xdy04R19Wa21weG5ZSzJ2Tk9tQzBqMUpoUDd1WC1QeTduVTFkUk5GMmFnQm9ad1JlNW5DTlZnZlVIdGNDdXJUMUoyNzZJV2tqU3JUd3Jlb3B1M0J6Y1ZrbUlBVVpLR2tEaUxqcWUw",
+      "tipo": "negociacao",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "internacional",
+      "nome": "Internacional",
+      "data": "2026-12-07",
+      "titulo": "Barcellos pode negociar jogadores antes de deixar o Internacional",
+      "fonte": "Terra",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQV0IxV3I1Ri1uNnU2R0NwUWlQQ3N5Uk1rdmZPVW9vckZ0bXYyMHR2MzJNNjVERkQ0VGlWQzd2Ry11WGROWkhYbHBwX2dGZ1ZRR0t5OXowSVpiZnlDbDNhd1F0VUs0TjFQWGQwSzE0NVdHdGJ5Mk5ZdHROUzllWVNwVjFwR2pPd012SGNXdVNUa1hwMEpfbXZhVzZOZVBDNU5VNVFCRXhCT0Y5WjhNeGsxZ3J0NTZOT0hqa0JmdW9VMWNIcy1kZlNZczJMYW50MjVRbHU3Qjk3R3R5dE8wQnJFcWhhU3dUM2hQVFZiNFBhNEM",
       "tipo": "negociacao",
       "sujeito": false,
       "comissao": false,
@@ -513,18 +549,6 @@
       "outros": 0
     },
     {
-      "id": "internacional",
-      "nome": "Internacional",
-      "data": "2026-12-05",
-      "titulo": "Internacional tem nova condição para negociar seu artilheiro com rival da Série A",
-      "fonte": "SCInter.com.br",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREU0VHBzbDNBQktPM0ZiRHQwWFdubFM3b1Q0UFI1WkltcS12ZXFnT0NKVHh5c2FxWTZydURpRkxjS2R3STB2dlk4bmhuWElBOUNLa1J2aXdGUFRjbU41aVdrVU1vMVhmUHlPWjBrUm95UlRMUE1Sc19wS253Rm91akd3MjB3SFBQbGxOWmhqeUR4djR4N3Bj",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "sport",
       "nome": "Sport",
       "data": "2026-12-05",
@@ -597,18 +621,6 @@
       "outros": 0
     },
     {
-      "id": "ceara",
-      "nome": "Ceará",
-      "data": "2026-12-04",
-      "titulo": "Contratações do Ceará para 2027: veja quem chega, quem fica e quem vai embora",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd0JwUERzV0RRMERoTDRoamRBNHZFWEt4Nm1DUTJCNlR1SEwxLXl0MENEa3hKRGljN0t3WHJsSUQzM0ZhZDN5cGpseXRVREUxS0hET1U4OWlzRmEzVkM4VlVmSzdFS19UUWRWdU5FX2tWRDBfWHYzaGRqV0RYWjZnczU3T3dEaGlWZm5WVDhZNkpmSDA1V0lZNEJfajZQTnp1UjJDZWFScjN5b19sc282NmFqMWtPbWs1MVNYQU1ELVh4MzNwSkZlZ1g2MWVwRTFDalBXQnR4S2p4VEo20gHrAUFVX3lxTE9jVDc0OEplVjFVMkRvVGwwRUZTR2ZyTmVUSHdORU5wU3VNQXdneWl0MVEzSmo0X3BqOUl6OEpHeTlhMks4VGZ1SFRtY3RjODhZMmlkajBZeUNxdzVWX3pGY05tZTVKS1g1Zk9HcTd3V0ZqSXI0ZHkxUzJVTGJPSWN2Rk5BR0VGU3c0czdYU0V6NE1ZY3VwdTZVNkZDdnFNc3RyZF9EeGZlSkFobjl4SmJkc3RKUUY2b2xVMlVoSEQ3a05PXzM1UW5Xc3R5ZkpuVzIwSGJ0eVVJV2lueWV5MXZsY0RHei1WWG00d2s",
-      "tipo": "resumo",
-      "sujeito": false,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "fortaleza",
       "nome": "Fortaleza",
       "data": "2026-12-04",
@@ -640,18 +652,6 @@
       "fonte": "Diário do Nordeste",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRDhpRnhJWFhQTXlKckxld1VxbkZ3ekhyLWpyZmM0SzNuT29xeUpTNG1FRmJqNzlYRUVLajFTYTFINmp1bXJaMUJmOThEUjBUSmotZEVCTFFvV2RmUFhGbV9NYUt4cWc1aHF4czdQSnUtdmhoZlpWNXV3VzUtOFJ6ZGZaeS1xdFk4ZV9pWTEzLTdXUkRKa0QxbjVMTmZyWE5zSkNYaDFNOGlNZlVJdl95eUsybGxzNkhYNGoyZEdUWXpnT2tSTllDTU1GQnR6SERp",
       "tipo": "saida",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-04",
-      "titulo": "Fortaleza confirma renúncia de Bruno Cals e anuncia sucessor",
-      "fonte": "soufortaleza.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGpjMUFzZ0w2SEZXS0lXdGJINlVzV3J6VmRGTEpWMENnT25xTUNFaGVSaG11LWVVUTdKYlhQMkN3aWZXN004eFZHak1vck9jRDFqb1ppZ0VxR3JoTmFyUWZVbkpyRXpwSzVqcURDRWVua0x0MHVqNHR1M1cyRWlERA",
-      "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
       "outros": 0
