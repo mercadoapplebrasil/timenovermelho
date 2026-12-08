@@ -213,13 +213,15 @@
     ]
   },
   "sem_registro": {
-    "chapecoense": "2026-12-08",
-    "fluminense": "2026-12-08",
-    "remo": "2026-12-08",
-    "juventude": "2026-12-08",
     "america-mg": "2026-12-08",
     "avai": "2026-12-08",
+    "botafogo-sp": "2026-12-08",
+    "chapecoense": "2026-12-08",
     "criciuma": "2026-12-08",
+    "fluminense": "2026-12-08",
+    "juventude": "2026-12-08",
+    "operario-pr": "2026-12-08",
+    "remo": "2026-12-08",
     "vila-nova": "2026-12-08"
   }
 }
