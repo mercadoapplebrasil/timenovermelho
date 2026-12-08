@@ -76,7 +76,14 @@ button:active,.btn:active{transform:scale(.98)}
 .abas a{flex:none;min-height:44px;display:inline-flex;align-items:center;padding:0 13px;border-radius:999px;text-decoration:none;font-weight:600;color:var(--mut);white-space:nowrap}
 .abas a[aria-current=true]{background:var(--ink);color:var(--bg)}
 @media(max-width:780px){.nav{display:none}.abas{display:block}}
-@media(max-width:380px){.brand b{font-size:21px}.btn{padding:0 12px}}
+@media(max-width:380px){.btn{padding:0 12px}}
+.brand{min-width:0}
+.brand b{overflow:hidden;text-overflow:ellipsis}
+.top .btn{flex:none}
+.btn.icone{width:44px;padding:0}
+@media(max-width:430px){.brand b{font-size:21px}.brand svg{width:34px;height:34px}.top .wrap{gap:10px}}
+@media(max-width:360px){.brand{gap:7px}.brand b{font-size:19px}.brand svg{width:30px;height:30px}.top .wrap{gap:8px}.top .btn.icone,.top #atualizar{width:40px;min-height:40px}}
+
 </style>
 <noscript><p style="margin:0;padding:12px 16px;background:#160b0d;color:#fff">Ative o JavaScript para ver os dados do Time no Vermelho.</p></noscript>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -217,6 +224,7 @@ button:active,.btn:active{transform:scale(.98)}
 <section id="proibidos" aria-labelledby="t-proib">
   <div class="sec-h"><h2 id="t-proib">Proibidos agora</h2><a class="link mut" href="https://knowledge.fifa.com/registration-bans">Lista da FIFA</a></div>
   <p class="sec-p" id="proib-p">Carregando a lista da FIFA e os bloqueios da Anresf…</p>
+  <div class="filtro-serie"><span>Série</span><div class="seg mini" id="serie-proib" role="group" aria-label="Filtrar por divisão"></div></div>
   <ul class="lista" id="lista-proib"><li class="vazio">Carregando…</li></ul>
   <details class="dobra" id="mira-box"><summary><span>Na mira da Anresf<span class="n" id="mira-n"></span></span></summary><p class="sec-p" id="mira-p"></p><ul class="mini mira" id="lista-mira"></ul></details>
   <details class="dobra" id="historico"><summary><span>Quem entrou e quem saiu</span></summary><p class="sec-p" id="hist-p"></p><ol class="tl" id="lista-hist"></ol></details>
@@ -233,6 +241,7 @@ button:active,.btn:active{transform:scale(.98)}
 .feed li{padding:12px 0;border-bottom:1px solid var(--line);display:grid;gap:5px}
 .feed .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px;color:var(--mut)}
 .feed .meta a{color:var(--ink);font-weight:700;text-decoration:none}
+.feed .meta .cls{color:var(--ink)}
 .feed .tit{font-weight:600;font-size:17px;line-height:1.35;text-decoration:none}
 .feed .tit:hover{text-decoration:underline}
 .tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap;line-height:1.4}
@@ -246,6 +255,7 @@ button:active,.btn:active{transform:scale(.98)}
 <section id="mercado" aria-labelledby="t-merc">
   <h2 id="t-merc">Radar de mercado</h2>
   <p class="sec-p" id="merc-p">Contratações, vendas e negociações dos clubes punidos, segundo a imprensa.</p>
+  <div class="filtro-serie"><span>Série</span><div class="seg mini" id="serie-merc" role="group" aria-label="Filtrar por divisão"></div></div>
   <div class="filtros" role="group" aria-label="Filtrar manchetes"><button type="button" data-t="todos" aria-pressed="true">Tudo</button><button type="button" data-t="chegada" aria-pressed="false">Contratações</button><button type="button" data-t="saida" aria-pressed="false">Saídas</button><button type="button" data-t="negociacao" aria-pressed="false">Negociações</button><button type="button" data-t="punicao" aria-pressed="false">Transfer ban</button></div>
   <ul class="feed" id="lista-merc"><li class="vazio">Carregando as manchetes…</li></ul>
   <details class="mais" id="merc-mais" hidden><summary>Ver mais manchetes</summary><ul class="feed" id="lista-merc2"></ul></details>
@@ -275,6 +285,10 @@ button:active,.btn:active{transform:scale(.98)}
 :root[data-tema="escuro"] .tema .lua{display:none}
 @media (prefers-color-scheme:dark){:root:not([data-tema="claro"]) .tema .sol{display:block}:root:not([data-tema="claro"]) .tema .lua{display:none}}
 @keyframes gira{to{transform:rotate(360deg)}}
+.filtro-serie{display:flex;align-items:center;gap:10px;margin:0 0 14px;flex-wrap:wrap}
+.filtro-serie>span{font-weight:700;font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.seg.mini{max-width:100%;overflow-x:auto}
+.seg.mini button{min-height:38px;padding:0 13px;font-size:15px}
 .seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;padding:3px;gap:2px}
 .seg button{min-height:44px;padding:0 14px;border:0;border-radius:999px;background:transparent;font-weight:700;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -308,6 +322,7 @@ button:active,.btn:active{transform:scale(.98)}
 .tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--mut)}
 .tl li.entrou::before,.tl li.nova::before{background:var(--red);border-color:var(--red)}
 .tl li.saiu::before,.tl li.caiu::before{background:var(--bg);border-color:var(--ink)}
+.tl li.vazio{padding-left:20px}.tl li.vazio::before{display:none}
 .tl time{display:block;font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}
 .mais summary{cursor:pointer;font-weight:700;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:3px}
 .faq{margin-top:12px}
@@ -391,7 +406,7 @@ button:active,.btn:active{transform:scale(.98)}
     <p>Site independente de torcedor, sem ligação com FIFA, CBF ou Anresf. Os dados são públicos e vêm da <a href="https://knowledge.fifa.com/registration-bans">lista de punições da FIFA</a>, do <a href="https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso/painel-de-solvencia">painel de solvência da Anresf</a> e de manchetes do Google Notícias, sempre com link para o veículo que publicou.</p>
     <p id="rod-data"></p>
     <p><a href="sobre/">Sobre o site e privacidade</a></p>
-    <p>Versão 5.1 · 8 de dezembro de 2026</p>
+    <p>Versão 5.2 · 8 de dezembro de 2026</p>
   </div>
   <div>
     <p>Do mesmo criador</p>
@@ -410,6 +425,15 @@ const REC = { RJ: 'Recuperação judicial', PC: 'Plano de credores' };
 const SERIE_C = new Set(['amazonas', 'figueirense', 'guarani', 'ituano', 'paysandu']); // Série C 2026
 const divisao = (x) => (x.divida && x.divida.serie) || (SERIE_C.has(x.id) ? 'C' : 'O');
 let divSel = 'A';
+let serieProib = 'todas', serieMerc = 'todas', LINHAS_PROIB = [], MIRA = null, HIST = [];
+const NOME_SERIE = { A: 'Série A', B: 'Série B', C: 'Série C' };
+const SERIES = [['todas', 'Todas'], ['A', 'A'], ['B', 'B'], ['C', 'C'], ['O', 'Outras']];
+const divDe = (id) => { const x = IDX.get(id); return x ? divisao(x) : 'O'; };
+// Botões de série: só aparecem as divisões que têm alguém na lista.
+function botoesSerie(el, atual, temDiv, aoEscolher) {
+  el.innerHTML = SERIES.filter(([d]) => d === 'todas' || temDiv.has(d)).map(([d, r]) => `<button type="button" data-d="${d}" aria-pressed="${d === atual}">${r}</button>`).join('');
+  el.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { const d = b.dataset.d; aoEscolher(d); const n = el.querySelector(`[data-d="${d}"]`); if (n) n.focus({ preventScroll: true }); }));
+}
 let D = null, IDX = new Map(), serie = 'todos', tipoMerc = 'todos', primeira = true, escolhido = null;
 const ROT = { chegada: 'Contratação', saida: 'Saída', negociacao: 'Negociação', punicao: 'Transfer ban', resumo: 'Resumo do mercado' };
 
@@ -503,33 +527,20 @@ function montar() {
   });
   for (const p of anresf.punicoes) if (!idsFifa.has(p.id)) linhas.push({ id: p.id, nome: p.nome, uf: p.uf, n: 0, sub: `Anresf desde ${fmtData(p.anunciado)} · dívida com ${p.credor}` });
   $('#proib-p').textContent = `${idsFifa.size} na lista da FIFA, com ${fifa.total_brasil} punições em vigor (${Number(fifa.total_mundo).toLocaleString('pt-BR')} no mundo)${soAn ? `, e ${soAn} ${pl(soAn, 'bloqueado', 'bloqueados')} pela Anresf, a agência da CBF` : ''}. Toque no clube para ver a página dele.`;
-  $('#lista-proib').innerHTML = linhas.map((x) => `<li><a class="ban" href="${esc(x.id)}/">
-      <span class="ini" aria-hidden="true">${esc(sigla(x.nome))}</span>
-      <span class="bn"><b>${esc(x.nome)}</b><small>${esc(x.uf)}</small><span class="sub">${esc(x.sub)}</span></span>
-      ${x.n ? `<span class="cnt" aria-label="${x.n} ${pl(x.n, 'punição', 'punições')} da FIFA">${x.n}</span>` : '<span class="fonte">Anresf</span>'}
-      <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>`).join('');
+  LINHAS_PROIB = linhas;
 
   const nm = anresf.na_mira;
   const venc = dia(nm.notificados_em); venc.setDate(venc.getDate() + nm.prazo_dias);
   const ativos = nm.clubes.filter((c) => !c.quitou), pagos = nm.clubes.filter((c) => c.quitou);
-  $('#mira-n').textContent = ativos.length;
   $('#mira-p').innerHTML = `${esc(nm.texto)} Notificados em ${fmtData(nm.notificados_em)}; o prazo venceu por volta de ${venc.toLocaleDateString('pt-BR')}. <a class="link" href="${esc(nm.fonte_url)}">Fonte: ${esc(nm.fonte)}</a>`;
-  $('#lista-mira').innerHTML = ativos.map((c) => `<li><b><a href="${esc(c.id)}/">${esc(c.nome)}</a></b><p>Dívida com ${esc(c.credores)}${idsAn.has(c.id) ? '. Já está bloqueado pela Anresf' : ''}</p></li>`).join('')
-    + pagos.map((c) => `<li><b><a href="${esc(c.id)}/">${esc(c.nome)}</a></b><p>Pagou a dívida com ${esc(c.credores)} em ${fmtData(c.quitou)} e saiu da mira${c.quitou_url ? `. <a class="link" href="${esc(c.quitou_url)}">${esc(c.quitou_fonte || 'Fonte')}</a>` : ''}</p></li>`).join('');
+  MIRA = { ativos, pagos, idsAn };
 
   dividas();
   radar();
 
-  const ev = hist.eventos || [];
-  const texto = (e) => ({
-    entrou: `${e.nome} entrou na lista da FIFA${e.qtd > 1 ? ` com ${e.qtd} punições` : ''}`,
-    nova: `${e.nome} recebeu ${e.qtd} ${pl(e.qtd, 'nova punição', 'novas punições')} da FIFA`,
-    caiu: `${e.nome} teve ${e.qtd} ${pl(e.qtd, 'punição retirada', 'punições retiradas')}`,
-    saiu: `${e.nome} saiu da lista da FIFA`
-  }[e.tipo] || e.nome);
-  const li = (e) => `<li class="${esc(e.tipo)}"><time datetime="${esc(e.data)}">${fmtData(e.data)}</time>${esc(texto(e))}</li>`;
+  HIST = hist.eventos || [];
   $('#hist-p').textContent = `O robô do site anota cada mudança no dia em que ela aparece na lista da FIFA. Antes de ${fmtData(hist.desde)}, valem as datas de início informadas pela própria FIFA.`;
-  $('#lista-hist').innerHTML = ev.slice(0, 40).map(li).join('');
+  proibidos();
 
   const todos = [...IDX.values()].sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
   document.querySelectorAll('#div-time button').forEach((b) => { b.hidden = !todos.some((x) => divisao(x) === b.dataset.d); });
@@ -583,13 +594,57 @@ function dividas() {
 
 const outros = (m) => (m.outros ? `<span class="outros">e mais ${m.outros} ${pl(m.outros, 'veículo', 'veículos')}</span>` : '');
 const itemMerc = (m, comClube) => `<li>
-    <div class="meta"><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span>${comClube ? `<a href="${esc(m.id)}/">${esc(m.nome)}</a>` : ''}<span>${esc(m.fonte)} · ${quando(m.data)}</span>${outros(m)}</div>
+    <div class="meta"><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span>${comClube ? `<span class="cls">${(m.clubes || [m]).map((c) => `<a href="${esc(c.id)}/">${esc(c.nome)}</a>`).join(', ')}</span>` : ''}<span>${esc(m.fonte)} · ${quando(m.data)}</span>${outros(m)}</div>
     <a class="tit" href="${esc(m.link)}" target="_blank" rel="noopener">${esc(m.titulo)}</a></li>`;
+
+const textoHist = (e) => ({
+  entrou: `${e.nome} entrou na lista da FIFA${e.qtd > 1 ? ` com ${e.qtd} punições` : ''}`,
+  nova: `${e.nome} recebeu ${e.qtd} ${pl(e.qtd, 'nova punição', 'novas punições')} da FIFA`,
+  caiu: `${e.nome} teve ${e.qtd} ${pl(e.qtd, 'punição retirada', 'punições retiradas')}`,
+  saiu: `${e.nome} saiu da lista da FIFA`
+}[e.tipo] || e.nome);
+const liHist = (e) => `<li class="${esc(e.tipo)}"><time datetime="${esc(e.data)}">${fmtData(e.data)}</time>${esc(textoHist(e))}</li>`;
+
+// Filtro de série de "Proibidos agora": vale para a lista, para "Na mira" e para "Quem entrou e quem saiu".
+function proibidos() {
+  const mira = MIRA ? [...MIRA.ativos, ...MIRA.pagos] : [];
+  const divs = new Set([...LINHAS_PROIB.map((x) => x.id), ...mira.map((c) => c.id)].map(divDe));
+  if (serieProib !== 'todas' && !divs.has(serieProib)) serieProib = 'todas';
+  botoesSerie($('#serie-proib'), serieProib, divs, (d) => { serieProib = d; proibidos(); });
+  const ok = (id) => serieProib === 'todas' || divDe(id) === serieProib;
+  $('#lista-proib').innerHTML = LINHAS_PROIB.filter((x) => ok(x.id)).map((x) => {
+    const ser = NOME_SERIE[divDe(x.id)];
+    return `<li><a class="ban" href="${esc(x.id)}/">
+      <span class="ini" aria-hidden="true">${esc(sigla(x.nome))}</span>
+      <span class="bn"><b>${esc(x.nome)}</b><small>${esc(x.uf)}${ser ? ` · ${ser}` : ''}</small><span class="sub">${esc(x.sub)}</span></span>
+      ${x.n ? `<span class="cnt" aria-label="${x.n} ${pl(x.n, 'punição', 'punições')} da FIFA">${x.n}</span>` : '<span class="fonte">Anresf</span>'}
+      <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>`;
+  }).join('') || '<li class="vazio">Nenhum clube desta série está proibido de registrar jogadores agora.</li>';
+  if (MIRA) {
+    const at = MIRA.ativos.filter((c) => ok(c.id)), pg = MIRA.pagos.filter((c) => ok(c.id));
+    $('#mira-n').textContent = at.length;
+    $('#lista-mira').innerHTML = at.map((c) => `<li><b><a href="${esc(c.id)}/">${esc(c.nome)}</a></b><p>Dívida com ${esc(c.credores)}${MIRA.idsAn.has(c.id) ? '. Já está bloqueado pela Anresf' : ''}</p></li>`).join('')
+      + pg.map((c) => `<li><b><a href="${esc(c.id)}/">${esc(c.nome)}</a></b><p>Pagou a dívida com ${esc(c.credores)} em ${fmtData(c.quitou)} e saiu da mira${c.quitou_url ? `. <a class="link" href="${esc(c.quitou_url)}">${esc(c.quitou_fonte || 'Fonte')}</a>` : ''}</p></li>`).join('')
+      || '<li class="vazio">Nenhum clube desta série na mira da Anresf.</li>';
+  }
+  $('#lista-hist').innerHTML = HIST.filter((e) => ok(e.id)).slice(0, 40).map(liHist).join('') || '<li class="vazio">Nenhuma mudança desta série desde o começo do monitoramento.</li>';
+}
 
 function radar() {
   const mc = D.merc;
-  const todos = mc.itens || [];
-  const lista = todos.filter((m) => tipoMerc === 'todos' || m.tipo === tipoMerc);
+  // A mesma manchete citada para dois clubes vira uma linha só, com os dois nomes.
+  const porTitulo = new Map(), todos = [];
+  for (const m of mc.itens || []) {
+    const k = String(m.titulo || '').toLowerCase().trim();
+    if (porTitulo.has(k)) { const j = porTitulo.get(k); if (!j.clubes.some((c) => c.id === m.id)) j.clubes.push({ id: m.id, nome: m.nome }); continue; }
+    const novo = { ...m, clubes: [{ id: m.id, nome: m.nome }] };
+    porTitulo.set(k, novo); todos.push(novo);
+  }
+  const divs = new Set(todos.flatMap((m) => m.clubes.map((c) => divDe(c.id))));
+  if (serieMerc !== 'todas' && !divs.has(serieMerc)) serieMerc = 'todas';
+  botoesSerie($('#serie-merc'), serieMerc, divs, (d) => { serieMerc = d; radar(); });
+  const daSerie = todos.filter((m) => serieMerc === 'todas' || m.clubes.some((c) => divDe(c.id) === serieMerc));
+  const lista = daSerie.filter((m) => tipoMerc === 'todos' || m.tipo === tipoMerc);
   const n = (mc.clubes || []).length;
   $('#merc-p').textContent = todos.length
     ? `Manchetes de contratações, saídas e negociações dos ${n} clubes punidos nos últimos ${mc.janela_dias} dias, cada uma com link para a notícia. O robô procura a cada 6 horas; última busca em ${hora(mc.atualizado_em)}.`
@@ -599,7 +654,7 @@ function radar() {
   $('#merc-mais').hidden = lista.length <= 6;
   document.querySelectorAll('.filtros button').forEach((b) => {
     const t = b.dataset.t;
-    const qtd = t === 'todos' ? todos.length : todos.filter((m) => m.tipo === t).length;
+    const qtd = t === 'todos' ? daSerie.length : daSerie.filter((m) => m.tipo === t).length;
     b.innerHTML = `${esc(ROT_FILTRO[t])}<span class="n">${qtd}</span>`;
     b.hidden = t !== 'todos' && qtd === 0 && tipoMerc !== t;
     b.setAttribute('aria-pressed', String(t === tipoMerc));

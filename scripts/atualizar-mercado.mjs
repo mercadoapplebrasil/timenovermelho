@@ -169,6 +169,8 @@ export function filtrar(clube, itens, limite) {
     const destino = /\b(ao|aos|para|para o|para a|pro|pra)\s*$/.test(antes) && !/junto (ao|a)\s*$/.test(antes);
     if (!sujeito && tipo === 'chegada') { if (destino) sujeito = true; else tipo = 'saida'; }
     else if (!sujeito && tipo === 'saida' && destino) { tipo = 'chegada'; sujeito = true; }
+    // "Fulano acerta com o Corinthians", "deixa a Globo e acerta com o Corinthians": o clube logo depois do verbo é quem contrata
+    if (/\b(acerta|acertou|fecha|fechou|assina|assinou)\s+com\s+(o|a)\s*$|\b(chega|chegou)\s+(ao|a)\s*$/.test(antes)) { tipo = 'chegada'; sujeito = true; }
     saida.push({ tk: palavras(n, reNome), item: { id: clube.id, nome: clube.nome, data, titulo, fonte: it.fonte || '', link: String(it.link || '').replace(/\?oc=5$/, ''), tipo, sujeito, comissao: COMISSAO.test(n) } });
   }
   saida.sort((a, b) => b.item.data.localeCompare(a.item.data));
