@@ -201,6 +201,7 @@ function pagina(x) {
     const frase = fimF && !an.length ? `<p><b>Está há <!--v-->${duracao(diasDesde(fimF))}<!--/v--> sem transfer ban da FIFA.</b> A última punição caiu em ${fmtData(fimF)}.</p>`
       : fimF ? `<p>A última punição da FIFA caiu em ${fmtData(fimF)}.</p>`
       : conhecido ? `<p>O último transfer ban da FIFA que o site conhece é de ${conhecido.ano || fmtData(conhecido.inicio).slice(3)}.</p>`
+      : passado.sem_registro?.[x.id] ? `<p>O site procurou no noticiário e não achou transfer ban da FIFA contra este clube (busca de ${fmtData(passado.sem_registro[x.id])}).</p>`
       : '<p>O site não tem registro de transfer ban da FIFA contra este clube.</p>';
     blocoFifa = `<p>${N} não aparece na lista oficial da FIFA de clubes proibidos de registrar jogadores.</p>
     ${frase}
@@ -286,7 +287,7 @@ function pagina(x) {
     const fimQ = ultimoFim(x), ult = (x.passado || [])[0];
     if (fimQ) faq.push([`Há quanto tempo ${nome} está sem transfer ban?`, `Desde ${fmtData(fimQ)}, quando a FIFA tirou a última punição${ult && ult.fim === fimQ && ult.motivo && ult.fonte !== 'robô do Time no Vermelho' ? ` (${ult.motivo})` : ''}. O site confere a lista da FIFA a cada 6 horas.`]);
     else if (ult) faq.push([`${nome} já teve transfer ban?`, `Sim. O último transfer ban da FIFA que o site conhece é de ${ult.ano || fmtData(ult.inicio).slice(3)}${ult.motivo ? `, por ${ult.motivo}` : ''}. Hoje ${nome} não aparece na lista.`]);
-    else faq.push([`${nome} já teve transfer ban?`, `O site não tem registro de transfer ban da FIFA contra ${nome}. O robô confere a lista oficial a cada 6 horas e anota qualquer punição nova.`]);
+    else faq.push([`${nome} já teve transfer ban?`, `${passado.sem_registro?.[x.id] ? 'O site procurou no noticiário e não achou' : 'O site não tem registro de'} transfer ban da FIFA contra ${nome}. O robô confere a lista oficial a cada 6 horas e anota qualquer punição nova.`]);
   }
   faq.push(['O que é transfer ban?', 'É a punição que impede o clube de registrar jogadores novos. A FIFA aplica quando o clube deixa de pagar outro clube ou um jogador em negócio com o exterior. No Brasil, a Anresf, agência de fair play financeiro da CBF, também pode bloquear o registro.']);
   const blocoFaq = `<section class="bloco faq" id="perguntas" aria-labelledby="t-perguntas"><h2 id="t-perguntas">Perguntas</h2>

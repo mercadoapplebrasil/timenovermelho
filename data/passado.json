@@ -1,5 +1,5 @@
 {
-  "_leia": "Punições antigas da FIFA, de antes de o robô começar a conferir a lista (07/12/2026), levantadas no noticiário. Cada linha tem fonte. fim = dia em que a FIFA tirou a punição; ano = quando só se sabe o ano. Daqui para a frente o robô anota sozinho em historico.json. Para corrigir ou completar, peça ao Claude.",
+  "_leia": "Punições antigas da FIFA, de antes de o robô começar a conferir a lista (07/12/2026), levantadas no noticiário. Cada linha tem fonte. fim = dia em que a FIFA tirou a punição; ano = quando só se sabe o ano. Daqui para a frente o robô anota sozinho em historico.json. Para corrigir ou completar, peça ao Claude. sem_registro = clubes que o site procurou no noticiário e não achou transfer ban da FIFA (com a data da busca).",
   "atualizado_em": "2026-12-08",
   "clubes": {
     "athletic-club": [
@@ -211,5 +211,15 @@
         "link": "https://www.bahianoticias.com.br/esportes/vitoria/31427-vitoria-se-livra-de-transfer-ban-da-fifa-e-acionara-gremio-na-agencia-de-fair-play-entenda"
       }
     ]
+  },
+  "sem_registro": {
+    "chapecoense": "2026-12-08",
+    "fluminense": "2026-12-08",
+    "remo": "2026-12-08",
+    "juventude": "2026-12-08",
+    "america-mg": "2026-12-08",
+    "avai": "2026-12-08",
+    "criciuma": "2026-12-08",
+    "vila-nova": "2026-12-08"
   }
 }
