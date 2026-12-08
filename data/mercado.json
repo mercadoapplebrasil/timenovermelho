@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-07T19:54:25-03:00",
+  "atualizado_em": "2026-12-07T23:10:23-03:00",
   "clubes": [
     "amazonas",
     "corinthians",
@@ -48,6 +48,18 @@
       "id": "atletico-go",
       "nome": "Atlético-GO",
       "data": "2026-12-07",
+      "titulo": "Atlético-GO ainda tenta a permanência de Geovany Soares",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0hoVUxJa1pzZ0VNNTA0c2ZjY1V6LVNaS0FIZVhHVkxyVkd3b3dxVFhaQUNsczlCS2tvWTM5ZUZSUDgtQlh2VEVRWUkwWFpGWnNyel9hLVdoR0xpSFJOcVVLSktfR01MWUtyZExoV3hUY1NaRTBxLVQ2UWdMejBxMHBiM19Fb3VtSU0yZVRhajYtWDczc0NIRmhwdWRkUTJFYV9wdzFLQVBfZndlZ3Z5Z2lXQzVyUmdWQUhMT1Z1VFdtSVkxTUpxNnEwRXVLcXZtaXg4YmFlWDnSAdgBQVVfeXFMTktIaFVMSWtac2dFTTUwNHNmY2NVei1TWktBSGVYR1ZMclZHd293cVRYWkFDbHM5Qktrb1kzOWVGUlA4LUJYdlRFUVlJMFhaRlpzcnpfYS1XaEdMaUhSTnFVS0pLX0dNTFlLcmRMaFd4VGNTWkUwcS1UNlFnTHowcTBwYjNfRW91bUlNMmVUYWo2LVg3M3NDSEZocHVkZFEyRWFfcHcxS0FQX2Z3ZWd2eWdpV0M1clJnVkFITE9WdVRXbUlZMU1KcTZxMEV1S3F2bWl4OGJhZVg5",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "atletico-go",
+      "nome": "Atlético-GO",
+      "data": "2026-12-07",
       "titulo": "Atlético-GO perde titular, mas tenta garantir outro destaque",
       "fonte": "Dragão Goiano",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xM083Wlo3bHJTVEtnNUYwejlvdy1mYTQ1SGIxX1kxMHc0cUY2UVBQNDBGQUhuQTdsRXN3TTdUc3NGMlhJRWZQcmRjZUVpZW1xRTZMbDhJdDVSdk05M2VMQkFyZ2FDOUpVUTNKYzZTLThZYlV4UlduQkpB",
@@ -84,13 +96,13 @@
       "id": "ceara",
       "nome": "Ceará",
       "data": "2026-12-07",
-      "titulo": "Ceará anuncia atacante que passou por Benfica e Nottingham Forest",
-      "fonte": "Meu Vozão",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FejYwZWQ2VVBPYk10TDhWVktVekpYUnVIdFFJWkhiS3lwYXVfVVUzY3BTYUhGVXVmMmlPNHFNbE83bXM1aktCaTQzQy1kM041bjBKUmJNdEhlWUo3QXhKS1ZXYWVsRGhaajJqcVlEb0RQOEE",
+      "titulo": "Ceará anuncia contratação de atacante Berto, ex-Benfica e Nottingham Forest",
+      "fonte": "Diário do Nordeste",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY3hmczBGOFZYSjVrQ0dPUXlFYWFETUJRYkhBRnVrcF9PWm1HbXdLbF9ScFk0UjViRzNBcXpmVUJjRGo1R2VHM3VjQXJRVzJ5cmc4bTNPTExaMmxmeUxtc1hqRi01cXhWNGJYQjFKT1paM05xM3ZNcUtfVG9VeDFTNDE2RmFTcTQ5NW5ZSU9lTWxQWThfMWxmRDQzdjN2ZUtiSGlFaXZkR1h2RnZ5WXhQNW85Z3BGS2lLdjBUQ2R3alJCR0tpcVFFRGZQcEpfUUVr",
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 0
+      "outros": 1
     },
     {
       "id": "ceara",
@@ -105,18 +117,6 @@
       "outros": 1
     },
     {
-      "id": "ceara",
-      "nome": "Ceará",
-      "data": "2026-12-07",
-      "titulo": "Atlético-PI contrata atacante com passagem por Bahia, Fortaleza e Ceará para 2027",
-      "fonte": "Portal Lupa1",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ3FFQi1RYldHZXJjenBrMk5pakFiZ3dPSkpNd2xSVk9EUXVCbWNYNHFiSkhyU0pmejdrT1BsYmk4NUhsR0JUR2lzUnFKWkIweWYxd1NPaUhrUy0xRUx5WWNITTVjVkVDSWRUTHZwS3VLNjF4aGpJdER0NVEyZnpuWlhfOGg2N0RiYlJPNko2WFBvLVZ4Vk5LYmNTYmhHUng5SGt4LTNuTTd1Mi0xZ2xyX0h0R1R2d0ktckNPV09VZGtEMjlRS3fSAc4BQVVfeXFMTW1xUUJ0QlFOYmVBTVZvUWpWNkRORXFLZUgtekhfMW9SS0ROUmJXNlBQWDNNQXRoaHhWZnF0Zk1MQ2pWNVNWazZFX1B3bWZFUUtGMlBYR3c0TjBmTXhyZVphTkVYRmg2Y0FYd2hIZGlPSF9ZaDFrbDZueTFOeFBFY3lsa0RMcUoyZ2NyMlRHYWdXYzlfcy1ncXR2TVRCTFhRMTFySXJYYUwyRktESjZsN2oyQjRxMWhPNDhiSlk3d25BRzNyTzdYOXNUOVN2anc",
-      "tipo": "saida",
-      "sujeito": false,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "corinthians",
       "nome": "Corinthians",
       "data": "2026-12-07",
@@ -125,6 +125,42 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSnFzSDNVRHVORHhXWks0emZTVXQ4aWFkSHFfdkJQb3RiNlJtZmlsbmpNdmRUVlhjZFhSczZ0RE9NQnVMXzJpWEVFVW9Gak1YYWVWZXRmcFd1OEFxR19pSUJYSlhRQWtpX0s0UE1kS0JSRjRPcXFpc1p0OERyQUlRd0xKMzU2RmxmZ3hyWDB1UVJXd2pkWV9nclVMV1dUYlpNUkNRZE9Uak1haEpmX2pVVGJlU3BhakpiRG1xWVlLY3BMSEFrRmRUTnBNMkc5bjZ5VFNpZw",
       "tipo": "negociacao",
       "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "data": "2026-12-07",
+      "titulo": "Corinthians pede mais e recusa proposta milionária do Olympiakos por André",
+      "fonte": "ESPN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6OWplTGtwWjdkSDBDQ1NZNUhLVEdCcDlma1AtYlBpMXY2dXJGMGI2b2xHaGhRVzBPQlpzYldHOEEzSlhZWEIzMlk5YWxNTjU2dFF5X0licVFxR0xt",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "data": "2026-12-07",
+      "titulo": "Vasco sonda meia do Corinthians, mas encontra concorrência de outras dois clubes da Série A",
+      "fonte": "CartaCapital",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRm9qMVgybVVsOHRmUncxR1ZyUW5IZUZlbnNneFhUZnotRC1UblR4U2hMNWFNLXVOdnhfTjdDVDhSWldiQndJcUh2MUZtaW05RnZxSmhjeFREMmZTWlJ6YTFiRXZMd0xSaFpKMElWY3dqSExvdEx0MTFXZXZFR1NkbXRpYzJ6OGdoWlk5YkhOYkVZdkhVTzNMb2tXSFV4bzVmeXN1alFEMTNPVzBtby1tT3NZMUpBcHpMam85VTY2RmRHTzJWYk5WcVdtZw",
+      "tipo": "negociacao",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "data": "2026-12-07",
+      "titulo": "Pentacampeão mundial com a Seleção deixa a Globo e acerta com o Corinthians",
+      "fonte": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWdWWG5DdjdxTnM3SFkyZDBqSXV4S3N3dGdGdjNfZDJWM2ZRVjJ4NlhmTHVSQjJLa3BhNGJWQTVXR0FYTkJkM0JRRzBrSW5IbHRkT1lZSzBVZ0w3dHoyMlVOeWRjVGZHOUE3TEtlYkhYbENSemVaNU9xNjc3WDB3d0IxTXZsREhzREx2Y1N3Y0JLRVNkZ1pDekFaZkc3T0l1Z2swUUZoN1NjSGR6clRqOFpYa0o5ZG9yX0thMU94a3psWG5fVG80NmpsYVQ3TFF0aTVwV1VyanVtRnNfUWdTWEhlTHVTc3BadWpvSXVkanVxYzVsZnl5NW1qQjQ3YlQ4OTdaY0dB",
+      "tipo": "saida",
+      "sujeito": false,
       "comissao": false,
       "outros": 0
     },
@@ -149,18 +185,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0xvbjdSV21QS3VfSDlFOHlUVHJNSUlyTUpQTGZRaG5VSmgzV0dtVVRnMU9LYVlwcEFfdjVZS3EwX1ZGUmRyUTM0c2VnUGZRX2NYNnVxRmp2M0FsY21Scl9WWTg3TldxdC1JelZROVJ4SjY3ZDJzRFpqWU5va0JzSEVVdHlpaTZWeGNySDc1aTZCdmNKdUZuWFhCekE2Qk5oWEdQaURVSE4xZ9IBrwFBVV95cUxNYTlNandWcWlaWUJUNjEtLTkxS3hmck9MOUJaMlhmLWJnTzhaYUgwNVlNT0IyT2QydW95MFdiYXBWdWFlcFh0V0ZORF9QN2xDNnZwS1RQbk54MDZPM3JlY1NlZGZHUW1WaU1nQk9rdEU3djNJTVpZalhhalRodDZyMEFGb0U4RkRsZUFEc2hBQm1ocWE4MWhOdTRtX0hZTVFiSUM1TlZCUWk5TXZnN25N",
       "tipo": "saida",
       "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "corinthians",
-      "nome": "Corinthians",
-      "data": "2026-12-07",
-      "titulo": "A rescisão de Yuri Alberto e a proposta do Napoli por André: entenda a situação do Corinthians",
-      "fonte": "R7",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS2JWUk0tRURta0NwMWQ5RXJxSjJMcW0tbjNva1dvZzdaMm9XdUd4WDQyYkRFQjJZb0NLR1UwZ3JUSXVoMnNOSGZuS09OZXlGeTVTMkJHUDRsYXdrZ1JjTGVrRXdQZ3Atd0NkanhNV3JvTXVhUUg3X1pZb3R0YXRKV2pXUGtLcUpPVEhTQk5QeDlPUS1SeVZVSXlyRVRWdGh6cngxUjgyZGlncWNMRGppMXlEdlJrYVlYaGxleVhwNVBwdWhET0k4d01WWlI5MzFfcnQwZ0NkSmZ6eHNmWFFn",
-      "tipo": "saida",
-      "sujeito": false,
       "comissao": false,
       "outros": 0
     },
@@ -249,6 +273,18 @@
       "outros": 0
     },
     {
+      "id": "internacional",
+      "nome": "Internacional",
+      "data": "2026-12-07",
+      "titulo": "Internacional vê venda de Bernabei ao Palmeiras como saída financeira",
+      "fonte": "RTI Esporte",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DZ2Itb3E2TmJFYTRHeU5HaFo5NE5paVlOMWdBZ0FYaVoyOFdjbDkyNjBJdUxYaktMS0Jxb0F6NGJpeEtMZFkydFBSQ2lYUlhwd0ZUaGN2UzJxMWdRWXRZXzJSVXlRRXVXVUlqRS0xdGhQb1Z5bnpZaTVkTQ",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
       "id": "nautico",
       "nome": "Náutico",
       "data": "2026-12-07",
@@ -281,6 +317,18 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnBJU0N0WE5ETEt1TzRzM2JXcUdGaVQyRE9Id2tGakRDVkpKVlg1Nkg5aE9HLW1vYm1KUlV4ZjF1WTVKVkFpaHNEVGVrbmF5YkliNzNNVDlUS0RhaFJSQ2x0U0lqXzJXWjNid181aUtibVJIbjhOdS1BTzNIVmp1ejJzalhGTGcxWF92U3FUT2l0al8tRW1DWEY0NUVPVFhWSTRpNnp4VTcydVZGT0FtZXY4U25TMFVQcUpFd2lEaVIyMjh1NDZYLUNnS2h5bFNMZ1RnTG9n0gHbAUFVX3lxTFB0bHlQUzI0RjhsNVJGRlRfSFJheHpzS25acERRTWlvZTZwVEVuM28yR0hSTm9acFl2dzgxdC03QUowYUR6aGFORG1YeTdwZFFRb2czSXpQd1JsTDVqQUwtQnU3czNQTzRFSmFMSm8zY1V0SW5ZSzRUWG92bm9wOVJkNUJpYWxMcy1QZmVlWFppWXZpejNsRzhKVHRGTlVzSHFuc2JCc0EyYVZTWUJUVXBOaU93NmJLNkwxNVZMOThYLVRmVmNlNDNRWkZBNzFqb2FNY0o3Vjc0d2VXRQ",
       "tipo": "negociacao",
       "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "nautico",
+      "nome": "Náutico",
+      "data": "2026-12-07",
+      "titulo": "Capitão Alden anuncia mais R$ 150 mil para turismo náutico em Ilhéus",
+      "fonte": "Ilhéus Eventos",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbnVQeE5STW9TbFBOb2VNMWJYYmN4UWFlX1o4eUFkdW1yLUQ2VEZUUEU1TS1vUGJFMEx0bHMydVJHWWRiMlJZYmd1ZkVfcEQtR3dhdnZTZFBaaG5nVkhPTFIyYUxRMkNucGJEY3d2bXdtSHV0T3NQMmpuZmx2UlppaEJkaWhZbm1YTV9nYUU3TTVZU3JmNHN2RGtvTHZHRHBqYW4ydVdOX3pya2F1M092a2RqX2o",
+      "tipo": "saida",
+      "sujeito": false,
       "comissao": false,
       "outros": 0
     },
@@ -324,11 +372,11 @@
       "id": "santos",
       "nome": "Santos",
       "data": "2026-12-07",
-      "titulo": "Santos negocia Danilo com abatimento de Jair e John",
-      "fonte": "SpaceMoney",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWldrVjR6bFprWVU5dmJMSTFCNEZ1alYweGNheXNHSDNENERTc01nX0syaXljbThNcmtpNHdEUmY2c0l3dVdMUlBqN0VPckhpQllvUXNIbVRoR2JLZHZhdkFrcExxYjdjLUVDal9JdnJMLURfOEYxU3lRb2hFeFZiOUl1QVlZVFk",
+      "titulo": "Bahia demonstra interesse e abre conversas por meia do Santos; confira",
+      "fonte": "Mais Região",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYTNhZ1lQcHdPWmNWdERvV0U0bERWVEJRb2JxdU5wc0hfaUNDWGpZUmh6MUlTLWUtMnpHemN0V0ZwVDBnemFmZ3JXbjBwZ0x3MnVkNEplNWQ2bXNHdnItOGJ3SDJhVTJLaGNkc2hnZ2ZWaVdiejJnRjFQM3RXZENwWWE4UF93REV4dVdaU2NMVGZxTl9MOG4wWXZsUTlsc3JCN1RlZkxWOVFvWlM3elpNY250OA",
       "tipo": "negociacao",
-      "sujeito": true,
+      "sujeito": false,
       "comissao": false,
       "outros": 0
     },
@@ -336,11 +384,11 @@
       "id": "santos",
       "nome": "Santos",
       "data": "2026-12-07",
-      "titulo": "Bahia demonstra interesse e abre conversas por meia do Santos; confira",
-      "fonte": "Mais Região",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYTNhZ1lQcHdPWmNWdERvV0U0bERWVEJRb2JxdU5wc0hfaUNDWGpZUmh6MUlTLWUtMnpHemN0V0ZwVDBnemFmZ3JXbjBwZ0x3MnVkNEplNWQ2bXNHdnItOGJ3SDJhVTJLaGNkc2hnZ2ZWaVdiejJnRjFQM3RXZENwWWE4UF93REV4dVdaU2NMVGZxTl9MOG4wWXZsUTlsc3JCN1RlZkxWOVFvWlM3elpNY250OA",
+      "titulo": "Santos negocia Danilo com abatimento de Jair e John",
+      "fonte": "SpaceMoney",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWldrVjR6bFprWVU5dmJMSTFCNEZ1alYweGNheXNHSDNENERTc01nX0syaXljbThNcmtpNHdEUmY2c0l3dVdMUlBqN0VPckhpQllvUXNIbVRoR2JLZHZhdkFrcExxYjdjLUVDal9JdnJMLURfOEYxU3lRb2hFeFZiOUl1QVlZVFk",
       "tipo": "negociacao",
-      "sujeito": false,
+      "sujeito": true,
       "comissao": false,
       "outros": 0
     },
@@ -357,12 +405,12 @@
       "outros": 0
     },
     {
-      "id": "corinthians",
-      "nome": "Corinthians",
+      "id": "internacional",
+      "nome": "Internacional",
       "data": "2026-12-06",
-      "titulo": "Meia do Corinthians abre mão de quantia para selar venda de R$ 93 milhões",
-      "fonte": "Portal ABC do ABC",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtM3REazBXd3llUXZjQVJPMC1BdjVUSlZTbm5JT0s3U0ZCUXB3UUwwWlo5akJmYjRxVFFZMW1HeTZteGV2OGpwRHpia2g1UWpRcVFQN291SzhGMUV2cEdreThsX1VtNWdYZ0lxZlFGNnJQWDFvTEdB",
+      "titulo": "Inter deve antecipar venda de jogadores antes da saída de Barcellos",
+      "fonte": "SCInter.com.br",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2UjNyajFyVERKQzVmTEJoMnRSX3huOS1ZaWVKMUZFSzlBZllPUmdHZWNoNHpEOEY1LURUQVo3QkdyYm42QkpkQy1HcEdpRlBqM3NGWjBUVzBEVDlHVllmdFhNMDFrU0RodVJBOW5JdnltYnM1OTJSZnJzNHg",
       "tipo": "saida",
       "sujeito": true,
       "comissao": false,
@@ -372,9 +420,9 @@
       "id": "internacional",
       "nome": "Internacional",
       "data": "2026-12-06",
-      "titulo": "Inter deve antecipar venda de jogadores antes da saída de Barcellos",
-      "fonte": "SCInter.com.br",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2UjNyajFyVERKQzVmTEJoMnRSX3huOS1ZaWVKMUZFSzlBZllPUmdHZWNoNHpEOEY1LURUQVo3QkdyYm42QkpkQy1HcEdpRlBqM3NGWjBUVzBEVDlHVllmdFhNMDFrU0RodVJBOW5JdnltYnM1OTJSZnJzNHg",
+      "titulo": "Inter pode negociar quatro jogadores antes da saída de Barcellos para aliviar crise financeira",
+      "fonte": "Portal Somos Colorados",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRm9BN0w4TlFOZnhhYmlSeVU0enZzWnBLVEpYaC0ybWpDQ3VxYmphUmtjaDNBZmw0QWFvZWM4V2QzT3dxTlAyVHFfS2RONENNWC1IaHpYdS1SeWhiaGFqdnBna2xsWmhyQVBtS3JqdTRNdENpbGJfcldTSGFPWXc2TDd0RkJOVlE4alFKVFVmRTAtaGdoTEliQ3JSdy16OGJvVUVxbjJWaWZNdXFLR01oYnFlbXBJRGJXRThNeWFn",
       "tipo": "saida",
       "sujeito": true,
       "comissao": false,
@@ -453,18 +501,6 @@
       "outros": 3
     },
     {
-      "id": "corinthians",
-      "nome": "Corinthians",
-      "data": "2026-12-05",
-      "titulo": "Corinthians recebe proposta de R$ 92 milhões do Napoli por André",
-      "fonte": "UOL",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeEUwcWR2bkNlYld0OTMzNUxiOXZhall2cWJhZzg1S280OFJaUjJZSnVpa2lXWlo3QWdQaEEwX1NvNHhGaURQVWxQN1diRlYtVFpDcUtoMFU0V3ZWNFN0UlBfQy14UXc0a0FkdXlBcDloaVlUeU5nUU1LTTVCR3FxNnlGU2VMNkRGMmUyVk4xWEViWEtBLU9UdFVSNUdXbEdBR000QWlOSHc5MmczeF9nQjUwRzl4NkVvUkxrZGJzOG1NMloyc1BUTk5fdHhWNUk",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 13
-    },
-    {
       "id": "gremio",
       "nome": "Grêmio",
       "data": "2026-12-05",
@@ -475,30 +511,6 @@
       "sujeito": true,
       "comissao": false,
       "outros": 0
-    },
-    {
-      "id": "internacional",
-      "nome": "Internacional",
-      "data": "2026-12-05",
-      "titulo": "Internacional tem nova condição para negociar seu artilheiro com rival da Série A",
-      "fonte": "SCInter.com.br",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREU0VHBzbDNBQktPM0ZiRHQwWFdubFM3b1Q0UFI1WkltcS12ZXFnT0NKVHh5c2FxWTZydURpRkxjS2R3STB2dlk4bmhuWElBOUNLa1J2aXdGUFRjbU41aVdrVU1vMVhmUHlPWjBrUm95UlRMUE1Sc19wS253Rm91akd3MjB3SFBQbGxOWmhqeUR4djR4N3Bj",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "nautico",
-      "nome": "Náutico",
-      "data": "2026-12-05",
-      "titulo": "Náutico acerta retorno do volante Marco Antônio",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGtfWi0tWGFPcTluQ3d0VTc3cVhRQ05LXzh6WVZCRHdxV2RYUnRwZlBvN0dTVXpUTTZjNlpPWjNJMHVuTHRGSEhkemNpQlBLeV9jRmtIanF6YkZWWFVaeHVRQV9QMFNtUmoyQnU5UVlwaThpSlI1NkhWRnM5U2RtZmxJSy0yNXBoNV9zejlpNjdxazB2NnlLdjFpaVllb1ltOFBmbVJ5dVRNcFZIblZFaDU4eHp2UklRMUHSAcgBQVVfeXFMUDRodE9SOXVaUVZmc0VYeTJNWHZZUjQwZkUwVHBFeDFGRkEwaXlnNXMxTmNUR0ZzUUV5eVd1eWg0ZEk1d282elZoMld3WU00TEg0WDFwWnA1Sm01dVNwVXJlRVEwMVZpSWgyZVFtSWczOVVSNFdPaWtvNU94d3VFQlZvYi11aUVqWWdTYjlZLUtYTEdEeURNbi03NEtEVV9RaDExcV9rSncxdU1pMU1ybHFLNDFrUjFPQkprU3RTVExKbU5nVlNwSU8",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 2
     },
     {
       "id": "sport",
@@ -573,13 +585,13 @@
       "outros": 0
     },
     {
-      "id": "atletico-go",
-      "nome": "Atlético-GO",
+      "id": "ceara",
+      "nome": "Ceará",
       "data": "2026-12-04",
-      "titulo": "Botafogo – SP contrata Derek do Atlético Goianiense",
-      "fonte": "Sou Mais Pop",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV19IODAzWFUzSEdpZWpfb2o0cjl3cm45MEdySU5GcF9MR0hFSmlNbWg1Vlh0M0J4RVhtSkx2V0Zfc0lRdFgyTzY4WlV0TF9DUGprZUxiYTJsaWxtTEhVcndjN2ZUaHZaS19aN3NPQ3oxNGZoVEVpc01UUFI2R3k1NzdlZFhSTXlEWXVwWnM2RTI",
-      "tipo": "saida",
+      "titulo": "Contratações do Ceará para 2027: veja quem chega, quem fica e quem vai embora",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd0JwUERzV0RRMERoTDRoamRBNHZFWEt4Nm1DUTJCNlR1SEwxLXl0MENEa3hKRGljN0t3WHJsSUQzM0ZhZDN5cGpseXRVREUxS0hET1U4OWlzRmEzVkM4VlVmSzdFS19UUWRWdU5FX2tWRDBfWHYzaGRqV0RYWjZnczU3T3dEaGlWZm5WVDhZNkpmSDA1V0lZNEJfajZQTnp1UjJDZWFScjN5b19sc282NmFqMWtPbWs1MVNYQU1ELVh4MzNwSkZlZ1g2MWVwRTFDalBXQnR4S2p4VEo20gHrAUFVX3lxTE9jVDc0OEplVjFVMkRvVGwwRUZTR2ZyTmVUSHdORU5wU3VNQXdneWl0MVEzSmo0X3BqOUl6OEpHeTlhMks4VGZ1SFRtY3RjODhZMmlkajBZeUNxdzVWX3pGY05tZTVKS1g1Zk9HcTd3V0ZqSXI0ZHkxUzJVTGJPSWN2Rk5BR0VGU3c0czdYU0V6NE1ZY3VwdTZVNkZDdnFNc3RyZF9EeGZlSkFobjl4SmJkc3RKUUY2b2xVMlVoSEQ3a05PXzM1UW5Xc3R5ZkpuVzIwSGJ0eVVJV2lueWV5MXZsY0RHei1WWG00d2s",
+      "tipo": "resumo",
       "sujeito": false,
       "comissao": false,
       "outros": 0
@@ -640,18 +652,6 @@
       "fonte": "ge",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQTFXV3prUlozSk5tYU5oNGhrZWU1M1MwQTB6eW8wRjVjc0twT1NsN2M3bE41NTBobFgzR0FnQXdFangwNlIwWG1KM0xNdXJRUkdmZ0xnUTcyNWRvVnlYeFJFMHpHQmt2bnAza3FHMlJzV3VWaGpaZjRVMG9ZSDJTVjVJV0YxVGlxSDV5Rl9KZUs1aUlnY0RyYUNybkxkaU5fWEhXeWtEU0ZOSVlHMHBnRjY0TmVvT1FEVXlkQ2FNOVprR3lTU1B5NHd3TmJQVUV5cy1MOU9Xd2l0aFVJYXpB0gHuAUFVX3lxTE5YdEpxbDJrQmJjYXdnVnpqM2Y0Um02SVdoenpqcXFDWElfbDI4ZDZWZnZNay1XUFNidDg0RmtVTWRmRjR2NENWdEtIQUFaOE9mTUdLRW4tMF8tNS1MR2FKb1V1V3l6ZTRjREhya2ZST1ZUTzIzSndJOGZqaEhMS0czSnhSMHBfUnV0Ri1LUlpoTkRCTkVfWGZmV0JiM3pkZE1Vck1iSkd0cWdDclRHRktONTFvZW1VQ185NFNmdmd3bXM0d0FOY3RZM2FCNXgzd2Zuc1JFaGxSSTNSNlBWZjUtai1pVEZzUmZSakMyeHc",
       "tipo": "resumo",
-      "sujeito": false,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "internacional",
-      "nome": "Internacional",
-      "data": "2026-12-04",
-      "titulo": "Palmeiras mira jogadores do Botafogo e Internacional no mercado",
-      "fonte": "Terra",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeGRIcFdSbDJvZ3BPWHp3U1dxNnpRMDBjRWxLQnlNYkc1QWFZZXZvZzJxMl9XZkhtT21PeXRQUVZucGVscHZ3SWgtVlF0bEplUzB2NC1ZWDRTWWxIVlBVVVlmbXd5ZEpmZFdkVE9OSlNfRlZmVXBuTndBWGdVYzFXZk1VWmstY0huTW5iaVhuS0VVNDE0VjJlRzBsU0c3eEh5cloyVUFIZHFOY3ZhbTFuWUFYb2RwZy1uWG8zcVBqWEZFTm5pTnNzajV6b0VucGJLTG1tQ0hiUlcwdER5R2VVR3BXTQ",
-      "tipo": "negociacao",
       "sujeito": false,
       "comissao": false,
       "outros": 0
