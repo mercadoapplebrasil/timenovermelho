@@ -1,9 +1,9 @@
 {
   "fonte": "FIFA Registration Ban List",
   "fonte_url": "https://knowledge.fifa.com/registration-bans",
-  "verificado_em": "2026-12-08T08:54:21-03:00",
-  "mudou_em": "2026-12-07T19:44:53-03:00",
-  "total_mundo": 1431,
+  "verificado_em": "2026-12-08T21:08:56-03:00",
+  "mudou_em": "2026-12-08T21:08:56-03:00",
+  "total_mundo": 1433,
   "total_brasil": 39,
   "clubes": [
     {
@@ -13,12 +13,22 @@
       "nome_fifa": "Amazonas Saf - AM",
       "nome_local": "Amazonas Fc - Sociedade Anonima de Futebol",
       "nota": "",
-      "punicoes": 8,
-      "ate_quitar": 8,
+      "punicoes": 10,
+      "ate_quitar": 10,
       "feminino": 0,
       "desde": "2026-10-02",
-      "ultima": "2026-12-07",
+      "ultima": "2026-12-08",
       "lista": [
+        {
+          "inicio": "2026-12-08",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-12-08",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
         {
           "inicio": "2026-12-07",
           "periodos": "ate-quitar",
@@ -157,46 +167,6 @@
       ]
     },
     {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "uf": "RS",
-      "nome_fifa": "Grêmio - RS",
-      "nome_local": "Gremio Foot-ball Porto Alegrense",
-      "nota": "",
-      "punicoes": 5,
-      "ate_quitar": 3,
-      "feminino": 0,
-      "desde": "2026-10-09",
-      "ultima": "2026-11-13",
-      "lista": [
-        {
-          "inicio": "2026-11-13",
-          "periodos": "ate-quitar",
-          "publico": "Masculino"
-        },
-        {
-          "inicio": "2026-11-06",
-          "periodos": "3",
-          "publico": "Masculino"
-        },
-        {
-          "inicio": "2026-10-26",
-          "periodos": "ate-quitar",
-          "publico": "Masculino"
-        },
-        {
-          "inicio": "2026-10-26",
-          "periodos": "ate-quitar",
-          "publico": "Masculino"
-        },
-        {
-          "inicio": "2026-10-09",
-          "periodos": "3",
-          "publico": "Masculino"
-        }
-      ]
-    },
-    {
       "id": "internacional",
       "nome": "Internacional",
       "uf": "RS",
@@ -226,6 +196,36 @@
         },
         {
           "inicio": "2026-08-25",
+          "periodos": "3",
+          "publico": "Masculino"
+        }
+      ]
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "uf": "RS",
+      "nome_fifa": "Grêmio - RS",
+      "nome_local": "Gremio Foot-ball Porto Alegrense",
+      "nota": "",
+      "punicoes": 3,
+      "ate_quitar": 1,
+      "feminino": 0,
+      "desde": "2026-10-09",
+      "ultima": "2026-11-06",
+      "lista": [
+        {
+          "inicio": "2026-11-06",
+          "periodos": "3",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-10-26",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-10-09",
           "periodos": "3",
           "publico": "Masculino"
         }

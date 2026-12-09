@@ -3,7 +3,7 @@
   "id": "amazonas",
   "nome": "Amazonas",
   "resposta": "sim",
-  "fifa": 8,
+  "fifa": 10,
   "anresf": 0,
   "divida": null,
   "url": "timenovermelho.com.br/amazonas"
@@ -321,7 +321,7 @@
   "id": "gremio",
   "nome": "Grêmio",
   "resposta": "sim",
-  "fifa": 5,
+  "fifa": 3,
   "anresf": 0,
   "divida": {
    "num": "811",
