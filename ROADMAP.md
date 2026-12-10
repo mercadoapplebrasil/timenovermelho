@@ -5,6 +5,7 @@ Transfer bans da FIFA e da Anresf e dívidas dos clubes brasileiros, atualizados
 Atualizado em 09/12/2026.
 
 ## Feito
+- [x] Notificações (10/12): sino no topo; mudança na lista da Fifa vira notificação sozinha (passo no atualizar-fifa, 8h às 22h)
 - [x] Página por clube (54), com selo "tem transfer ban?", placar, botões de WhatsApp e imagem de compartilhamento própria
 - [x] Robô 4 vezes por dia: lista da FIFA, radar de mercado, transferências da Anresf, páginas e imagens
 - [x] Filtro por série (A, B e C) e escolha do clube

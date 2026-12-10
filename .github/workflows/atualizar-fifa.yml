@@ -53,6 +53,10 @@ jobs:
           node scripts/gerar-imagens.mjs
           node scripts/gerar-paginas.mjs
 
+      - name: Notificação se a lista mudou (8h às 22h)
+        continue-on-error: true
+        run: node scripts/aviso-fifa.mjs
+
       - name: Salvar no site se algo mudou
         run: |
           git config user.name "robo-time-no-vermelho"
