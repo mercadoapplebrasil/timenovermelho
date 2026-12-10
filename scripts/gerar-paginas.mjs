@@ -535,6 +535,9 @@ gravar('privacidade/index.html', casca('Privacidade | Time no Vermelho', 'O que 
   <section class="bloco" aria-labelledby="t-nav"><h2 id="t-nav">O que fica no seu navegador</h2>
     <p>Duas preferências, guardadas só no seu aparelho: o tema (claro ou escuro) e o time que você escolheu, para abrir direto nele na próxima visita. Elas não são enviadas para ninguém. Para apagar, limpe os dados do site nas configurações do navegador.</p>
   </section>
+  <section class="bloco" aria-labelledby="t-ntf"><h2 id="t-ntf">Notificações (opcional)</h2>
+    <p>Só começam se você tocar em ativar, em Menu › Notificações. Elas avisam quando um clube entra ou sai da lista da Fifa. Para entregar, o seu navegador manda ao serviço do site (um script do Google Apps Script) o endereço de entrega do aparelho e os tipos que você escolheu; as escolhas ficam guardadas também no seu aparelho. Não guardamos nome, telefone, e-mail nem localização. Para parar, toque em Desligar neste aparelho, no mesmo lugar.</p>
+  </section>
   <section class="bloco" aria-labelledby="t-terc"><h2 id="t-terc">Serviços de terceiros</h2>
     <ul class="fontes">
       <li><b>Hospedagem:</b> o site fica no GitHub Pages. Como em qualquer hospedagem, o GitHub recebe seu endereço IP e dados técnicos do acesso (a página pedida e o navegador).</li>
