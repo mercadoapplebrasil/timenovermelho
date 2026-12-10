@@ -15,6 +15,7 @@ Atualizado em 09/12/2026.
 - [x] Search Console verificado pelo arquivo HTML e sitemap processado, 57 páginas (09/12)
 - [x] Identidade visual (09/12): símbolo redesenhado (bola afundando no vermelho) no topo de todas as páginas e nos ícones; logo, guia em PDF e arquivos no Drive › DESENVOLVEDOR › SITES › Time no Vermelho. As imagens de compartilhamento dos clubes são redesenhadas com o símbolo novo na próxima atualização automática (VERSAO v2-marca2)
 - [x] Rodapé menor (09/12) na página inicial, nas páginas de clube e nas de apoio
+- [x] **Versão 1.0 (10/12/2026): lançamento público.** O número da versão fica no rodapé; mudança grande daqui pra frente vira 1.1, 1.2…
 
 ## Próximos (em ordem)
 - [ ] Atualizar data/anresf.json quando a Anresf publicar algo novo (manual)

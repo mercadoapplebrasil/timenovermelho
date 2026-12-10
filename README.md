@@ -1,4 +1,4 @@
-# Time no Vermelho (timenovermelho.com.br) · versão 5.3 (08/12/2026)
+# Time no Vermelho (timenovermelho.com.br) · versão 1.0 (10/12/2026, lançamento público)
 
 Site de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores
 (transfer ban) pela FIFA e pela Anresf, e quanto cada clube das Séries A e B deve.
@@ -13,7 +13,7 @@ Tudo se atualiza sozinho, menos `data/anresf.json`.
 - `sobre/index.html` (fontes e atualização), `privacidade/index.html` (o que fica no navegador e serviços de terceiros) e `404.html` (página de erro). **Geradas pelo robô** (`gerar-paginas.mjs`: mudar o texto lá, não nas páginas).
 - `clube.css`: visual das páginas geradas. `og.png`: imagem da página inicial.
 
-## Cores (versão 5)
+## Cores
 
 - Base neutra (branco/cinza no claro, quase preto no escuro) e manchete escura de placar de estádio.
 - Vermelho só para alarme: proibido, atraso, punição. Âmbar para "na mira" e negociação. Verde para "sem punição" e "sem atraso".

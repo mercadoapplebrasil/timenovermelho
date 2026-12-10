@@ -393,7 +393,7 @@ ${ICONES('../')}
 </main>
 <footer class="rod"><div class="wrap">
   <p><b>Time no Vermelho</b> · site independente de torcedor, sem ligação com FIFA, CBF ou Anresf. Os dados são públicos e vêm da <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">lista de punições da FIFA</a>, do <a href="${esc(anresf.dividas.fonte_url)}" rel="nofollow">painel de solvência da Anresf</a> e de manchetes do Google Notícias, sempre com link para o veículo que publicou.</p>
-  <p><a href="../">Todos os clubes punidos</a> · <a href="../sobre/">Sobre o site</a> · <a href="../privacidade/">Privacidade</a> · Do mesmo criador: <a href="https://goldopeixe.com.br">Gol do Peixe</a> · <a href="https://bolaoloteca.com.br">Bolão Loteca</a></p>
+  <p><a href="../">Todos os clubes punidos</a> · <a href="../sobre/">Sobre o site</a> · <a href="../privacidade/">Privacidade</a> · Versão 1.0 · 10/12/2026 · Do mesmo criador: <a href="https://goldopeixe.com.br">Gol do Peixe</a> · <a href="https://bolaoloteca.com.br">Bolão Loteca</a></p>
 </div></footer>
 <script>
 (function () {
@@ -476,7 +476,7 @@ ${canonico ? `<script type="application/ld+json">${JSON.stringify({ '@context': 
 ${corpo}
 <footer class="rod"><div class="wrap">
   <p><b>Time no Vermelho</b> · site independente de torcedor, sem ligação com FIFA, CBF, Anresf ou clubes.</p>
-  <p><a href="${base}">Página inicial</a> · <a href="${base}sobre/">Sobre o site</a> · <a href="${base}privacidade/">Privacidade</a></p>
+  <p><a href="${base}">Página inicial</a> · <a href="${base}sobre/">Sobre o site</a> · <a href="${base}privacidade/">Privacidade</a> · Versão 1.0 · 10/12/2026</p>
 </div></footer>
 <script>${TEMA_JS}</script>
 </body>
