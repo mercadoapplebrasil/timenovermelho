@@ -411,6 +411,7 @@ ${ICONES('../')}
 })();
 </script>
 <script>${TEMA_JS}</script>
+<script src="/secoes.js" defer data-chave="clube" data-secoes="#fifa,#anresf,#divida,#mercado,#janela:fechada,#loja:fechada,#perguntas:fechada,#clubes:fechada"></script>
 </body>
 </html>
 `;
