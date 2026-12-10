@@ -17,8 +17,18 @@ const DIVISOES = [['A', 'Série A'], ['B', 'Série B'], ['C', 'Série C'], ['O',
 const ATR = { a: 'em atraso', p: 'em plano de pagamento', s: 'sem atraso' };
 const REC = { RJ: 'Recuperação judicial', PC: 'Plano de credores' };
 const BOTAO_TEMA = '<button class="btn icone tema" id="tema" type="button" aria-label="Mudar o tema"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>';
-const TEMA_INI = "try{var t=localStorage.getItem('tnv-tema');document.documentElement.dataset.tema=t==='escuro'?'escuro':'claro'}catch(e){document.documentElement.dataset.tema='claro'}";
-const TEMA_JS = "(function(){var b=document.getElementById('tema');if(!b)return;var r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');function escuro(){return(r.dataset.tema||(m.matches?'escuro':'claro'))==='escuro'}function rot(){b.setAttribute('aria-label',escuro()?'Mudar para o modo claro':'Mudar para o modo escuro')}b.addEventListener('click',function(){var n=escuro()?'claro':'escuro';r.dataset.tema=n;try{localStorage.setItem('tnv-tema',n)}catch(e){}rot()});rot()})();";
+const TEMA_INI = "try{var t=localStorage.getItem('tnv-tema'),e=t==='escuro';document.documentElement.dataset.tema=e?'escuro':'claro';var m=document.querySelector('meta[name=\\\"theme-color\\\"]');if(m)m.content=e?'#0f0c0d':'#ffffff'}catch(x){document.documentElement.dataset.tema='claro'}";
+const TEMA_JS = "(function(){var b=document.getElementById('tema');if(!b)return;var r=document.documentElement,m=document.querySelector('meta[name=\\\"theme-color\\\"]');function escuro(){return r.dataset.tema==='escuro'}function rot(){var e=escuro();b.setAttribute('aria-label',e?'Mudar para o modo claro':'Mudar para o modo escuro');b.setAttribute('aria-pressed',e?'true':'false');if(m)m.content=e?'#0f0c0d':'#ffffff'}b.addEventListener('click',function(){var n=escuro()?'claro':'escuro';r.dataset.tema=n;try{localStorage.setItem('tnv-tema',n)}catch(e){}rot()});rot()})();";
+// Ícones (ico, svg, png, Tela de Início) e meta de app: o mesmo bloco em todas as páginas geradas.
+const ICONES = (b) => `<link rel="icon" href="${b}favicon.ico" sizes="any">
+<link rel="icon" href="${b}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${b}favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="${b}apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="${b}manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="No Vermelho">`;
 const ROT = { chegada: 'Contratação', saida: 'Saída', negociacao: 'Negociação', punicao: 'Transfer ban', resumo: 'Resumo do mercado' };
 
 const fifa = ler('data/fifa.json', null);
@@ -338,10 +348,8 @@ function pagina(x) {
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${esc(`Placar de ${nome} no Time no Vermelho`)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#c8102e">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#ffffff">
+${ICONES('../')}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600;700&family=Doto:wght@900&display=swap">
@@ -389,7 +397,7 @@ function pagina(x) {
     <p>Site independente de torcedor, sem ligação com FIFA, CBF ou Anresf. Os dados são públicos e vêm da <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">lista de punições da FIFA</a>, do <a href="${esc(anresf.dividas.fonte_url)}" rel="nofollow">painel de solvência da Anresf</a> e de manchetes do Google Notícias, sempre com link para o veículo que publicou.</p>
   </div>
   <div>
-    <p><a href="../">Ver todos os clubes punidos</a> · <a href="../sobre/">Sobre o site e privacidade</a></p>
+    <p><a href="../">Ver todos os clubes punidos</a> · <a href="../sobre/">Sobre o site</a> · <a href="../privacidade/">Privacidade</a></p>
     <p>Do mesmo criador: <a href="https://goldopeixe.com.br">Gol do Peixe</a> · <a href="https://bolaoloteca.com.br">Bolão Loteca</a></p>
   </div>
 </div></footer>
@@ -438,17 +446,32 @@ const casca = (titulo, descricao, canonico, base, corpo) => `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(titulo)}</title>
 <meta name="description" content="${esc(descricao)}">
-${canonico ? `<link rel="canonical" href="${canonico}">` : '<meta name="robots" content="noindex">'}
-<meta name="theme-color" content="#c8102e">
-<link rel="icon" href="${base}favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="${base}apple-touch-icon.png">
+${canonico ? `<link rel="canonical" href="${canonico}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Time no Vermelho">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="${esc(titulo)}">
+<meta property="og:description" content="${esc(descricao)}">
+<meta property="og:url" content="${canonico}">
+<meta property="og:image" content="${SITE}og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Time no Vermelho: os clubes brasileiros proibidos de registrar jogadores">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(titulo)}">
+<meta name="twitter:description" content="${esc(descricao)}">
+<meta name="twitter:image" content="${SITE}og.png">` : '<meta name="robots" content="noindex">'}
+<meta name="theme-color" content="#ffffff">
+${ICONES(base)}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600;700&family=Doto:wght@900&display=swap">
 <link rel="stylesheet" href="${base}clube.css">
 <script>${TEMA_INI}</script>
+${canonico ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo, description: descricao, url: canonico, isPartOf: { '@type': 'WebSite', name: 'Time no Vermelho', url: SITE }, inLanguage: 'pt-BR' }).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
 <body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="${base}" aria-label="Time no Vermelho, início">${MARCA}<b>Time no <span>Vermelho</span></b></a>
   <a class="btn so-largo" href="${base}#clubes">Times</a>
@@ -458,15 +481,15 @@ ${canonico ? `<link rel="canonical" href="${canonico}">` : '<meta name="robots" 
 ${corpo}
 <footer class="rod"><div class="wrap">
   <div><p><b>Time no Vermelho</b></p><p>Site independente de torcedor, sem ligação com FIFA, CBF, Anresf ou clubes.</p></div>
-  <div><p><a href="${base}">Página inicial</a> · <a href="${base}sobre/">Sobre o site e privacidade</a></p></div>
+  <div><p><a href="${base}">Página inicial</a> · <a href="${base}sobre/">Sobre o site</a> · <a href="${base}privacidade/">Privacidade</a></p></div>
 </div></footer>
 <script>${TEMA_JS}</script>
 </body>
 </html>
 `;
 
-gravar('404.html', casca('Página não encontrada | Time no Vermelho', 'Página não encontrada no Time no Vermelho.', null, '/', `<section class="hero"><div class="wrap">
-  <h1>Página não encontrada</h1>
+gravar('404.html', casca('Página não encontrada | Time no Vermelho', 'Página não encontrada no Time no Vermelho.', null, '/', `<section class="hero" aria-labelledby="manchete"><div class="wrap">
+  <h1 id="manchete">Página não encontrada</h1>
   <p class="resposta">O endereço pode ter mudado. Escolha o clube abaixo ou volte para a <a href="/" style="color:#fff">página inicial</a>.</p>
 </div></section>
 <main class="wrap pag" id="conteudo">
@@ -477,9 +500,9 @@ gravar('404.html', casca('Página não encontrada | Time no Vermelho', 'Página 
 </main>`));
 
 if (!existsSync(arq('sobre/'))) mkdirSync(arq('sobre/'), { recursive: true });
-gravar('sobre/index.html', casca('Sobre o Time no Vermelho: fontes, atualização e privacidade', 'De onde vêm os dados do Time no Vermelho, como o site se atualiza sozinho e o que ele guarda no seu navegador.', `${SITE}sobre/`, '../', `<section class="hero"><div class="wrap">
+gravar('sobre/index.html', casca('Sobre o Time no Vermelho: fontes, atualização e privacidade', 'De onde vêm os dados do Time no Vermelho, como o site se atualiza sozinho e o que ele guarda no seu navegador.', `${SITE}sobre/`, '../', `<section class="hero" aria-labelledby="manchete"><div class="wrap">
   <nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › Sobre</nav>
-  <h1>Sobre o Time no Vermelho</h1>
+  <h1 id="manchete">Sobre o Time no Vermelho</h1>
   <p class="resposta">Site independente de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores e quanto cada um deve.</p>
 </div></section>
 <main class="wrap pag" id="conteudo">
@@ -497,12 +520,34 @@ gravar('sobre/index.html', casca('Sobre o Time no Vermelho: fontes, atualizaçã
     <p>A FIFA não divulga quem está cobrando cada punição. Quando a imprensa revela o credor, o site mostra com link para a notícia.</p>
   </section>
   <section class="bloco" aria-labelledby="t-priv"><h2 id="t-priv">Privacidade</h2>
-    <p>O site não pede cadastro e não usa cookies de rastreamento. Ele só guarda, no seu próprio navegador, o time que você escolheu, para abrir direto nele na próxima visita.</p>
-    <p>As fontes de letra vêm do Google Fonts. Os links de notícias, fontes e lojas levam a outros sites, que têm regras próprias.</p>
-    <p>As páginas de clube têm links para lojas online. Quando um link é de afiliado, a página avisa: o site ganha uma comissão se você comprar, sem custo a mais para você.</p>
+    <p>O site não pede cadastro e não usa cookies de rastreamento. Só guarda, no seu navegador, o tema e o time que você escolheu. Veja o texto completo em <a href="../privacidade/">Privacidade</a>.</p>
   </section>
   <section class="bloco" aria-labelledby="t-indep"><h2 id="t-indep">Independência</h2>
     <p>O Time no Vermelho não tem ligação com FIFA, CBF, Anresf ou clubes. Os dados são públicos e cada página indica a fonte.</p>
+  </section>
+</main>`));
+
+// Página de Privacidade: texto único, com o mesmo visual das outras.
+if (!existsSync(arq('privacidade/'))) mkdirSync(arq('privacidade/'), { recursive: true });
+gravar('privacidade/index.html', casca('Privacidade | Time no Vermelho', 'O que o Time no Vermelho guarda no seu navegador, quais serviços de terceiros ele usa e o que muda para você.', `${SITE}privacidade/`, '../', `<section class="hero" aria-labelledby="manchete"><div class="wrap">
+  <nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › Privacidade</nav>
+  <h1 id="manchete">Privacidade</h1>
+  <p class="resposta">O Time no Vermelho não pede cadastro, não tem formulário, não usa cookies de rastreamento nem ferramentas de análise ou de anúncios.</p>
+</div></section>
+<main class="wrap pag" id="conteudo">
+  <section class="bloco" aria-labelledby="t-nav"><h2 id="t-nav">O que fica no seu navegador</h2>
+    <p>Duas preferências, guardadas só no seu aparelho: o tema (claro ou escuro) e o time que você escolheu, para abrir direto nele na próxima visita. Elas não são enviadas para ninguém. Para apagar, limpe os dados do site nas configurações do navegador.</p>
+  </section>
+  <section class="bloco" aria-labelledby="t-terc"><h2 id="t-terc">Serviços de terceiros</h2>
+    <ul class="fontes">
+      <li><b>Hospedagem:</b> o site fica no GitHub Pages. Como em qualquer hospedagem, o GitHub recebe seu endereço IP e dados técnicos do acesso (a página pedida e o navegador).</li>
+      <li><b>Fontes de letra:</b> vêm do Google Fonts, então o Google recebe seu endereço IP quando a fonte é carregada.</li>
+      <li><b>Links:</b> notícias, fontes e lojas levam a outros sites, que têm regras próprias. Quando um link é de afiliado, a página avisa: o site ganha uma comissão se você comprar, sem custo a mais para você.</li>
+    </ul>
+  </section>
+  <section class="bloco" aria-labelledby="t-dir"><h2 id="t-dir">Seus dados</h2>
+    <p>Como o site não coleta dados pessoais, não há dados seus guardados aqui para consultar, corrigir ou apagar. O que existe fica no seu navegador, e você controla.</p>
+    <p>Texto atualizado em dezembro de 2026.</p>
   </section>
 </main>`));
 
@@ -542,6 +587,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${SITE}</loc><lastmod>${ultima}</lastmod></url>
   <url><loc>${SITE}sobre/</loc><lastmod>${anteriores.get(`${SITE}sobre/`) || hoje}</lastmod></url>
+  <url><loc>${SITE}privacidade/</loc><lastmod>${anteriores.get(`${SITE}privacidade/`) || hoje}</lastmod></url>
 ${urls.map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}
 </urlset>
 `;

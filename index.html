@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<script>try{var t=localStorage.getItem('tnv-tema');document.documentElement.dataset.tema=t==='escuro'?'escuro':'claro'}catch(e){document.documentElement.dataset.tema='claro'}</script>
+<script>try{var t=localStorage.getItem('tnv-tema'),e=t==='escuro';document.documentElement.dataset.tema=e?'escuro':'claro';var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=e?'#0f0c0d':'#ffffff'}catch(x){document.documentElement.dataset.tema='claro'}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Time no Vermelho</title>
 <meta name="claude:search" content="Site de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores (transfer ban) pela FIFA e pela Anresf, e quanto cada clube das Séries A e B deve. Abre com um placar eletrônico vermelho com os totais, tem a ficha de cada time para mandar no WhatsApp, um radar de manchetes de contratações e vendas dos clubes punidos, o ranking das dívidas em barras e o histórico de quem entrou e saiu da lista. Lembra um placar de estádio e um painel de dados de jornal esportivo.">
@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://timenovermelho.com.br/og.png">
 <meta property="og:url" content="https://timenovermelho.com.br/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#c8102e">
+<meta name="theme-color" content="#ffffff">
 <meta name="apple-mobile-web-app-title" content="No Vermelho">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -52,6 +52,16 @@ button:active,.btn:active{transform:scale(.98)}
 @media(max-width:780px){html{scroll-padding-top:124px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<!--padrao-->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image:alt" content="Time no Vermelho: os clubes brasileiros proibidos de registrar jogadores">
+<meta name="twitter:title" content="Time no Vermelho: quem está proibido de contratar">
+<meta name="twitter:description" content="Transfer ban da FIFA e da Anresf e as dívidas dos clubes brasileiros, atualizados automaticamente.">
+<meta name="twitter:image" content="https://timenovermelho.com.br/og.png">
+<!--/padrao-->
 </head>
 <body>
 
@@ -283,7 +293,7 @@ button:active,.btn:active{transform:scale(.98)}
 .tema .sol{display:none}
 :root[data-tema="escuro"] .tema .sol{display:block}
 :root[data-tema="escuro"] .tema .lua{display:none}
-@media (prefers-color-scheme:dark){:root:not([data-tema="claro"]) .tema .sol{display:block}:root:not([data-tema="claro"]) .tema .lua{display:none}}
+
 @keyframes gira{to{transform:rotate(360deg)}}
 .filtro-serie{display:flex;align-items:center;gap:10px;margin:0 0 14px;flex-wrap:wrap}
 .filtro-serie>span{font-weight:700;font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
@@ -405,7 +415,7 @@ button:active,.btn:active{transform:scale(.98)}
     <p><b>Time no Vermelho</b></p>
     <p>Site independente de torcedor, sem ligação com FIFA, CBF ou Anresf. Os dados são públicos e vêm da <a href="https://knowledge.fifa.com/registration-bans">lista de punições da FIFA</a>, do <a href="https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso/painel-de-solvencia">painel de solvência da Anresf</a> e de manchetes do Google Notícias, sempre com link para o veículo que publicou.</p>
     <p id="rod-data"></p>
-    <p><a href="sobre/">Sobre o site e privacidade</a></p>
+    <p><a href="sobre/">Sobre o site</a> · <a href="privacidade/">Privacidade</a></p>
     <p>Versão 5.3 · 8 de dezembro de 2026</p>
   </div>
   <div>
@@ -757,7 +767,7 @@ if (segT.length) {
   mostra(segT[0].dataset.g);
 }
 
-(function(){var b=document.getElementById('tema');if(!b)return;var r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');function escuro(){return(r.dataset.tema||(m.matches?'escuro':'claro'))==='escuro'}function rot(){b.setAttribute('aria-label',escuro()?'Mudar para o modo claro':'Mudar para o modo escuro')}b.addEventListener('click',function(){var n=escuro()?'claro':'escuro';r.dataset.tema=n;try{localStorage.setItem('tnv-tema',n)}catch(e){}rot()});rot()})();
+(function(){var b=document.getElementById('tema');if(!b)return;var r=document.documentElement,m=document.querySelector('meta[name="theme-color"]');function escuro(){return r.dataset.tema==='escuro'}function rot(){var e=escuro();b.setAttribute('aria-label',e?'Mudar para o modo claro':'Mudar para o modo escuro');b.setAttribute('aria-pressed',e?'true':'false');if(m)m.content=e?'#0f0c0d':'#ffffff'}b.addEventListener('click',function(){var n=escuro()?'claro':'escuro';r.dataset.tema=n;try{localStorage.setItem('tnv-tema',n)}catch(e){}rot()});rot()})();
 
 const botao = $('#atualizar'), rotulo = $('#atualizar-t');
 botao.addEventListener('click', async () => {

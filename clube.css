@@ -30,7 +30,7 @@ a,button,summary{-webkit-tap-highlight-color:transparent}
 .tema .sol{display:none}
 :root[data-tema="escuro"] .tema .sol{display:block}
 :root[data-tema="escuro"] .tema .lua{display:none}
-@media (prefers-color-scheme:dark){:root:not([data-tema="claro"]) .tema .sol{display:block}:root:not([data-tema="claro"]) .tema .lua{display:none}}
+
 @keyframes gira{to{transform:rotate(360deg)}}
 @media(max-width:460px){.so-largo{display:none}}
 .btn.cheio{background:var(--ink);color:var(--bg)}

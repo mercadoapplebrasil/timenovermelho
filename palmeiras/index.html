@@ -17,15 +17,21 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Placar de Palmeiras no Time no Vermelho">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#c8102e">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180">
 <link rel="manifest" href="../manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="No Vermelho">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600;700&family=Doto:wght@900&display=swap">
 <link rel="stylesheet" href="../clube.css">
-<script>try{var t=localStorage.getItem('tnv-tema');document.documentElement.dataset.tema=t==='escuro'?'escuro':'claro'}catch(e){document.documentElement.dataset.tema='claro'}</script>
+<script>try{var t=localStorage.getItem('tnv-tema'),e=t==='escuro';document.documentElement.dataset.tema=e?'escuro':'claro';var m=document.querySelector('meta[name=\"theme-color\"]');if(m)m.content=e?'#0f0c0d':'#ffffff'}catch(x){document.documentElement.dataset.tema='claro'}</script>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Time no Vermelho","item":"https://timenovermelho.com.br/"},{"@type":"ListItem","position":2,"name":"Palmeiras","item":"https://timenovermelho.com.br/palmeiras/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Palmeiras pode contratar?","acceptedAnswer":{"@type":"Answer","text":"Sim. Sem punição em vigor, Palmeiras registra reforços normalmente na janela de transferências."}},{"@type":"Question","name":"Palmeiras já teve transfer ban?","acceptedAnswer":{"@type":"Answer","text":"O site procurou no noticiário e não achou transfer ban da FIFA contra Palmeiras. O robô confere a lista oficial a cada 6 horas e anota qualquer punição nova."}},{"@type":"Question","name":"O que é transfer ban?","acceptedAnswer":{"@type":"Answer","text":"É a punição que impede o clube de registrar jogadores novos. A FIFA aplica quando o clube deixa de pagar outro clube ou um jogador em negócio com o exterior. No Brasil, a Anresf, agência de fair play financeiro da CBF, também pode bloquear o registro."}}]}]</script>
 </head>
 <body>
@@ -92,7 +98,7 @@
     <p>Site independente de torcedor, sem ligação com FIFA, CBF ou Anresf. Os dados são públicos e vêm da <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">lista de punições da FIFA</a>, do <a href="https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso/painel-de-solvencia" rel="nofollow">painel de solvência da Anresf</a> e de manchetes do Google Notícias, sempre com link para o veículo que publicou.</p>
   </div>
   <div>
-    <p><a href="../">Ver todos os clubes punidos</a> · <a href="../sobre/">Sobre o site e privacidade</a></p>
+    <p><a href="../">Ver todos os clubes punidos</a> · <a href="../sobre/">Sobre o site</a> · <a href="../privacidade/">Privacidade</a></p>
     <p>Do mesmo criador: <a href="https://goldopeixe.com.br">Gol do Peixe</a> · <a href="https://bolaoloteca.com.br">Bolão Loteca</a></p>
   </div>
 </div></footer>
@@ -105,6 +111,6 @@
   b.addEventListener('click', function () { if (navigator.share) navigator.share({ title: document.title, text: t }).catch(function (e) { if (e && e.name !== 'AbortError') copiar(); }); else copiar(); });
 })();
 </script>
-<script>(function(){var b=document.getElementById('tema');if(!b)return;var r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');function escuro(){return(r.dataset.tema||(m.matches?'escuro':'claro'))==='escuro'}function rot(){b.setAttribute('aria-label',escuro()?'Mudar para o modo claro':'Mudar para o modo escuro')}b.addEventListener('click',function(){var n=escuro()?'claro':'escuro';r.dataset.tema=n;try{localStorage.setItem('tnv-tema',n)}catch(e){}rot()});rot()})();</script>
+<script>(function(){var b=document.getElementById('tema');if(!b)return;var r=document.documentElement,m=document.querySelector('meta[name=\"theme-color\"]');function escuro(){return r.dataset.tema==='escuro'}function rot(){var e=escuro();b.setAttribute('aria-label',e?'Mudar para o modo claro':'Mudar para o modo escuro');b.setAttribute('aria-pressed',e?'true':'false');if(m)m.content=e?'#0f0c0d':'#ffffff'}b.addEventListener('click',function(){var n=escuro()?'claro':'escuro';r.dataset.tema=n;try{localStorage.setItem('tnv-tema',n)}catch(e){}rot()});rot()})();</script>
 </body>
 </html>

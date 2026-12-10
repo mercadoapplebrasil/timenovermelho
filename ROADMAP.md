@@ -1,0 +1,32 @@
+# Roadmap · Time no Vermelho · timenovermelho.com.br
+
+Transfer bans da FIFA e da Anresf e dívidas dos clubes brasileiros, atualizados sozinhos. Detalhes técnicos e robô: README.md. Padrões dos sites: PADRAO.md no repositório Bolaoloteca.
+
+Atualizado em 09/12/2026.
+
+## Feito
+- [x] Página por clube (54), com selo "tem transfer ban?", placar, botões de WhatsApp e imagem de compartilhamento própria
+- [x] Robô 4 vezes por dia: lista da FIFA, radar de mercado, transferências da Anresf, páginas e imagens
+- [x] Filtro por série (A, B e C) e escolha do clube
+- [x] Modo claro como padrão e escuro por botão; botão de atualizar
+- [x] SEO: sitemap, robots, dados estruturados, imagem de compartilhamento
+- [x] Padrão dos sites (09/12): ícones completos (ico, svg, png e Tela de Início), manifest completo, link de pular para o conteúdo, cor da barra do navegador por tema, 404 padronizada, página de Privacidade
+- [x] Acessibilidade conferida (axe) nos dois modos de cor, em celular e computador, sem violação
+
+## Próximos (em ordem)
+- [ ] Cadastrar no Search Console e enviar o sitemap (arquivo de verificação já está na raiz)
+- [ ] Atualizar data/anresf.json quando a Anresf publicar algo novo (manual)
+- [ ] Conferir data/series.json sempre que as divisões de 2027 mudarem
+- [ ] Links de afiliado do Mercado Livre na Loja do Torcedor, pela conta da loja (decidido em 08/12)
+- [ ] Hospedar as fontes no próprio site (hoje vêm do Google Fonts): mais rápido e sem enviar o IP do visitante ao Google
+
+## Depois
+- [ ] Medição de acessos sem cookies
+- [ ] Instagram do site e AdSense (o Vila ainda decide)
+- [ ] transferbans.com.br como atalho que redireciona para cá (README, última seção; depende do Vila registrar)
+
+## Checklist de toda mudança
+- git pull --rebase antes de editar e antes de publicar (o robô também grava no repositório).
+- Mudou texto ou estrutura de página: editar scripts/gerar-paginas.mjs, rodar `node scripts/gerar-paginas.mjs` e publicar o gerado.
+- Conferir em tela de celular, nos dois modos de cor, e sem erro no console.
+- Marcar aqui o que foi feito.

@@ -10,7 +10,7 @@ Tudo se atualiza sozinho, menos `data/anresf.json`.
 - `index.html`: página inicial, nesta ordem: manchete com placar → "E o seu time?" (escolha da divisão e do clube; a ficha só aparece depois da escolha) → "Proibidos agora" (FIFA + Anresf numa lista só, cada linha leva à página do clube; "Na mira da Anresf" e "Quem entrou e quem saiu" dobrados) → radar de mercado (6 manchetes + "ver mais") → dívidas (10 maiores + "ver os outros") → todos os times (abas Série A/B/C/Outras, com situação, dívida e há quanto tempo está sem transfer ban) → perguntas.
 - `<clube>/index.html`: uma página por clube (ex.: `/corinthians/`), com a resposta "tem transfer ban?" (selo Sim/Não/Na mira), placar e botões de mandar no WhatsApp no topo; depois punições (3 + "ver as outras"), Anresf, dívida, mercado (3 + "ver mais"), janela, loja e perguntas. **Geradas pelo robô.**
 - `<clube>/og.jpg`: imagem do clube que aparece quando o link é mandado no WhatsApp. **Desenhada pelo robô quando o placar muda.**
-- `sobre/index.html` (fontes, atualização e privacidade) e `404.html` (página de erro). **Geradas pelo robô.**
+- `sobre/index.html` (fontes e atualização), `privacidade/index.html` (o que fica no navegador e serviços de terceiros) e `404.html` (página de erro). **Geradas pelo robô** (`gerar-paginas.mjs`: mudar o texto lá, não nas páginas).
 - `clube.css`: visual das páginas geradas. `og.png`: imagem da página inicial.
 
 ## Cores (versão 5)
@@ -36,7 +36,7 @@ Tudo se atualiza sozinho, menos `data/anresf.json`.
 
 - `atualizar-fifa.mjs`: baixa a lista da FIFA (direto pela API; se falhar, pelo navegador com `--navegador`).
 - `atualizar-mercado.mjs`: radar de manchetes e lista de transferências da Anresf.
-- `gerar-paginas.mjs`: páginas dos clubes, lista de clubes da inicial, Sobre, 404, `sitemap.xml` e `data/cartoes.json`.
+- `gerar-paginas.mjs`: páginas dos clubes, lista de clubes da inicial, Sobre, Privacidade, 404, `sitemap.xml` e `data/cartoes.json`. Também guarda o bloco de ícones (`ICONES`), o tema (`TEMA_INI`, `TEMA_JS`) e o link de pular.
 - `gerar-imagens.mjs`: desenha `<clube>/og.jpg` dos clubes que mudaram (precisa do Playwright; `--checar` só confere).
 - `clubes.mjs`: nomes, UF e ids dos clubes.
 
@@ -51,7 +51,7 @@ O GitHub Pages publica sozinho a cada commit.
 - Domínio: `timenovermelho.com.br` no Registro.br, com os servidores DNS da Cloudflare (`dolly.ns.cloudflare.com` e `zac.ns.cloudflare.com`).
 - DNS na Cloudflare, tudo "Somente DNS": 4 registros A (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) e CNAME `www` → `mercadoapplebrasil.github.io`.
 - Hospedagem: GitHub Pages, conta `mercadoapplebrasil`, repositório público `timenovermelho`, branch `main`, pasta raiz. Domínio no arquivo `CNAME`. Marcar **Enforce HTTPS** em Settings › Pages.
-- Google: cadastrar no Search Console (propriedade de domínio, verificação por TXT na Cloudflare) e enviar `sitemap.xml`.
+- Google: o arquivo `google5dd4744fd3b29297.html` na raiz (não apagar) verifica o site no Search Console da conta lucasgvilela@gmail.com; cadastrar no Search Console (propriedade de domínio, verificação por TXT na Cloudflare) e enviar `sitemap.xml`.
 - Se o robô der erro de permissão: Settings › Actions › General › Workflow permissions › "Read and write permissions".
 
 ## transferbans.com.br (opcional)
