@@ -71,5 +71,56 @@
   <p><a href="../">Página inicial</a> · <a href="../sobre/">Sobre o site</a> · <a href="../privacidade/">Privacidade</a> · Site feito pela <a href="https://jcledmidia.com.br/" rel="noopener">JC Mídia</a> · Versão 1.0 · 10/12/2026</p>
 </div></footer>
 <script>(function(){var b=document.getElementById('tema');if(!b)return;var r=document.documentElement,m=document.querySelector('meta[name=\"theme-color\"]');function escuro(){return r.dataset.tema==='escuro'}function rot(){var e=escuro();b.setAttribute('aria-label',e?'Mudar para o modo claro':'Mudar para o modo escuro');b.setAttribute('aria-pressed',e?'true':'false');if(m)m.content=e?'#0f0c0d':'#ffffff'}b.addEventListener('click',function(){var n=escuro()?'claro':'escuro';r.dataset.tema=n;try{localStorage.setItem('tnv-tema',n)}catch(e){}rot()});rot()})();</script>
+<!--mnl-->
+<style>
+#gaveta{--mn-bg:var(--bg);--mn-tx:var(--ink);--mn-ln:var(--line);--mn-mu:var(--mut);--mn-cx:var(--soft);--mn-ac:var(--red)}
+
+#mbtn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.mn-fundo{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9990}
+.mn-fundo[hidden],#gaveta[hidden]{display:none}
+#gaveta{position:fixed;top:0;right:0;bottom:0;width:min(320px,86vw);box-sizing:border-box;margin:0;background:var(--mn-bg);color:var(--mn-tx);z-index:9991;
+ padding:calc(18px + env(safe-area-inset-top,0px)) 20px calc(18px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:4px;overflow:auto;overscroll-behavior:contain;
+ box-shadow:-10px 0 40px rgba(0,0,0,.3);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;text-align:left;text-transform:none;letter-spacing:0}
+#gaveta .mn-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+#gaveta .mn-top img{width:44px;height:44px;flex:none;border-radius:12px;background:#fff;object-fit:contain}
+#gaveta .mn-top b{flex:1;font-size:20px;font-weight:800;line-height:1.15;color:inherit}
+#gaveta #gx{width:48px;height:48px;flex:none;margin:0;padding:0;border:0;border-radius:12px;background:var(--mn-cx);color:var(--mn-tx);display:flex;align-items:center;justify-content:center;cursor:pointer}
+#gaveta #gx svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+#gaveta a{display:flex;align-items:center;gap:12px;min-height:56px;padding:0 14px;border-radius:12px;color:var(--mn-tx);font-weight:700;font-size:20px;line-height:1.2;text-decoration:none}
+#gaveta a svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#gaveta a:hover,#gaveta a:focus-visible{background:var(--mn-cx);color:var(--mn-ac)}
+#gaveta a:focus-visible,#gaveta #gx:focus-visible,#mbtn:focus-visible{outline:3px solid #2f7bf5;outline-offset:2px}
+#gaveta .ginfo{margin-top:auto;padding:16px 14px 6px;border-top:1px solid var(--mn-ln);color:var(--mn-mu);font-size:17px;line-height:1.5}
+html.mn-trava,html.mn-trava body{overflow:hidden}
+#mbtn svg{width:20px;height:20px}@media(max-width:430px){.top .wrap{gap:6px}.top .btn.icone,.top #atualizar{width:38px;min-height:38px}.top .brand b{font-size:19px}}@media(max-width:374px){.top .brand b{font-size:17px}}
+</style>
+<div class="mn-fundo" id="mnFundo" hidden></div>
+<nav id="gaveta" aria-label="Menu" hidden>
+  <div class="mn-top"><img src="/favicon.svg" width="44" height="44" alt=""><b>Time no Vermelho</b><button type="button" id="gx" aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <a href="/">Início</a>
+  <a href="/#meu-time">Seu time</a>
+  <a href="/#proibidos">Proibidos agora</a>
+  <a href="/#mercado">Radar de mercado</a>
+  <a href="/#dividas">Quanto cada clube deve</a>
+  <a href="/#clubes">Todos os times</a>
+  <a href="/#entenda">Entenda o transfer ban</a>
+  <a href="/#notificacoes">Notificações</a>
+  <a href="/sobre/">Sobre o site</a>
+  <div class="ginfo">Os clubes brasileiros proibidos de contratar, pela lista da Fifa.</div>
+</nav>
+<script>/* menu lateral (☰), igual ao da Lotérica da Avenida */(function(){var D=document,g=D.getElementById("gaveta"),f=D.getElementById("mnFundo"),x=D.getElementById("gx");if(!g||D.getElementById("mbtn"))return;
+var ref=D.querySelector("#tema");if(!ref)return;
+var b=D.createElement("button");b.type="button";b.id="mbtn";if("btn icone")b.className="btn icone";b.title="Menu";
+b.setAttribute("aria-label","Abrir menu");b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","gaveta");b.innerHTML="<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"/><\/svg>";
+ref.parentNode.appendChild(b);
+var t=null;
+function abre(){clearTimeout(t);g.hidden=false;f.hidden=false;b.setAttribute("aria-expanded","true");D.documentElement.classList.add("mn-trava");x.focus();}
+function fecha(v){if(g.hidden)return;f.hidden=true;b.setAttribute("aria-expanded","false");D.documentElement.classList.remove("mn-trava");g.hidden=true;if(v!==false)b.focus();}
+b.addEventListener("click",abre);x.addEventListener("click",function(){fecha();});f.addEventListener("click",function(){fecha();});
+D.addEventListener("keydown",function(e){if(g.hidden)return;if(e.key==="Escape"){fecha();return;}
+ if(e.key==="Tab"){var L=g.querySelectorAll("a,button"),p=L[0],u=L[L.length-1];if(e.shiftKey&&D.activeElement===p){e.preventDefault();u.focus();}else if(!e.shiftKey&&D.activeElement===u){e.preventDefault();p.focus();}}});
+g.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(a&&!a.hasAttribute("data-ntf"))fecha(false);});
+})();</script>
+<!--/mnl-->
 </body>
 </html>

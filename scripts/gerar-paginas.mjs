@@ -10,6 +10,8 @@ const RAIZ = new URL('../', import.meta.url);
 const arq = (p) => new URL(p, RAIZ);
 const ler = (p, padrao) => { try { return JSON.parse(readFileSync(arq(p), 'utf8')); } catch (e) { return padrao; } };
 const lerTexto = (p) => { try { return readFileSync(arq(p), 'utf8'); } catch (e) { return null; } };
+// menu ☰ das páginas de clube e do Sobre (gerado pelo menu_lateral.py, site tnv-clube; 10/12/2026)
+const MENU = lerTexto('scripts/menu-clube.html') || '';
 const gravar = (p, txt) => { if (lerTexto(p) === txt) return false; writeFileSync(arq(p), txt); return true; };
 
 const SITE = 'https://timenovermelho.com.br/';
@@ -406,7 +408,7 @@ ${ICONES('../')}
 </script>
 <script>${TEMA_JS}</script>
 <script src="/secoes.js" defer data-chave="clube" data-secoes="#fifa,#anresf,#divida,#mercado,#janela:fechada,#loja:fechada,#perguntas:fechada,#clubes:fechada"></script>
-</body>
+${MENU}</body>
 </html>
 `;
 }
@@ -479,7 +481,7 @@ ${corpo}
   <p><a href="${base}">Página inicial</a> · <a href="${base}sobre/">Sobre o site</a> · <a href="${base}privacidade/">Privacidade</a> · Site feito pela <a href="https://jcledmidia.com.br/" rel="noopener">JC Mídia</a> · Versão 1.0 · 10/12/2026</p>
 </div></footer>
 <script>${TEMA_JS}</script>
-</body>
+${MENU}</body>
 </html>
 `;
 
