@@ -134,8 +134,8 @@ a,button,summary{-webkit-tap-highlight-color:transparent}
 
 /* Rodapé */
 .rod{background:var(--panel);color:#f1dfe2}
-.rod .wrap{padding-block:32px 40px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px}
+.rod .wrap{padding-block:16px 22px}
 .rod a{color:#fff}
-.rod p{margin:0 0 10px;font-size:15px}
-.rod b{font-family:var(--d);font-size:22px}
+.rod p{margin:0 0 6px;font-size:13px;line-height:1.5;max-width:86ch}
+.rod b{font-family:var(--d);font-size:15px}
 @media(max-width:700px){.rod .wrap{grid-template-columns:minmax(0,1fr)}}

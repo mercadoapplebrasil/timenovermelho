@@ -392,14 +392,8 @@ ${ICONES('../')}
   </section>
 </main>
 <footer class="rod"><div class="wrap">
-  <div>
-    <p><b>Time no Vermelho</b></p>
-    <p>Site independente de torcedor, sem ligação com FIFA, CBF ou Anresf. Os dados são públicos e vêm da <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">lista de punições da FIFA</a>, do <a href="${esc(anresf.dividas.fonte_url)}" rel="nofollow">painel de solvência da Anresf</a> e de manchetes do Google Notícias, sempre com link para o veículo que publicou.</p>
-  </div>
-  <div>
-    <p><a href="../">Ver todos os clubes punidos</a> · <a href="../sobre/">Sobre o site</a> · <a href="../privacidade/">Privacidade</a></p>
-    <p>Do mesmo criador: <a href="https://goldopeixe.com.br">Gol do Peixe</a> · <a href="https://bolaoloteca.com.br">Bolão Loteca</a></p>
-  </div>
+  <p><b>Time no Vermelho</b> · site independente de torcedor, sem ligação com FIFA, CBF ou Anresf. Os dados são públicos e vêm da <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">lista de punições da FIFA</a>, do <a href="${esc(anresf.dividas.fonte_url)}" rel="nofollow">painel de solvência da Anresf</a> e de manchetes do Google Notícias, sempre com link para o veículo que publicou.</p>
+  <p><a href="../">Todos os clubes punidos</a> · <a href="../sobre/">Sobre o site</a> · <a href="../privacidade/">Privacidade</a> · Do mesmo criador: <a href="https://goldopeixe.com.br">Gol do Peixe</a> · <a href="https://bolaoloteca.com.br">Bolão Loteca</a></p>
 </div></footer>
 <script>
 (function () {
@@ -481,8 +475,8 @@ ${canonico ? `<script type="application/ld+json">${JSON.stringify({ '@context': 
 </div></header>
 ${corpo}
 <footer class="rod"><div class="wrap">
-  <div><p><b>Time no Vermelho</b></p><p>Site independente de torcedor, sem ligação com FIFA, CBF, Anresf ou clubes.</p></div>
-  <div><p><a href="${base}">Página inicial</a> · <a href="${base}sobre/">Sobre o site</a> · <a href="${base}privacidade/">Privacidade</a></p></div>
+  <p><b>Time no Vermelho</b> · site independente de torcedor, sem ligação com FIFA, CBF, Anresf ou clubes.</p>
+  <p><a href="${base}">Página inicial</a> · <a href="${base}sobre/">Sobre o site</a> · <a href="${base}privacidade/">Privacidade</a></p>
 </div></footer>
 <script>${TEMA_JS}</script>
 </body>
