@@ -12,9 +12,9 @@ Atualizado em 09/12/2026.
 - [x] SEO: sitemap, robots, dados estruturados, imagem de compartilhamento
 - [x] Padrão dos sites (09/12): ícones completos (ico, svg, png e Tela de Início), manifest completo, link de pular para o conteúdo, cor da barra do navegador por tema, 404 padronizada, página de Privacidade
 - [x] Acessibilidade conferida (axe) nos dois modos de cor, em celular e computador, sem violação
+- [x] Search Console verificado pelo arquivo HTML e sitemap processado, 57 páginas (09/12)
 
 ## Próximos (em ordem)
-- [ ] Cadastrar no Search Console e enviar o sitemap (arquivo de verificação já está na raiz)
 - [ ] Atualizar data/anresf.json quando a Anresf publicar algo novo (manual)
 - [ ] Conferir data/series.json sempre que as divisões de 2027 mudarem
 - [ ] Links de afiliado do Mercado Livre na Loja do Torcedor, pela conta da loja (decidido em 08/12)
