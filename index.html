@@ -967,5 +967,15 @@ if(SYNC&&pode&&!(ios&&!app)&&Notification.permission==="granted"&&!ls(SAI))
  inscreve().then(function(x){marca(true);return post({acao:"entra",site:SITE,endpoint:x.endpoint});}).catch(function(){});
 })();</script>
 <!--/ntfcfg-->
+<!--hora-->
+<style>.hora-br{display:block;margin:6px 0 0;font-size:15px;line-height:1.35;opacity:.9}.hora-br b{font-variant-numeric:tabular-nums}</style>
+<script>/* hora de Brasília no topo, sempre no fuso de Brasília */(function(){
+var a=document.querySelector("#resumo");if(!a)return;var s=null;if(s&&a.closest(s))a=a.closest(s);
+var p=document.createElement("span");p.className="hora-br";a.insertAdjacentElement("afterend",p);
+var f;try{f=new Intl.DateTimeFormat("pt-BR",{timeZone:"America/Sao_Paulo",hour:"2-digit",minute:"2-digit"});}catch(e){return;}
+function t(){var h=f.format(new Date()).replace(":","h");p.innerHTML="Agora: <b>"+h+"</b> em Brasília";}
+t();setInterval(t,15000);document.addEventListener("visibilitychange",function(){if(!document.hidden)t();});
+})();</script>
+<!--/hora-->
 </body>
 </html>
