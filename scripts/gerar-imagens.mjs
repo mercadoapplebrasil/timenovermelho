@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const RAIZ = new URL('../', import.meta.url);
 const arq = (p) => new URL(p, RAIZ);
-const VERSAO = 'v2'; // mude quando o desenho mudar, para redesenhar todas
+const VERSAO = 'v2-marca2'; // mude quando o desenho mudar, para redesenhar todas
 const cartoes = JSON.parse(readFileSync(arq('data/cartoes.json'), 'utf8'));
 let feitas = {};
 try { feitas = JSON.parse(readFileSync(arq('data/imagens.json'), 'utf8')); } catch (e) { feitas = {}; }
@@ -25,7 +25,7 @@ if (!pendentes.length) { console.log('Imagens em dia.'); process.exit(0); }
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 const pl = (n, s, p) => (n === 1 ? s : p);
-const MARCA = '<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="nivel"><path d="M0 35 Q8 30 16 35 T32 35 T48 35 T64 35 V64 H0Z"/></clipPath></defs><circle cx="32" cy="32" r="28" fill="#fff"/><path d="M32 18.5l10.3 7.5-3.9 12.1H25.6L21.7 26z" fill="#1d1415"/><path d="M32 4v8.5M55 18.5l-7.6 4.6M9 18.5l7.6 4.6M57.5 42l-8-2.5M6.5 42l8-2.5" stroke="#1d1415" stroke-width="3"/><circle cx="32" cy="32" r="28" fill="#c8102e" clip-path="url(#nivel)"/><circle cx="32" cy="32" r="28" fill="none" stroke="#1d1415" stroke-width="3.2"/></svg>';
+const MARCA = '<svg viewBox="0 0 120 120" aria-hidden="true"><defs><clipPath id="tnv-b"><circle cx="60" cy="60" r="50"/></clipPath><clipPath id="tnv-n"><path d="M0 68 C 14 61, 26 61, 40 68 S 66 75, 80 68 S 106 61, 120 68 V122 H0 Z"/></clipPath></defs><circle cx="60" cy="60" r="50" fill="#FFFFFF"/><g clip-path="url(#tnv-b)"><path d="M60.00 42.00 L60.00 8.00 M74.27 52.36 L109.45 43.93 M68.82 69.14 L90.56 102.07 M51.18 69.14 L29.44 102.07 M45.73 52.36 L10.55 43.93 " stroke="#1B1517" stroke-width="5.2" stroke-linecap="round" fill="none"/><path d="M60.00 42.00 L74.27 52.36 L68.82 69.14 L51.18 69.14 L45.73 52.36 Z" fill="#1B1517" stroke="#1B1517" stroke-width="2" stroke-linejoin="round"/></g><g clip-path="url(#tnv-b)"><g clip-path="url(#tnv-n)"><rect width="120" height="122" fill="#C8102E"/><path d="M60.00 42.00 L60.00 8.00 M74.27 52.36 L109.45 43.93 M68.82 69.14 L90.56 102.07 M51.18 69.14 L29.44 102.07 M45.73 52.36 L10.55 43.93 " stroke="#8E0F22" stroke-width="5.2" stroke-linecap="round" fill="none"/><path d="M60.00 42.00 L74.27 52.36 L68.82 69.14 L51.18 69.14 L45.73 52.36 Z" fill="#8E0F22" stroke="#8E0F22" stroke-width="2" stroke-linejoin="round"/></g></g><circle cx="60" cy="60" r="50" fill="none" stroke="#1B1517" stroke-width="6.5"/></svg>';
 
 function html(c) {
   const [palavra, frase] = c.resposta === 'sim' ? ['SIM', 'Não pode registrar jogadores novos']
