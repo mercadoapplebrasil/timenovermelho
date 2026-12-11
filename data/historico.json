@@ -2,6 +2,24 @@
   "desde": "2026-12-07",
   "eventos": [
     {
+      "data": "2026-12-11",
+      "tipo": "saiu",
+      "id": "retro",
+      "nome": "Retrô",
+      "uf": "PE",
+      "qtd": 1,
+      "origem": "robo"
+    },
+    {
+      "data": "2026-12-11",
+      "tipo": "caiu",
+      "id": "santos",
+      "nome": "Santos",
+      "uf": "SP",
+      "qtd": 1,
+      "origem": "robo"
+    },
+    {
       "data": "2026-12-08",
       "tipo": "nova",
       "id": "amazonas",

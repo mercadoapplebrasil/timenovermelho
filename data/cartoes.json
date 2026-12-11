@@ -539,8 +539,8 @@
  {
   "id": "retro",
   "nome": "Retrô",
-  "resposta": "sim",
-  "fifa": 1,
+  "resposta": "nao",
+  "fifa": 0,
   "anresf": 0,
   "divida": null,
   "url": "timenovermelho.com.br/retro"
@@ -558,7 +558,7 @@
   "id": "santos",
   "nome": "Santos",
   "resposta": "sim",
-  "fifa": 5,
+  "fifa": 4,
   "anresf": 0,
   "divida": {
    "num": "999",
