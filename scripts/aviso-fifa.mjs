@@ -26,7 +26,10 @@ const anAgora = { bloq: (anresf.punicoes || []).map((p) => p.id).sort(), mira: (
 for (const p of anresf.punicoes || []) nomes[p.id] ||= p.nome;
 for (const c of (anresf.na_mira || {}).clubes || []) nomes[c.id] ||= c.nome;
 const chave = (m) => m.id + '|' + (m.titulo || '').toLowerCase().replace(/[^a-z0-9à-ú]+/g, ' ').trim().slice(0, 60);
-const reforcos = (merc.itens || []).filter((m) => m.tipo === 'chegada' && m.sujeito && !m.comissao && estado[m.id]);
+// só manchete que fala claramente de contratação fechada (o radar também marca como "chegada" coisas que não são reforço)
+const FECHOU = /\b(contrata|contratou|contratação|reforço|reforços|assina com|assinou com|anuncia (o |a )?(atacante|meia|meio-campista|zagueiro|lateral|volante|goleiro|contratação|chegada))\b/i;
+const DUVIDA = /\b(candidat|descont|sócio|ingress|alvo|interesse|pode |deve |quer |sonda|negocia|tenta|mira|sonha|proposta|oferta|ex-reforço|kings league)/i;
+const reforcos = (merc.itens || []).filter((m) => m.tipo === 'chegada' && m.sujeito && !m.comissao && estado[m.id] && FECHOU.test(m.titulo || '') && !DUVIDA.test(m.titulo || ''));
 const semanaDe = (d) => { const x = new Date(d); x.setUTCDate(x.getUTCDate() - ((x.getUTCDay() + 6) % 7)); return x.toISOString().slice(0, 10); };   // a segunda-feira da semana
 
 const guarda = { estado: atual.estado, nomes, anresf: atual.anresf, vistos: atual.vistos, semana: atual.semana, merc: atual.merc };
