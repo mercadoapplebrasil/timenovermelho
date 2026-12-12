@@ -2,8 +2,9 @@ name: Atualizar lista da FIFA
 
 on:
   schedule:
-    # A FIFA atualiza a lista a cada 6 horas. Horários em UTC (= 22h23, 4h23, 10h23 e 16h23 de Brasília).
-    - cron: '23 1,7,13,19 * * *'
+    # A FIFA atualiza a lista a cada 6 horas. O GitHub atrasa e às vezes pula as execuções agendadas
+    # (em 11/12/2026 rodou só 2 das 4), então o robô é chamado a cada 2 horas, no minuto 23.
+    - cron: '23 */2 * * *'
   workflow_dispatch:
 
 permissions:
@@ -18,11 +19,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Baixar a lista direto da FIFA
         id: direto

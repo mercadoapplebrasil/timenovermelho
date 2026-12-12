@@ -225,7 +225,7 @@ function pagina(x) {
     blocoFifa = `<p>${N} não aparece na lista oficial da FIFA de clubes proibidos de registrar jogadores.</p>
     ${frase}
     ${punicoesAntigas(x)}
-    <p class="miudo">O robô do site confere a lista a cada 6 horas. <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">Lista oficial da FIFA</a></p>`;
+    <p class="miudo">O robô do site confere a lista várias vezes por dia. <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">Lista oficial da FIFA</a></p>`;
   }
 
   // Anresf
@@ -304,9 +304,9 @@ function pagina(x) {
   } else {
     faq.push([`${nome} pode contratar?`, `Sim. Sem punição em vigor, ${nome} registra reforços normalmente na janela de transferências.${mi ? ' Se não pagar a dívida cobrada pela Anresf, pode ser bloqueado.' : ''}`]);
     const fimQ = ultimoFim(x), ult = (x.passado || [])[0];
-    if (fimQ) faq.push([`Há quanto tempo ${nome} está sem transfer ban?`, `Desde ${fmtData(fimQ)}, quando a FIFA tirou a última punição${ult && ult.fim === fimQ && ult.motivo && ult.fonte !== 'robô do Time no Vermelho' ? ` (${ult.motivo})` : ''}. O site confere a lista da FIFA a cada 6 horas.`]);
+    if (fimQ) faq.push([`Há quanto tempo ${nome} está sem transfer ban?`, `Desde ${fmtData(fimQ)}, quando a FIFA tirou a última punição${ult && ult.fim === fimQ && ult.motivo && ult.fonte !== 'robô do Time no Vermelho' ? ` (${ult.motivo})` : ''}. O site confere a lista da FIFA várias vezes por dia.`]);
     else if (ult) faq.push([`${nome} já teve transfer ban?`, `Sim. O último transfer ban da FIFA que o site conhece é de ${ult.ano || fmtData(ult.inicio).slice(3)}${ult.motivo ? `, por ${ult.motivo}` : ''}. Hoje ${nome} não aparece na lista.`]);
-    else faq.push([`${nome} já teve transfer ban?`, `${passado.sem_registro?.[x.id] ? 'O site procurou no noticiário e não achou' : 'O site não tem registro de'} transfer ban da FIFA contra ${nome}. O robô confere a lista oficial a cada 6 horas e anota qualquer punição nova.`]);
+    else faq.push([`${nome} já teve transfer ban?`, `${passado.sem_registro?.[x.id] ? 'O site procurou no noticiário e não achou' : 'O site não tem registro de'} transfer ban da FIFA contra ${nome}. O robô confere a lista oficial várias vezes por dia e anota qualquer punição nova.`]);
   }
   faq.push(['O que é transfer ban?', 'É a punição que impede o clube de registrar jogadores novos. A FIFA aplica quando o clube deixa de pagar outro clube ou um jogador em negócio com o exterior. No Brasil, a Anresf, agência de fair play financeiro da CBF, também pode bloquear o registro.']);
   const blocoFaq = `<section class="bloco faq" id="perguntas" aria-labelledby="t-perguntas"><h2 id="t-perguntas">Perguntas</h2>
@@ -505,7 +505,7 @@ gravar('sobre/index.html', casca('Sobre o Time no Vermelho: fontes, atualizaçã
 <main class="wrap pag" id="conteudo">
   <section class="bloco" aria-labelledby="t-fontes"><h2 id="t-fontes">De onde vêm os dados</h2>
     <ul class="fontes">
-      <li><b>Punições da FIFA:</b> a <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">lista oficial de clubes proibidos de registrar jogadores</a>, conferida por um robô a cada 6 horas.</li>
+      <li><b>Punições da FIFA:</b> a <a href="https://knowledge.fifa.com/registration-bans" rel="nofollow">lista oficial de clubes proibidos de registrar jogadores</a>, conferida por um robô várias vezes por dia.</li>
       <li><b>Dívidas e atrasos:</b> o <a href="${esc(anresf.dividas.fonte_url)}" rel="nofollow">painel de solvência da Anresf</a>, a agência de fair play financeiro da CBF, revisado a cada nova publicação.</li>
       <li><b>Punições da Anresf:</b> decisões publicadas pela agência e noticiadas pela imprensa, com link para a fonte.</li>
       <li><b>Mercado:</b> manchetes do Google Notícias sobre os clubes punidos, sempre com link para o veículo que publicou.</li>

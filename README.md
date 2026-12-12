@@ -42,7 +42,7 @@ Tudo se atualiza sozinho, menos `data/anresf.json`.
 
 ## Robô
 
-`.github/workflows/atualizar-fifa.yml` roda 4 vezes por dia (22h23, 4h23, 10h23 e 16h23 de Brasília) e também pelo botão
+`.github/workflows/atualizar-fifa.yml` é chamado a cada 2 horas, no minuto 23 (o GitHub atrasa e pula parte das execuções agendadas; com 4 chamadas por dia só 2 rodavam), e também pelo botão
 **Run workflow** em Actions. Ordem: FIFA → mercado → páginas → imagens → salva no repositório se algo mudou.
 O GitHub Pages publica sozinho a cada commit.
 
