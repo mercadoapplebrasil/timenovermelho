@@ -928,7 +928,7 @@ html.nd-trava{overflow:hidden}
 @media(prefers-reduced-motion:reduce){#ntfDlg[open]{animation:none}#ntfDlg .nd-op input,#ntfDlg .nd-op input::after{transition:none}}
 </style>
 <script>/* Notificações: entrada no menu ou sino no topo, e painel para ligar, escolher os tipos e desligar, neste aparelho */(function(){
-var SITE="tnv",APP="Time no Vermelho",OPC=[["lista", "Lista da Fifa", "quando um clube entra ou sai do transfer ban"]],URL_AV="https://script.google.com/macros/s/AKfycbwTXmlf5700IKkkn9KEol27qTDa4AaQzSnj7fDVmZSCJBTBgXOPOsgkc29HC7PqpWewgQ/exec",CHAVE="BP3mwAw_Cx5-83M1JYOlnMAJ0fv8g3hyv7MVThqGEl4BeL98MdwdPLU9Um1q1laZitIfcnqsvvOGoZaqeN5eSPw",ENTRADA="menu",SYNC=true,CH="ntf-off-"+SITE,SAI="ntf-sai-"+SITE;
+var SITE="tnv",APP="Time no Vermelho",OPC=[["lista", "Lista da Fifa", "quando um clube entra, sai ou muda de punições no transfer ban"], ["anresf", "Anresf", "bloqueio novo, bloqueio que caiu e clube que entra na mira"], ["mercado", "Reforço em clube punido", "quando sai notícia de contratação em clube proibido de registrar"], ["semana", "Resumo da semana", "toda segunda: quantas punições e quem entrou ou saiu"]],URL_AV="https://script.google.com/macros/s/AKfycbwTXmlf5700IKkkn9KEol27qTDa4AaQzSnj7fDVmZSCJBTBgXOPOsgkc29HC7PqpWewgQ/exec",CHAVE="BP3mwAw_Cx5-83M1JYOlnMAJ0fv8g3hyv7MVThqGEl4BeL98MdwdPLU9Um1q1laZitIfcnqsvvOGoZaqeN5eSPw",ENTRADA="menu",SYNC=true,CH="ntf-off-"+SITE,SAI="ntf-sai-"+SITE;
 var D=document,H=D.documentElement,T=null;
 var SINO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>';
 var XIS='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
@@ -1025,6 +1025,31 @@ if(SYNC&&pode&&!(ios&&!app)&&Notification.permission==="granted"&&!ls(SAI))
  inscreve().then(function(x){marca(true);return post({acao:"entra",site:SITE,endpoint:x.endpoint});}).catch(function(){});
 })();</script>
 <!--/ntfcfg-->
+<!--ntf-time--><style>#ntfDlg .nt-box{margin-top:16px;padding-top:14px;border-top:1px solid var(--nd-ln)}#ntfDlg .nt-box b.nd-t{font-size:16px}#ntfDlg .nt-sel{width:100%;min-height:48px;margin-top:10px;padding:0 12px;border:1.5px solid var(--nd-ln);border-radius:12px;background:var(--nd-bg);color:inherit;font:inherit;font-size:16px}#ntfDlg .nt-ch{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}#ntfDlg .nt-ch button{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:0;border-radius:99px;background:var(--nd-cx);color:inherit;font:inherit;font-size:15px;font-weight:700;cursor:pointer}#ntfDlg .nt-ch button span{font-weight:400;opacity:.7}</style>
+<script>/* Notificações por time (12/12/2026, pedido do Vila): no painel de notificações, a pessoa escolhe até 5 times.
+   Sem time escolhido, recebe de todos. Com time, os avisos de clube só chegam quando citam um deles; o resumo da semana chega sempre.
+   A escolha fica neste aparelho (ntf-clubes-tnv) e vai para o script de notificações junto com o endereço de entrega. */(function(){
+var D=document,CH="ntf-clubes-tnv",MAX=5,URL_AV="https://script.google.com/macros/s/AKfycbwTXmlf5700IKkkn9KEol27qTDa4AaQzSnj7fDVmZSCJBTBgXOPOsgkc29HC7PqpWewgQ/exec",CL=null;
+function le(){try{var l=JSON.parse(localStorage.getItem(CH)||"[]");return Array.isArray(l)?l.filter(function(x){return /^[a-z0-9-]{2,24}$/.test(x);}).slice(0,MAX):[];}catch(e){return [];}}
+function guarda(l){try{localStorage.setItem(CH,JSON.stringify(l));}catch(e){}}
+function manda(l){if(!("serviceWorker" in navigator))return Promise.reject();
+ return navigator.serviceWorker.getRegistration().then(function(r){return r?r.pushManager.getSubscription():null;}).then(function(s){if(!s)throw 0;
+  return fetch(URL_AV,{method:"POST",mode:"no-cors",body:JSON.stringify({acao:"entra",site:"tnv",endpoint:s.endpoint,clubes:l})});});}
+function clubes(){if(CL)return Promise.resolve(CL);return fetch("/data/clubes.json").then(function(r){return r.json();}).then(function(j){CL=(j.clubes||[]).slice().sort(function(a,b){return a.nome.localeCompare(b.nome,"pt-BR");});return CL;});}
+function monta(op){if(op.parentNode.querySelector(".nt-box"))return;
+ var bx=D.createElement("div");bx.className="nt-box";bx.innerHTML='<b class="nd-t">Seus times</b><small>Escolha até '+MAX+' times para receber só os avisos deles. Sem escolher, você recebe de todos os clubes.</small><ul class="nt-ch"></ul><select class="nt-sel" aria-label="Adicionar um time"><option value="">Carregando os times…</option></select><p class="nd-s" role="status"></p>';
+ op.parentNode.insertBefore(bx,op.nextSibling);
+ var ul=bx.querySelector("ul"),sel=bx.querySelector("select"),st=bx.querySelector(".nd-s"),T;
+ function salva(l){guarda(l);pinta();st.textContent="Salvando…";clearTimeout(T);T=setTimeout(function(){manda(l).then(function(){st.textContent=l.length?"Salvo. Avisos de clube só dos seus times.":"Salvo. Você recebe de todos os clubes.";},function(){st.textContent="Não deu para salvar agora. Confira a internet e tente de novo.";});},450);}
+ function pinta(){var l=le();ul.innerHTML="";l.forEach(function(id){var c=(CL||[]).filter(function(x){return x.id===id;})[0],li=D.createElement("li"),b=D.createElement("button");b.type="button";b.setAttribute("aria-label","Tirar "+(c?c.nome:id));b.innerHTML="";b.appendChild(D.createTextNode(c?c.nome:id));var x=D.createElement("span");x.textContent="✕";b.appendChild(x);
+   b.addEventListener("click",function(){salva(le().filter(function(y){return y!==id;}));});li.appendChild(b);ul.appendChild(li);});
+  sel.innerHTML="";var o=D.createElement("option");o.value="";o.textContent=l.length>=MAX?"Limite de "+MAX+" times":(l.length?"Adicionar outro time…":"Todos os clubes (toque para escolher um time)");sel.appendChild(o);sel.disabled=l.length>=MAX;
+  (CL||[]).forEach(function(c){if(l.indexOf(c.id)>=0)return;var p=D.createElement("option");p.value=c.id;p.textContent=c.nome+(c.uf?" ("+c.uf+")":"");sel.appendChild(p);});}
+ sel.addEventListener("change",function(){var v=sel.value;if(!v)return;var l=le();if(l.indexOf(v)<0&&l.length<MAX)l.push(v);salva(l);});
+ clubes().then(function(){pinta();if(le().length)manda(le()).catch(function(){});},function(){sel.innerHTML='<option value="">Não deu para carregar os times</option>';});}
+function olha(){var op=D.querySelector("#ntfDlg .nd-op");if(op)monta(op);}
+new MutationObserver(olha).observe(D.documentElement,{childList:true,subtree:true});olha();
+})();</script><!--/ntf-time-->
 <!--xtr--><script src="/extras.js?v=5" defer></script>
 </body>
 </html>

@@ -65,3 +65,15 @@ em Rules › Redirect Rules, redirecionar tudo para `https://timenovermelho.com.
 - Anresf, Painel de Solvência: https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso/painel-de-solvencia
 - Anresf, monitoramento das transferências: https://www.anresf.org.br/pilares-do-ssf/solvencia-e-dividas-em-atraso
 - Bloqueios e prazos da Anresf: links dentro de `data/anresf.json`.
+
+## Notificações (12/12/2026)
+
+- O robô (`scripts/aviso-fifa.mjs`) grava o `aviso.json` quando há o que avisar, um aviso por execução, das 8h às 21h59:
+  `lista` (a lista da Fifa mudou), `anresf` (bloqueio novo, bloqueio que caiu, entrou ou saiu da mira; compara com `data/anresf.json`),
+  `mercado` (notícia de reforço em clube com punição em vigor; no máximo 2 por dia) e `semana` (resumo, na segunda-feira).
+- O campo `clubes` do aviso leva os ids dos clubes citados. Lista vazia = aviso geral.
+- No painel (Menu › Notificações) a pessoa liga e desliga cada tipo e escolhe até 5 times em "Seus times" (bloco `<!--ntf-time-->` do `index.html`;
+  fica em `ntf-clubes-tnv` no aparelho). Sem time escolhido, recebe de todos.
+- O filtro por time é feito no script de notificações (Apps Script "Avisos", versão 9: guarda `c_<inscrito>` e compara com `clubes` do aviso).
+  O código fica em `bolaoloteca/fonte/avisos-Codigo.gs.txt`.
+- O que já foi avisado fica no próprio `aviso.json` (`estado`, `anresf`, `vistos`, `semana`, `merc`): não apagar esses campos.
