@@ -199,6 +199,29 @@ button:active,.btn:active{transform:scale(.98)}
 .janela summary{cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:3px;min-height:36px;display:inline-flex;align-items:center}
 .aviso{font-size:14px;color:var(--mut);align-self:center}
 </style>
+<!--ultimas--><style>
+#ultimas{padding:26px 0 6px}
+.ult{display:grid;gap:14px}
+@media(min-width:760px){.ult{grid-template-columns:1fr 1fr}}
+.ult-c{border:1.5px solid var(--line);border-radius:18px;padding:16px 18px 8px;background:var(--bg)}
+.ult-c h2{margin:0 0 2px;font-size:20px;line-height:1.2;display:flex;align-items:center;gap:9px}
+.ult-c h2 i{width:12px;height:12px;border-radius:50%;flex:none;background:var(--red)}
+.ult-c.caiu h2 i{background:var(--ok)}
+.ult-c>p{margin:0 0 6px;font-size:14px;color:var(--mut)}
+.ult-l{list-style:none;margin:0;padding:0}
+.ult-l li{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:baseline;padding:10px 0;border-top:1px solid var(--line)}
+.ult-l time{font-size:13px;font-weight:700;color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}
+.ult-l a.cl{font-weight:800;text-decoration:none;color:inherit}
+.ult-l a.cl:hover{text-decoration:underline}
+.ult-l span{grid-column:2;font-size:14px;color:var(--mut);line-height:1.35}
+.ult-l span a{color:inherit}
+.ult-c.entrou .ult-l b{color:var(--red-txt)}.ult-c.caiu .ult-l b{color:var(--ok)}
+.ult-l li.vazio{display:block;color:var(--mut);font-size:15px}
+</style>
+<section id="ultimas" aria-label="Últimas mudanças na lista da FIFA"><div class="wrap"><div class="ult">
+  <div class="ult-c entrou"><h2><i aria-hidden="true"></i>Últimos transfer bans</h2><p>Os 5 clubes do Brasil que a FIFA puniu por último.</p><ol class="ult-l" id="ult-entrou"><li class="vazio">Carregando…</li></ol></div>
+  <div class="ult-c caiu"><h2><i aria-hidden="true"></i>Últimos que caíram</h2><p>Os 5 clubes que pagaram ou tiveram punição retirada por último.</p><ol class="ult-l" id="ult-caiu"><li class="vazio">Carregando…</li></ol></div>
+</div></div></section><!--/ultimas-->
 <section id="meu-time" aria-labelledby="t-meu">
   <div class="card">
     <div class="card-top">
@@ -573,6 +596,7 @@ function montar() {
   radar();
 
   HIST = hist.eventos || [];
+  ultimas();
   $('#hist-p').textContent = `O robô do site anota cada mudança no dia em que ela aparece na lista da FIFA. Antes de ${fmtData(hist.desde)}, valem as datas de início informadas pela própria FIFA.`;
   proibidos();
 
@@ -639,6 +663,27 @@ const outros = (m) => (m.outros ? `<span class="outros">e mais ${m.outros} ${pl(
 const itemMerc = (m, comClube) => `<li>
     <div class="meta"><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span>${comClube ? `<span class="cls">${(m.clubes || [m]).map((c) => `<a href="${esc(c.id)}/">${esc(c.nome)}</a>`).join(', ')}</span>` : ''}<span>${esc(m.fonte)} · ${quando(m.data)}</span>${outros(m)}</div>
     <a class="tit" href="${esc(m.link)}" target="_blank" rel="noopener">${esc(m.titulo)}</a></li>`;
+
+// Últimas mudanças (12/12/2026, pedido do Vila): 5 punições mais recentes e 5 que caíram por último.
+// As que caíram juntam o que o robô anotou (historico.json) com as antigas levantadas no noticiário (passado.json, campo fim).
+function ultimas() {
+  const link = (e) => (IDX.has(e.id) ? `<a class="cl" href="${esc(e.id)}/">${esc(e.nome)}</a>` : `<b class="cl">${esc(e.nome)}</b>`);
+  const li = (e, txt) => `<li><time datetime="${esc(e.data)}">${String(e.data).slice(0, 4) === String(new Date().getFullYear()) ? fmtData(e.data).slice(0, 5) : fmtData(e.data)}</time>${link(e)}<span>${txt}</span></li>`;
+  const ord = (a, b) => b.data.localeCompare(a.data);
+  const um = (l) => { const v = new Set(); return l.sort(ord).filter((e) => !v.has(e.id) && v.add(e.id)).slice(0, 5); };   // um por clube: a mudança mais recente de cada um
+  const ent = um(HIST.filter((e) => e.tipo === 'entrou' || e.tipo === 'nova'));
+  $('#ult-entrou').innerHTML = ent.map((e) => li(e, e.tipo === 'entrou'
+    ? `<b>Entrou na lista</b>${e.qtd > 1 ? ` com ${e.qtd} punições` : ''} · ${haDias(e.data)}`
+    : `<b>+${e.qtd} ${pl(e.qtd, 'punição', 'punições')}</b> · ${haDias(e.data)}`)).join('') || '<li class="vazio">Nenhuma punição nova registrada.</li>';
+  const cai = HIST.filter((e) => e.tipo === 'saiu' || e.tipo === 'caiu').map((e) => ({ ...e }));
+  for (const [id, l] of Object.entries((D.passado && D.passado.clubes) || {})) for (const p of l) {
+    if (!p.fim || cai.some((e) => e.id === id && e.data === p.fim)) continue;
+    const x = IDX.get(id); cai.push({ data: p.fim, id, nome: x ? x.nome : id, tipo: 'passado', motivo: p.motivo, fonte: p.fonte, link: p.link });
+  }
+  $('#ult-caiu').innerHTML = um(cai).map((e) => li(e, e.tipo === 'saiu' ? `<b>Saiu da lista</b> · ${haDias(e.data)}`
+    : e.tipo === 'caiu' ? `<b>${e.qtd} ${pl(e.qtd, 'punição retirada', 'punições retiradas')}</b> · ${haDias(e.data)}`
+    : `<b>Punição retirada</b>${e.motivo ? ` · ${esc(e.motivo)}` : ''}${e.link ? ` · <a href="${esc(e.link)}" target="_blank" rel="noopener nofollow">${esc(e.fonte || 'fonte')}</a>` : ''}`)).join('') || '<li class="vazio">Nenhuma punição retirada registrada.</li>';
+}
 
 const textoHist = (e) => ({
   entrou: `${e.nome} entrou na lista da FIFA${e.qtd > 1 ? ` com ${e.qtd} punições` : ''}`,

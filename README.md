@@ -77,3 +77,8 @@ em Rules › Redirect Rules, redirecionar tudo para `https://timenovermelho.com.
 - O filtro por time é feito no script de notificações (Apps Script "Avisos", versão 9: guarda `c_<inscrito>` e compara com `clubes` do aviso).
   O código fica em `bolaoloteca/fonte/avisos-Codigo.gs.txt`.
 - O que já foi avisado fica no próprio `aviso.json` (`estado`, `anresf`, `vistos`, `semana`, `merc`): não apagar esses campos.
+
+## Últimas mudanças no topo (12/12/2026)
+
+- Bloco `<!--ultimas-->` do `index.html`, entre a manchete escura e "E o seu time?": "Últimos transfer bans" (5 clubes punidos por último) e "Últimos que caíram" (5 clubes que pagaram ou tiveram punição retirada por último), um clube por linha, com link para a página dele.
+- Sai de `data/historico.json` (o que o robô anota) e, nas que caíram, também de `data/passado.json` (campo `fim`, com motivo e fonte). Atualiza sozinho.
