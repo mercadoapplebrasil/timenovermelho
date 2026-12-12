@@ -530,7 +530,7 @@ if (!existsSync(arq('privacidade/'))) mkdirSync(arq('privacidade/'), { recursive
 gravar('privacidade/index.html', casca('Privacidade | Time no Vermelho', 'O que o Time no Vermelho guarda no seu navegador, quais serviços de terceiros ele usa e o que muda para você.', `${SITE}privacidade/`, '../', `<section class="hero" aria-labelledby="manchete"><div class="wrap">
   <nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › Privacidade</nav>
   <h1 id="manchete">Privacidade</h1>
-  <p class="resposta">O Time no Vermelho não pede cadastro, não tem formulário, não usa cookies de rastreamento nem ferramentas de análise ou de anúncios.</p>
+  <p class="resposta">O Time no Vermelho não pede cadastro, não tem formulário, não usa cookies de rastreamento nem anúncios.</p>
 </div></section>
 <main class="wrap pag" id="conteudo">
   <section class="bloco" aria-labelledby="t-nav"><h2 id="t-nav">O que fica no seu navegador</h2>
@@ -541,7 +541,7 @@ gravar('privacidade/index.html', casca('Privacidade | Time no Vermelho', 'O que 
   </section>
   <section class="bloco" aria-labelledby="t-terc"><h2 id="t-terc">Serviços de terceiros</h2>
     <ul class="fontes">
-      <li><b>Hospedagem:</b> o site fica no GitHub Pages. Como em qualquer hospedagem, o GitHub recebe seu endereço IP e dados técnicos do acesso (a página pedida e o navegador).</li>
+      <li><b>Hospedagem:</b> o site fica no GitHub Pages. Como em qualquer hospedagem, o GitHub recebe seu endereço IP e dados técnicos do acesso (a página pedida e o navegador).</li><li><b>Contagem de visitas:</b> o site usa o Cloudflare Web Analytics para contar visitas, páginas abertas e de onde o acesso veio. Ele não usa cookies e não identifica quem você é; a Cloudflare recebe seu endereço IP e dados técnicos do acesso.</li>
       <li><b>Fontes de letra:</b> vêm do Google Fonts, então o Google recebe seu endereço IP quando a fonte é carregada.</li>
       <li><b>Links:</b> notícias, fontes e lojas levam a outros sites, que têm regras próprias. Quando um link é de afiliado, a página avisa: o site ganha uma comissão se você comprar, sem custo a mais para você.</li>
     </ul>
