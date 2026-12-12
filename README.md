@@ -2,7 +2,7 @@
 
 Site de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores
 (transfer ban) pela FIFA e pela Anresf, e quanto cada clube das Séries A e B deve.
-Tudo se atualiza sozinho, menos `data/anresf.json`.
+Tudo se atualiza sozinho, menos os arquivos manuais: `data/anresf.json`, `data/passado.json`, `data/series.json` e `data/loja.json`.
 
 ## Páginas
 
@@ -17,7 +17,7 @@ Tudo se atualiza sozinho, menos `data/anresf.json`.
 
 - Base neutra (branco/cinza no claro, quase preto no escuro) e manchete escura de placar de estádio.
 - Vermelho só para alarme: proibido, atraso, punição. Âmbar para "na mira" e negociação. Verde para "sem punição" e "sem atraso".
-- Os tokens ficam no `:root` de `index.html` e de `clube.css` (`--red`, `--red-txt`, `--red-soft`, `--amber`, `--ok`…); a imagem de compartilhamento usa as mesmas cores (`gerar-imagens.mjs`, `VERSAO = 'v2'`).
+- Os tokens ficam no `:root` de `index.html` e de `clube.css` (`--red`, `--red-txt`, `--red-soft`, `--amber`, `--ok`…); a imagem de compartilhamento usa as mesmas cores (`gerar-imagens.mjs`, `VERSAO = 'v2-marca2'`).
 
 ## Dados (`data/`)
 
@@ -43,7 +43,7 @@ Tudo se atualiza sozinho, menos `data/anresf.json`.
 ## Robô
 
 `.github/workflows/atualizar-fifa.yml` é chamado a cada 2 horas, no minuto 23 (o GitHub atrasa e pula parte das execuções agendadas; com 4 chamadas por dia só 2 rodavam), e também pelo botão
-**Run workflow** em Actions. Ordem: FIFA → mercado → páginas → imagens → salva no repositório se algo mudou.
+**Run workflow** em Actions. Ordem: FIFA → mercado → páginas → imagens → notificação → salva no repositório se algo mudou.
 O GitHub Pages publica sozinho a cada commit.
 
 ## Infraestrutura

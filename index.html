@@ -518,8 +518,8 @@ async function carregar() {
   const [fifa, anresf, hist] = await Promise.all(['fifa', 'anresf', 'historico'].map((n) =>
     fetch(`data/${n}.json${q}`, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error(n); return r.json(); })));
   const opcional = (n) => fetch(`data/${n}.json${q}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  const [merc, transf, passado, clubes] = await Promise.all([opcional('mercado'), opcional('transferencias'), opcional('passado'), opcional('clubes')]);
-  D = { fifa, anresf, hist, merc: merc || { itens: [] }, transf, passado, clubes };
+  const [merc, passado, clubes] = await Promise.all([opcional('mercado'), opcional('passado'), opcional('clubes')]);
+  D = { fifa, anresf, hist, merc: merc || { itens: [] }, passado, clubes };
   indexar();
   montar();
 }
@@ -531,7 +531,7 @@ function indexar() {
   const ordem = [...D.anresf.dividas.clubes].sort((a, b) => b.valor - a.valor);
   for (const c of ordem) { const x = pega(c.id, c.nome, c.uf); x.divida = c; x.rank = 1 + ordem.filter((o) => o.valor > c.valor).length; }
   for (const p of D.anresf.punicoes) (pega(p.id, p.nome, p.uf).anresf ||= []).push(p);
-  for (const c of D.anresf.na_mira.clubes) { const x = pega(c.id, c.nome, c.uf); if (c.quitou) x.miraPaga = c; else x.mira = c; }
+  for (const c of (D.anresf.na_mira && D.anresf.na_mira.clubes) || []) { const x = pega(c.id, c.nome, c.uf); if (c.quitou) x.miraPaga = c; else x.mira = c; }
   for (const c of (D.clubes && D.clubes.clubes) || []) pega(c.id, c.nome, c.uf).serie = c.serie;
   for (const [id, l] of Object.entries((D.passado && D.passado.clubes) || {})) { const x = IDX.get(id); if (x) x.passado = [...l]; }
   for (const e of D.hist.eventos || []) if (e.tipo === 'saiu') { const x = IDX.get(e.id); if (x) (x.passado ||= []).push({ fim: e.data }); }
@@ -540,11 +540,15 @@ function indexar() {
 // Há quanto tempo o clube está sem transfer ban (última punição que caiu, com data completa).
 const ultimoFim = (x) => (x.passado || []).map((p) => p.fim).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d || '')).sort().pop() || null;
 const diasDesde = (iso) => { const [y, m, d] = iso.split('-').map(Number); const t = new Date(); return Math.max(0, Math.round((Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) - Date.UTC(y, m - 1, d)) / 864e5)); };
+// Só manchete que fala claramente de contratação fechada acende o alerta "Contratou, mas não pode registrar"
+// (as mesmas duas regras em scripts/aviso-fifa.mjs, scripts/gerar-paginas.mjs e index.html).
+const FECHOU = /\b(contrata|contratou|contratação|reforço|reforços|assina com|assinou com|anuncia (o |a )?(atacante|meia|meio-campista|zagueiro|lateral|volante|goleiro|contratação|chegada))\b/i;
+const DUVIDA = /\b(candidat|descont|sócio|ingress|alvo|interesse|pode |deve |quer |sonda|negocia|tenta|mira|sonha|proposta|oferta|ex-reforço|kings league)/i;
 const duracao = (d) => {
-  if (d < 60) return `${d} ${pl(d, 'dia', 'dias')}`;
+  if (d < 61) return `${d} ${pl(d, 'dia', 'dias')}`;
   const m = Math.floor(d / 30.44);
-  if (m < 12) return `${m} meses`;
-  const a = Math.floor(m / 12), r = m % 12;
+  if (d < 365) return `${Math.min(m, 11)} meses`;
+  const a = Math.max(1, Math.floor(d / 365.25)), r = Math.max(0, m - a * 12) % 12;
   return `${a} ${pl(a, 'ano', 'anos')}${r ? ` e ${r} ${pl(r, 'mês', 'meses')}` : ''}`;
 };
 
@@ -586,10 +590,11 @@ function montar() {
   $('#proib-p').textContent = `${idsFifa.size} na lista da FIFA, com ${fifa.total_brasil} punições em vigor (${Number(fifa.total_mundo).toLocaleString('pt-BR')} no mundo)${soAn ? `, e ${soAn} ${pl(soAn, 'bloqueado', 'bloqueados')} pela Anresf, a agência da CBF` : ''}. Toque no clube para ver a página dele.`;
   LINHAS_PROIB = linhas;
 
-  const nm = anresf.na_mira;
-  const venc = dia(nm.notificados_em); venc.setDate(venc.getDate() + nm.prazo_dias);
+  const nm = anresf.na_mira && anresf.na_mira.clubes ? anresf.na_mira : { clubes: [] };
+  $('#mira-box').hidden = !nm.clubes.length;
+  const venc = dia(nm.notificados_em || fifa.verificado_em || new Date().toISOString().slice(0, 10)); venc.setDate(venc.getDate() + (nm.prazo_dias || 0));
   const ativos = nm.clubes.filter((c) => !c.quitou), pagos = nm.clubes.filter((c) => c.quitou);
-  $('#mira-p').innerHTML = `${esc(nm.texto)} Notificados em ${fmtData(nm.notificados_em)}; o prazo venceu por volta de ${venc.toLocaleDateString('pt-BR')}. <a class="link" href="${esc(nm.fonte_url)}">Fonte: ${esc(nm.fonte)}</a>`;
+  $('#mira-p').innerHTML = nm.clubes.length === 0 ? '' : `${esc(nm.texto)} Notificados em ${fmtData(nm.notificados_em)}; o prazo ${venc < new Date() ? 'venceu' : 'vence'} por volta de ${venc.toLocaleDateString('pt-BR')}. <a class="link" href="${esc(nm.fonte_url)}">Fonte: ${esc(nm.fonte)}</a>`;
   MIRA = { ativos, pagos, idsAn };
 
   dividas();
@@ -750,7 +755,8 @@ function radar() {
 }
 
 function lerHash() {
-  const h = decodeURIComponent(location.hash.slice(1));
+  let h = '';
+  try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) { return null; }
   return IDX.has(h) ? h : null;
 }
 
@@ -784,7 +790,7 @@ function escolher(id) {
   const proibido = !!(f || an);
   const noticias = (D.merc.itens || []).filter((m) => m.id === id);
   if (noticias.length) {
-    const reforco = proibido && noticias.some((m) => m.tipo === 'chegada' && m.sujeito && !m.comissao);
+    const reforco = proibido && noticias.some((m) => m.tipo === 'chegada' && m.sujeito && !m.comissao && FECHOU.test(m.titulo || '') && !DUVIDA.test(m.titulo || ''));
     linhas.push(['Mercado', `${reforco ? '<p class="alerta"><b>Contratou, mas não pode registrar.</b> Com punição em vigor, reforço novo só é inscrito depois que todas caírem.</p>' : ''}<p><a class="link" href="${esc(id)}/#mercado">${noticias.length} ${pl(noticias.length, 'manchete', 'manchetes')} no radar de mercado</a></p>`]);
   }
   const selo = proibido ? '<span class="selo">Proibido de registrar</span>' : mi ? '<span class="selo mira">Na mira</span>' : '<span class="selo ok">Sem punição</span>';

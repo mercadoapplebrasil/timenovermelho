@@ -83,11 +83,15 @@ for (const x of IDX.values()) if (x.passado) x.passado.sort((a, b) => String(b.f
 const diaUTC = (iso) => { const [y, m, d] = String(iso).slice(0, 10).split('-').map(Number); return Date.UTC(y, m - 1, d); };
 const diasDesde = (iso) => Math.max(0, Math.round((diaUTC(hoje) - diaUTC(iso)) / 86400000));
 const ultimoFim = (x) => (x.passado || []).map((p) => p.fim).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d || '')).sort().pop() || null;
+// Só manchete que fala claramente de contratação fechada acende o alerta "Contratou, mas não pode registrar"
+// (as mesmas duas regras em scripts/aviso-fifa.mjs, scripts/gerar-paginas.mjs e index.html).
+const FECHOU = /\b(contrata|contratou|contratação|reforço|reforços|assina com|assinou com|anuncia (o |a )?(atacante|meia|meio-campista|zagueiro|lateral|volante|goleiro|contratação|chegada))\b/i;
+const DUVIDA = /\b(candidat|descont|sócio|ingress|alvo|interesse|pode |deve |quer |sonda|negocia|tenta|mira|sonha|proposta|oferta|ex-reforço|kings league)/i;
 const duracao = (d) => {
-  if (d < 60) return `${d} ${pl(d, 'dia', 'dias')}`;
+  if (d < 61) return `${d} ${pl(d, 'dia', 'dias')}`;
   const m = Math.floor(d / 30.44);
-  if (m < 12) return `${m} meses`;
-  const a = Math.floor(m / 12), r = m % 12;
+  if (d < 365) return `${Math.min(m, 11)} meses`;
+  const a = Math.max(1, Math.floor(d / 365.25)), r = Math.max(0, m - a * 12) % 12;
   return `${a} ${pl(a, 'ano', 'anos')}${r ? ` e ${r} ${pl(r, 'mês', 'meses')}` : ''}`;
 };
 // Lista das punições anteriores, com fonte.
@@ -261,7 +265,7 @@ function pagina(x) {
   const acompanhado = (merc.clubes || []).includes(x.id);
   const noticias = (merc.itens || []).filter((m) => m.id === x.id);
   if (noticias.length || acompanhado) {
-    const reforco = ban && noticias.some((m) => m.tipo === 'chegada' && m.sujeito && !m.comissao);
+    const reforco = ban && noticias.some((m) => m.tipo === 'chegada' && m.sujeito && !m.comissao && FECHOU.test(m.titulo || '') && !DUVIDA.test(m.titulo || ''));
     const lisM = noticias.slice(0, 10).map((m) => `<li><span><span class="tag ${esc(m.tipo)}">${esc(ROT[m.tipo] || m.tipo)}</span></span><a class="tit" href="${esc(m.link)}" rel="nofollow noopener" target="_blank">${esc(m.titulo)}</a><small>${esc(m.fonte)} · ${fmtData(m.data)}${m.outros ? ` · e mais ${m.outros} ${pl(m.outros, 'veículo', 'veículos')}` : ''}</small></li>`);
     const restoM = lisM.slice(3);
     blocoMerc = `<section class="bloco" id="mercado" aria-labelledby="t-mercado"><h2 id="t-mercado">Mercado</h2>
@@ -297,7 +301,7 @@ function pagina(x) {
       const q = f.ate_quitar || 0, tres = n - q;
       if (q === n) quando.push(`${n === 1 ? 'A punição da FIFA só cai' : `As ${n} punições da FIFA só caem`} quando ${nome} pagar ou fizer acordo com quem está cobrando.`);
       else if (q === 0) quando.push(`${n === 1 ? 'A punição da FIFA dura' : `Cada uma das ${n} punições da FIFA dura`} até 3 janelas de transferência e cai antes se ${nome} pagar ou fizer acordo com quem está cobrando.`);
-      else quando.push(`${q} das ${n} punições da FIFA só caem com o pagamento ou um acordo. ${tres === 1 ? 'A outra dura' : `As outras ${tres} duram`} até 3 janelas e também caem antes se a dívida for paga.`);
+      else quando.push(`${q} das ${n} punições da FIFA só ${pl(q, 'cai', 'caem')} com o pagamento ou um acordo. ${tres === 1 ? 'A outra dura' : `As outras ${tres} duram`} até 3 janelas e também caem antes se a dívida for paga.`);
     }
     for (const p of an) quando.push(`O bloqueio da Anresf cai quando ${nome} quitar a dívida com ${p.credor}.`);
     quando.push('O registro de reforços só volta quando todas as punições caírem.');
@@ -498,7 +502,7 @@ gravar('404.html', casca('Página não encontrada | Time no Vermelho', 'Página 
 </main>`));
 
 if (!existsSync(arq('sobre/'))) mkdirSync(arq('sobre/'), { recursive: true });
-gravar('sobre/index.html', casca('Sobre o Time no Vermelho: fontes, atualização e privacidade', 'De onde vêm os dados do Time no Vermelho, como o site se atualiza sozinho e o que ele guarda no seu navegador.', `${SITE}sobre/`, '../', `<section class="hero" aria-labelledby="manchete"><div class="wrap">
+const mudouSobre = gravar('sobre/index.html', casca('Sobre o Time no Vermelho: fontes, atualização e privacidade', 'De onde vêm os dados do Time no Vermelho, como o site se atualiza sozinho e o que ele guarda no seu navegador.', `${SITE}sobre/`, '../', `<section class="hero" aria-labelledby="manchete"><div class="wrap">
   <nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › Sobre</nav>
   <h1 id="manchete">Sobre o Time no Vermelho</h1>
   <p class="resposta">Site independente de torcedor que mostra quais clubes brasileiros estão proibidos de registrar jogadores e quanto cada um deve.</p>
@@ -518,7 +522,7 @@ gravar('sobre/index.html', casca('Sobre o Time no Vermelho: fontes, atualizaçã
     <p>A FIFA não divulga quem está cobrando cada punição. Quando a imprensa revela o credor, o site mostra com link para a notícia.</p>
   </section>
   <section class="bloco" aria-labelledby="t-priv"><h2 id="t-priv">Privacidade</h2>
-    <p>O site não pede cadastro e não usa cookies de rastreamento. Só guarda, no seu navegador, o tema e o time que você escolheu. Veja o texto completo em <a href="../privacidade/">Privacidade</a>.</p>
+    <p>O site não pede cadastro e não usa cookies de rastreamento. Só guarda, no seu navegador, o tema, o time que você escolheu, as seções que você deixou abertas ou fechadas e, se você ativar, a sua escolha de notificações. Veja o texto completo em <a href="../privacidade/">Privacidade</a>.</p>
   </section>
   <section class="bloco" aria-labelledby="t-indep"><h2 id="t-indep">Independência</h2>
     <p>O Time no Vermelho não tem ligação com FIFA, CBF, Anresf ou clubes. Os dados são públicos e cada página indica a fonte.</p>
@@ -527,14 +531,14 @@ gravar('sobre/index.html', casca('Sobre o Time no Vermelho: fontes, atualizaçã
 
 // Página de Privacidade: texto único, com o mesmo visual das outras.
 if (!existsSync(arq('privacidade/'))) mkdirSync(arq('privacidade/'), { recursive: true });
-gravar('privacidade/index.html', casca('Privacidade | Time no Vermelho', 'O que o Time no Vermelho guarda no seu navegador, quais serviços de terceiros ele usa e o que muda para você.', `${SITE}privacidade/`, '../', `<section class="hero" aria-labelledby="manchete"><div class="wrap">
+const mudouPriv = gravar('privacidade/index.html', casca('Privacidade | Time no Vermelho', 'O que o Time no Vermelho guarda no seu navegador, quais serviços de terceiros ele usa e o que muda para você.', `${SITE}privacidade/`, '../', `<section class="hero" aria-labelledby="manchete"><div class="wrap">
   <nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › Privacidade</nav>
   <h1 id="manchete">Privacidade</h1>
   <p class="resposta">O Time no Vermelho não pede cadastro, não tem formulário, não usa cookies de rastreamento nem anúncios.</p>
 </div></section>
 <main class="wrap pag" id="conteudo">
   <section class="bloco" aria-labelledby="t-nav"><h2 id="t-nav">O que fica no seu navegador</h2>
-    <p>Duas preferências, guardadas só no seu aparelho: o tema (claro ou escuro) e o time que você escolheu, para abrir direto nele na próxima visita. Elas não são enviadas para ninguém. Para apagar, limpe os dados do site nas configurações do navegador.</p>
+    <p>Só preferências, guardadas no seu aparelho: o tema (claro ou escuro), o time que você escolheu, para abrir direto nele na próxima visita, e quais seções você deixou abertas ou fechadas. Se você ativar as notificações, fica também a sua escolha de assuntos e de clubes. O tema, o time e as seções não são enviados para ninguém. Para apagar, limpe os dados do site nas configurações do navegador.</p>
   </section>
   <section class="bloco" aria-labelledby="t-ntf"><h2 id="t-ntf">Notificações (opcional)</h2>
     <p>Só começam se você tocar em ativar, em Menu › Notificações. Elas avisam quando a lista da Fifa muda, quando a Anresf bloqueia ou libera um clube, quando sai notícia de reforço em clube punido e, na segunda-feira, trazem o resumo da semana. Você pode escolher os tipos e até 5 times para acompanhar. Para entregar, o seu navegador manda ao serviço do site (um script do Google Apps Script) o endereço de entrega do aparelho, os tipos e os times que você escolheu; as escolhas ficam guardadas também no seu aparelho. Não guardamos nome, telefone, e-mail nem localização. Para parar, toque em Desligar neste aparelho, no mesmo lugar.</p>
@@ -560,7 +564,7 @@ function situacao(x) {
     const f = x.fifa, an = x.anresf || [];
     return ['proibido', 'Proibido', f ? `FIFA: ${f.punicoes} ${pl(f.punicoes, 'punição', 'punições')} desde ${fmtData(f.desde)}` : `Anresf: bloqueado desde ${fmtData(an[0].anunciado)}`];
   }
-  if (x.mira) return ['mira', 'Na mira', `Prazo da Anresf para pagar venceu em ${fmtData(somaDias(anresf.na_mira.notificados_em, anresf.na_mira.prazo_dias))}`];
+  if (x.mira) return ['mira', 'Na mira', `Prazo da Anresf para pagar ${somaDias(anresf.na_mira.notificados_em, anresf.na_mira.prazo_dias) < hoje ? 'venceu' : 'vence'} em ${fmtData(somaDias(anresf.na_mira.notificados_em, anresf.na_mira.prazo_dias))}`];
   const fim = ultimoFim(x);
   if (fim) return ['livre', 'Livre', `Há <!--v-->${duracao(diasDesde(fim))}<!--/v--> sem transfer ban`];
   const ult = (x.passado || [])[0];
@@ -587,8 +591,8 @@ const ultima = urls.reduce((m, [, d]) => (d > m ? d : m), anteriores.get(SITE) |
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${SITE}</loc><lastmod>${ultima}</lastmod></url>
-  <url><loc>${SITE}sobre/</loc><lastmod>${anteriores.get(`${SITE}sobre/`) || hoje}</lastmod></url>
-  <url><loc>${SITE}privacidade/</loc><lastmod>${anteriores.get(`${SITE}privacidade/`) || hoje}</lastmod></url>
+  <url><loc>${SITE}sobre/</loc><lastmod>${(!mudouSobre && anteriores.get(`${SITE}sobre/`)) || hoje}</lastmod></url>
+  <url><loc>${SITE}privacidade/</loc><lastmod>${(!mudouPriv && anteriores.get(`${SITE}privacidade/`)) || hoje}</lastmod></url>
 ${urls.map(([u, d]) => `  <url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}
 </urlset>
 `;

@@ -31,17 +31,23 @@ jobs:
         run: node scripts/atualizar-fifa.mjs
 
       - name: Plano B - baixar pela página da FIFA num navegador
+        id: planob
         if: steps.direto.outcome == 'failure'
         run: |
           npm install --no-save playwright@1.49.1
           npx playwright install --with-deps chromium
           node scripts/atualizar-fifa.mjs --navegador
 
+      # Mercado, páginas e "Salvar" rodam mesmo se a FIFA falhar: os contadores de dias e as edições manuais não esperam.
       - name: Radar de mercado (manchetes dos clubes punidos e lista da Anresf)
+        id: mercado
+        if: always()
         continue-on-error: true
         run: node scripts/atualizar-mercado.mjs
 
       - name: Gerar as páginas de cada clube e o sitemap
+        id: paginas
+        if: always()
         continue-on-error: true
         run: node scripts/gerar-paginas.mjs
 
@@ -59,6 +65,7 @@ jobs:
         run: node scripts/aviso-fifa.mjs
 
       - name: Salvar no site se algo mudou
+        if: always()
         run: |
           git config user.name "robo-time-no-vermelho"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -68,4 +75,10 @@ jobs:
             exit 0
           fi
           git commit -m "Lista da FIFA conferida em $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M')"
-          git push
+          # outra sessão pode ter publicado no meio: rebase e tenta de novo
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 10; done
+          exit 1
+
+      - name: Falhar se o mercado ou as páginas quebraram (para o aviso do GitHub chegar)
+        if: always() && (steps.mercado.outcome == 'failure' || steps.paginas.outcome == 'failure')
+        run: exit 1

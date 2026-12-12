@@ -26,7 +26,7 @@ const BUSCA = {
   corinthians: ['"Corinthians"', /corinthians|timao/],
   amazonas: ['"Amazonas FC" OR "Amazonas" futebol', /amazonas/],
   santos: ['"Santos" futebol', /\bsantos\b|\bpeixe\b/],
-  gremio: ['"Grêmio"', /gremio(?! (prudente|novorizontino|barueri|anapolis|osasco|maringa|sao carlense|esportivo|desportivo))/],
+  gremio: ['"Grêmio"', /gremio(?![- ](prudente|novorizontino|barueri|anapolis|osasco|maringa|sao[- ]carlense|esportivo|desportivo))/],
   internacional: ['"Internacional" OR "Inter" Colorado', /internacional|\binter\b|colorado/],
   fortaleza: ['"Fortaleza" futebol', /fortaleza|leao do pici/],
   sport: ['"Sport" Recife', /\bsport\b/],
@@ -192,6 +192,8 @@ async function radar() {
   const clubes = clubesMonitorados(fifa, anresf);
   const local = process.env.MERCADO_ARQUIVO ? JSON.parse(await readFile(process.env.MERCADO_ARQUIVO, 'utf8')) : null;
   const itens = [];
+  let antes = { itens: [] };
+  try { antes = JSON.parse(await readFile(ARQ_MERCADO, 'utf8')); } catch (e) { /* primeira vez */ }
   let falhas = 0;
   for (const c of clubes) {
     const busca = BUSCA[c.id];
@@ -206,6 +208,8 @@ async function radar() {
       itens.push(...filtrar(c, brutos, limite));
     } catch (e) {
       falhas += 1;
+      // a busca deste clube falhou: ficam as manchetes que já estavam no radar, em vez de "nenhuma manchete"
+      itens.push(...(antes.itens || []).filter((m) => m.id === c.id && m.data >= limite));
       console.error(`  ${c.nome}: ${e.message}`);
     }
     if (!local) await new Promise((ok) => setTimeout(ok, 2000));

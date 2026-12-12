@@ -169,6 +169,12 @@ async function main() {
     throw new Error('A lista veio sem nenhum clube do Brasil. Parece erro da FIFA; nada foi gravado.');
   }
 
+  // Lista que encolhe demais de uma leitura para a outra é resposta parcial da FIFA, não perdão em massa.
+  if (!process.env.FIFA_ARQUIVO && !process.env.FORCAR && anterior && anterior.total_mundo > 0
+    && (todos.length < anterior.total_mundo * 0.7 || brasil.length < (anterior.total_brasil || 0) * 0.5)) {
+    throw new Error(`Lista da FIFA encolheu demais (${todos.length} itens, ${brasil.length} do Brasil; antes ${anterior.total_mundo} e ${anterior.total_brasil}). Nada foi gravado. Se for verdade, rode com FORCAR=1.`);
+  }
+
   const { iso, dia } = agora();
   const clubes = montarClubes(brasil);
   const mudou = !anterior || JSON.stringify(anterior.clubes) !== JSON.stringify(clubes);
