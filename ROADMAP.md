@@ -22,6 +22,7 @@ Atualizado em 09/12/2026.
 - [ ] Atualizar data/anresf.json quando a Anresf publicar algo novo (manual)
 - [ ] Conferir data/series.json sempre que as divisões de 2027 mudarem
 - [ ] Links de afiliado do Mercado Livre na Loja do Torcedor, pela conta da loja (decidido em 08/12)
+  - [x] Palmeiras: link da camisa 26/27 (12/12/2026). Faltam os outros clubes: colar o link de cada um em `data/loja.json`.
 - [ ] Hospedar as fontes no próprio site (hoje vêm do Google Fonts): mais rápido e sem enviar o IP do visitante ao Google
 
 ## Depois

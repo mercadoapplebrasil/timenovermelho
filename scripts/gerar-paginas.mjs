@@ -143,6 +143,7 @@ function blocoLoja(x) {
   }
   const mlAf = (loja.mercadolivre_links || {})[x.id];
   links.push({ rotulo: mlAf ? 'Camisa no Mercado Livre' : 'Ver no Mercado Livre', url: mlAf || `https://lista.mercadolivre.com.br/${termo.replace(/\s+/g, '-')}`, af: !!mlAf });
+  links.sort((a, b) => Number(b.af) - Number(a.af));   // link de afiliado vem primeiro (botão cheio)
   const algumAf = links.some((l) => l.af);
   return `<section class="bloco" id="loja" aria-labelledby="t-loja"><h2 id="t-loja">Loja do torcedor</h2>
     <p>Camisa e produtos do ${esc(x.nome)} para comprar online.</p>
