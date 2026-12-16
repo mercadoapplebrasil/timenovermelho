@@ -2,6 +2,15 @@
   "desde": "2026-12-07",
   "eventos": [
     {
+      "data": "2026-12-16",
+      "tipo": "nova",
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "uf": "AM",
+      "qtd": 4,
+      "origem": "robo"
+    },
+    {
       "data": "2026-12-14",
       "tipo": "nova",
       "id": "amazonas",
