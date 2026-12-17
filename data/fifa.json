@@ -1,10 +1,10 @@
 {
   "fonte": "FIFA Registration Ban List",
   "fonte_url": "https://knowledge.fifa.com/registration-bans",
-  "verificado_em": "2026-12-16T16:57:30-03:00",
-  "mudou_em": "2026-12-16T06:52:59-03:00",
-  "total_mundo": 1458,
-  "total_brasil": 42,
+  "verificado_em": "2026-12-16T22:27:39-03:00",
+  "mudou_em": "2026-12-16T22:27:39-03:00",
+  "total_mundo": 1478,
+  "total_brasil": 43,
   "clubes": [
     {
       "id": "amazonas",
@@ -158,12 +158,17 @@
       "nome_fifa": "Internacional - RS",
       "nome_local": "Sport Club Internacional",
       "nota": "",
-      "punicoes": 4,
+      "punicoes": 5,
       "ate_quitar": 0,
       "feminino": 0,
       "desde": "2026-08-25",
-      "ultima": "2026-11-13",
+      "ultima": "2026-12-16",
       "lista": [
+        {
+          "inicio": "2026-12-16",
+          "periodos": "3",
+          "publico": "Masculino"
+        },
         {
           "inicio": "2026-11-13",
           "periodos": "3",

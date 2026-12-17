@@ -11,6 +11,15 @@
       "origem": "robo"
     },
     {
+      "data": "2026-12-16",
+      "tipo": "nova",
+      "id": "internacional",
+      "nome": "Internacional",
+      "uf": "RS",
+      "qtd": 1,
+      "origem": "robo"
+    },
+    {
       "data": "2026-12-14",
       "tipo": "nova",
       "id": "amazonas",
