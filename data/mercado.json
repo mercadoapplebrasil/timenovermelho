@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-17T13:41:53-03:00",
+  "atualizado_em": "2026-12-17T19:14:52-03:00",
   "clubes": [
     "amazonas",
     "corinthians",
@@ -24,13 +24,61 @@
       "id": "atletico-go",
       "nome": "Atlético-GO",
       "data": "2026-12-17",
-      "titulo": "Remo encaminha contratação de zagueiro do Atlético-GO",
+      "titulo": "Atlético-GO acerta contratação do lateral-direito Elias, do Vila Nova",
       "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcGdYVVZjODFfMEx6LVdwOWpsemd5TzR6SXdKTlo2WkktbTF0US1wMWc0dDBjXzFXRm1fekpHSEhySWtXWEY2X3VrVW5OX3ZWN0xBNlcxM3BNSjI4b2lCYlVfS0NUbUpwNmdVT25KV0lpeHFQa3Q0TWNWRnZNV051SU5Yc085Ny12T1BEWDNQaWpvNkF0TFVDR2wyLUJxVGdFR3UtZVBTYUsxa0dsTHBTbENTWjh3NEt2SmxwQk530gHMAUFVX3lxTE1pQkZYSEtHWmlTRDFBMGxUdDBIUFlfUXNhclN6QmZLQUdBQkRLTk0yTHNfN2hLN3lYemxkZXA3T2NtSUR5bHEtdEx1XzFKWlA4TUlKWUpRYjUzeUlpRXdRQ2tleVRWNk1Bd3VGMzl5Yk1OUnZQZVVubHRyM1NuNEdsUnoycVFkZ2JVeUNlNkhlaThPbUxKaXNzWnplMENpOWJmbHVydkFOU1IwbkN0SEdJbW9XOVNYMHdvY0dPUVN3SVNlQWRVUk91VjB6OQ",
-      "tipo": "negociacao",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYTJNZDliSUNpNGEybnZqdUNIcWNDdDlxUmVQekZzQVFhWUt3Umd1c1Q1OWRPUjhBTG1UcVhtU1o1YTcyS0pqc1YzUXM0UnVfSE1CdVFxYXJMMTh6QTcyc215eXprTHlaSUI1TWpxY2VQdXNNUGhCSWR3aUJweFJGaF9ZMnB4Nk9LMVFieTZMWW1DamZjSWVicXpMQlRVYzJ1UGR2WTFxZWNVT3JBWWdYenB5VE96ZGtudEVEVTdHVk9SZjjSAdIBQVVfeXFMTzJQVDlEZ25NdG4zcGJ5TV9IRXU5OVlpcHZUWU1MMFVrTTNiQ0ZNdGZ4Z3pWd0g1WEkwQWEwTlAzQkZqQkVFSi1KNzJ2Y0xQSzh0WTVPdWxZekc3YWNRZ3MxNFZJSTJ5OURzR3VRQnlfS3lmczkzWDZCQ1lLN1dzV0FwY19OSEsxSlpwUWo1dkFqLXVSQWVlWTRiV1FZNFBPVFR2aWRhLVNDMHB1UXBfU1JkZ3B5STRoYmlOTFVFVklNOWlWV2VoZ2x2SS1KWGd1V1VB",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "atletico-go",
+      "nome": "Atlético-GO",
+      "data": "2026-12-17",
+      "titulo": "Mercado do Atlético-GO: clube empresta zagueiro, contrata lateral do Vila Nova e renova com goleiro",
+      "fonte": "O Popular",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbTB3ZnkwejRTUmRwcm1ENnRYcGtxUVZuZUpUNnJHTnBacExxakswZ1M4dTZoNUpFSUpaeHZqWlVUM1FTbmNyR1RTTnQtTzg5c0RFVi1EVWZ5SnVMbV9OdGZIdWxUS01FRWRDZ2VSOXJNVS1jRjlXSDd1VVJveHAzZndvN3hGNXZuRDNBSEpGUmc2bTNBWXpVYzBwRnVMTW8zVXAzQ1dZUFVrc1J3MjFDVlpLNExjUnFRbnRQTW9lNm5UR25UVU1RMmZZZTlxaFdCNDVsVDdn",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "atletico-go",
+      "nome": "Atlético-GO",
+      "data": "2026-12-17",
+      "titulo": "Remo acerta contratação do zagueiro Tito, do Atlético-GO, para a temporada 2027",
+      "fonte": "RomaNews.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcnZaclpPekEwakVqcUtUMGxVaW5rZVhqc2VlcnVMa216MnpWQUsyYTdVNHE1ZXhEemlaSnp0VDhsNW83YnVlSVJqQU12bW50TlVFM0JhY1FqYUJqTkxRdUVGcnJRWG1pMXlTYWtnS1pnRmllZmk2VzVWcGtheWQ5dWk1aEc4amg4TkZnS0x4c24yWEE3WUsydFo1dTNyQWNEVEQ5Q2F0aDdBeWI4enE3d2VQcnRHTVAwVTZN",
+      "tipo": "saida",
       "sujeito": false,
       "comissao": false,
-      "outros": 1
+      "outros": 3
+    },
+    {
+      "id": "atletico-go",
+      "nome": "Atlético-GO",
+      "data": "2026-12-17",
+      "titulo": "Atlético-GO negocia retorno de volante para 2027, diz perfil",
+      "fonte": "Dragão Goiano",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTV9HT2pXMG5iTTZfaXJKWVVmWWYwUTJxbWZULUtBWmtIenBfd2tjaW1LYS1yTDh0dDlLZnA5d1huOXMyMkxadEk0WVJpQVJpM0k2OUJ4aTdXYU14S00yY2R3LVAyQmZlRnJ2VW8tMkE4bUtNZlNMeVF2UzhSSGxhSEpLYjRHSVVwMVZ3Yk9B",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "atletico-go",
+      "nome": "Atlético-GO",
+      "data": "2026-12-17",
+      "titulo": "Atlético-GO acerta empréstimo de Tito, que já faz exames",
+      "fonte": "Dragão Goiano",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWZZS2VENmljM2Y0WHdxTndidS1TYWJ3OTFvQS11eF9samloZXZvaEhZZ1NLYU1sOHFyMGlwbUxoMl9BMWRtWXh6TlE1ODVLeWZycV9NeXpzOGtDV1RGSGNvMU9kd3NoUFdhM1hIcWJtbGdMbjZLM21qUUtMZFhaYzNIdHROell1aVk3N0FPclpPWFBxUFJZ",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "atletico-go",
@@ -45,12 +93,12 @@
       "outros": 0
     },
     {
-      "id": "atletico-go",
-      "nome": "Atlético-GO",
+      "id": "ceara",
+      "nome": "Ceará",
       "data": "2026-12-17",
-      "titulo": "Atlético-GO acerta empréstimo de Tito, que já faz exames",
-      "fonte": "Dragão Goiano",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWZZS2VENmljM2Y0WHdxTndidS1TYWJ3OTFvQS11eF9samloZXZvaEhZZ1NLYU1sOHFyMGlwbUxoMl9BMWRtWXh6TlE1ODVLeWZycV9NeXpzOGtDV1RGSGNvMU9kd3NoUFdhM1hIcWJtbGdMbjZLM21qUUtMZFhaYzNIdHROell1aVk3N0FPclpPWFBxUFJZ",
+      "titulo": "Renzo López deixa Ceará e acerta com Nacional-URU; detalhes",
+      "fonte": "URB News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHhDU1FaN3NnelVLMlMwZldnUUFKNGxUUDFCSnZJRVhyV3IyaW5EMUMyUExlVGxYSWFUWnY0RjBzcEs2Y2ZId0FmblhjRUtpSXF4eGNGb2I3ZTgtWmZ0a1RlSTgzRWhmd2pQbklxeHRlTG5XY3VSQm5iMzB5Y1FCcWd4dHB3QWNQSzhLYnY1c1J3TURpbkF0TQ",
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
@@ -69,13 +117,13 @@
       "outros": 5
     },
     {
-      "id": "corinthians",
-      "nome": "Corinthians",
+      "id": "ceara",
+      "nome": "Ceará",
       "data": "2026-12-17",
-      "titulo": "Quantos milhões Corinthians vai embolsar em venda de André - que terá pagamento parcelado até 2029",
-      "fonte": "ESPN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSFJ4SGxlN185NVdVSXMtSnVRV2JlV1gtSTM1TTl2N3lrckN4REFiLVdSRENwWmg3RW9oRWMzR3EwU3Jsb0I2YnU5REZINE1fY1ljLW1obTJWcDdELTE0SEVRNEVwVGszT0VIX3FSeGMwaHdhbGNKcmlUdzEzX2JMaXNxdm01OGZEc3kzLXFPTHpZQ0NQOEpzaW1lVmF0T2NNQ2MxWkJsTUdxb1I3TXlRVmg0VXlXM1FfT2tZSlRVZTE3ZXoxNU1JVHdxMlozX0FqYnppTnk5eHlNdmZf",
-      "tipo": "saida",
+      "titulo": "Ceará faz proposta por Rodrigo Moledo e tem forte concorrência",
+      "fonte": "Meu Vozão",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KbXFPVFY4azV3TGprWENMcDdWcFVHTjVzX0RiTDlja2R3ZGtXY1RxWEp3elhaY0E4R3o5UG1jclRBX2tDOHFXSTViTVZPOTdid1c5b2UyNjd5cFJDZy1wTXE4d3VmNXFHMTBLNWRCTEZ6TnVGMUE",
+      "tipo": "negociacao",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -90,7 +138,7 @@
       "tipo": "saida",
       "sujeito": true,
       "comissao": false,
-      "outros": 4
+      "outros": 7
     },
     {
       "id": "corinthians",
@@ -102,7 +150,7 @@
       "tipo": "negociacao",
       "sujeito": false,
       "comissao": false,
-      "outros": 0
+      "outros": 1
     },
     {
       "id": "corinthians",
@@ -120,9 +168,9 @@
       "id": "corinthians",
       "nome": "Corinthians",
       "data": "2026-12-17",
-      "titulo": "Corinthians vende André para o Napoli; veja valores",
-      "fonte": "iG Esportes",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcjI4RVhYWHRhRWxQN3UwbjZQOHRHa0szR05NX0o1a21OWmxlbllEOGhfc0REV0JEaWpyektGZWM0Tm54a0Y2ZWtEVkJCR1JqdHluSE5zVWhoWjZaSC1XR09SdDNxSHBmblRma0s1ZlhmU2o1XzBoejVOOVJkbm1FbVlZenhMR1VpXzBJZEhIa2dXekVNS01BVlJOUUNxMVVMa1HSAacBQVVfeXFMTUpsNTh4aHNweThOcVpGa1MxcUlFTkxyczZPZHFWdG1NWWhRcThzalVwcGw0LWRMTDNRR1VLZTFqMXRNSDZVOU5takFpc0xfRi1SU09lQ0hSbXk3Z251bjdONHNRYzNmY2gtbUlaTzRDZmtCM3BWNHM3RTRPTGo0R0lmS1Q1VFBBZGpjS1RjOGNhZ1R3eU5wSFpBcWp2NjhtSUpRZDRkYm8",
+      "titulo": "Corinthians encaminha venda do volante André ao Napoli por valor milionário",
+      "fonte": "VEJA",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWtRU284dktpdnptZHRORjA5d2ZWRnBHNXhidXBPMlJqLTlTcFZrNW8yNlVSdUJLNXZ1bEx6Q0hzamxRU2lTSWd1aWhwcDdvcmFOVzhPdUZHOEZWX3hVY0ZEeGxyemJzOTBnT3dZQnRBUXFnRTVteWZBUFZHcjZrVDNxVXdCOTdsWFJwZmVBRTcyS3ZsbS12a2FIR21paERoNUJLc0lBSWJDaHhjQkc0",
       "tipo": "saida",
       "sujeito": true,
       "comissao": false,
@@ -132,10 +180,58 @@
       "id": "corinthians",
       "nome": "Corinthians",
       "data": "2026-12-17",
-      "titulo": "Corinthians retoma conversas com Napoli e tenta fechar venda de André",
-      "fonte": "LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW83ZUhTVHVPZWx0UzBNQUxQVUl6dmxZR1ZwOURfb016V2p0SG1IWjh5alBmMzIzS19HRmhYajVlZkxpeVNVQVFMSl8yaTdCSDA5YmJ4RUJDb0RFeEJ1VG91Ul8td3d4eXA5VTdQNGdaLVN2eHVidkVVdEpLSUloZkdNTlM2RTBzZEw0XzJ3WkFpczR2WWRzOTRicC1fSXFyTWNTYTNabnpPTXUzZFYyaA",
+      "titulo": "Napoli faz nova proposta e se aproxima de acordo com o Corinthians por André",
+      "fonte": "Gazeta Esportiva",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORWN2RkpjckE3SDBDTVNHdGJaWjctcVFWdFRwcTMzdUJSNnV2a09SMDdqNHc2eVBuMEdraXZqNHVadHg0SjVmVXhxdUdxN05uNDRrNWUxVTd4d05vWnZqcVMwd2VZM2NYSTZobVVUQkZwR2xyWjYwbXN3SHdkeENLclNDSU1DMkhJM2ttMDdfb0JIN3V3Zl9sb1ZDZFA4VEgtOFHSAacBQVVfeXFMT3dnSGd4WjNmZjBrR1l5dG9yeHZFVjVMRmlwal9CS1hCZ3FFaGllT2ZQLW9yRWp5dm5GakdzZkF0NS13eEpZUm9zU1hDZjI4aTU4Qzlrckg1N2hTdF81cjYtVXpDV2p2ZzEwdFFMLUt5TFJ5Q0kzVTI5VVZ5MEsyZXhYRWxtUnYybGhtOTVEb1piZnNtX3JvUzdKRk5fTV8yYWxXWlQ1aWc",
+      "tipo": "negociacao",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 1
+    },
+    {
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "data": "2026-12-17",
+      "titulo": "Corinthians vende André para o Napoli; veja valores",
+      "fonte": "iG Esportes",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcjI4RVhYWHRhRWxQN3UwbjZQOHRHa0szR05NX0o1a21OWmxlbllEOGhfc0REV0JEaWpyektGZWM0Tm54a0Y2ZWtEVkJCR1JqdHluSE5zVWhoWjZaSC1XR09SdDNxSHBmblRma0s1ZlhmU2o1XzBoejVOOVJkbm1FbVlZenhMR1VpXzBJZEhIa2dXekVNS01BVlJOUUNxMVVMa1HSAacBQVVfeXFMTUpsNTh4aHNweThOcVpGa1MxcUlFTkxyczZPZHFWdG1NWWhRcThzalVwcGw0LWRMTDNRR1VLZTFqMXRNSDZVOU5takFpc0xfRi1SU09lQ0hSbXk3Z251bjdONHNRYzNmY2gtbUlaTzRDZmtCM3BWNHM3RTRPTGo0R0lmS1Q1VFBBZGpjS1RjOGNhZ1R3eU5wSFpBcWp2NjhtSUpRZDRkYm8",
       "tipo": "saida",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-17",
+      "titulo": "Fortaleza pode sofrer transfer ban por dívida de R$ 2 milhões",
+      "fonte": "soufortaleza.com",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TcjRUU0o3SFBhZXVTM19MRWhnRmRDeEJtUURzd1hPTFRhNkxkVkRoQXJ6LUxpV1poRUhGTzUzQ0JzbG9LYXdZV0JIQWdyMWhNTldRWW9Wd25DZ1RHcFFUSzhNVHYtbDlqR0xsYTVxYkVWS2N2N19lOQ",
+      "tipo": "punicao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-17",
+      "titulo": "Grêmio negocia contratação de centroavante da MLS",
+      "fonte": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV2JHOTJYZjR2V2l0NEJMclB0WUY5NTZ6dFlpeWhweDFPaW1HSC1HbXB0R0dKMXRvRnFjMlI3VkRUQjkwcDhTN0I0RkpUY0lmZ2p2UzJJMzZZd19kelJoYU1TVXhxQm9aU2U4QkxyYWZmOFdZZEtoazdSOUhLV19HNm44WWhmRm0zY0dKcTEtQlBnbjFnQTF6YzZidlJ2QTBnR1VWc1JkSWlIRkZnaUEwSXFkbF80ZmFNX0dGcDhWcGZ0bXpXSWwzQV9nWmFzQXRyQ1g5UnFHZFZLWTBE",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-17",
+      "titulo": "Pavon não fica no Grêmio e acerta com clube argentino",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaXAxajcybHV2NWRTbURFM0hmSWtlSENNUGFmYi02czhfYno4SUVHaFRyUjRXeUVtcjB2U3BQWXpRZU5XdkpJUkp2ZTB5UlctME1EYXZMNnZWdU5SSTAySUtZdTdfc3NUT2dpb2NCVHZqZElTcXNaRl9iXzREMzIzSXJraUNHWW5VOWhPdW1peTkwQ2V3SUhNZlR3VElrcS04SEJPVVR6bmRfMFA3RmgyTEVIZndVZy0yQXh4S3hGLUPSAc8BQVVfeXFMTkU2TVpaU0ZKeTlyNUYxdGpYdEJQVTBMVzBMeU92bE9KUHVCejhBeE9mQk5xYlpqLTdiT3gtMWhZSnRpWUJ2UHpwM3FlNmtVd05PTGNKZVB0X2RuT0ljWmZGeHhZQWRpeEZKOG4wbU5Fa1l2S2NkN0prUThHRElscHVCdlprMUY1T3VUTG11OW9jMGVBUTFUemdIbWFrWUxsUW9SLUdFNnpzbENRa3U2UUJHNFZjZ1ptLWRpT0pDZXFXYU5OSm00VFJEeXJ0eHZZ",
+      "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -150,7 +246,31 @@
       "tipo": "saida",
       "sujeito": true,
       "comissao": false,
+      "outros": 1
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-17",
+      "titulo": "Pelaipe ainda negocia saída do Grêmio. Cebolinha teria que baixar muito o salário para vir",
+      "fonte": "Correio do Povo",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaG55NE1NTHM2NGNna0xNdTZnSkJXMEdlYkJNRl9TTTBDOURzN0IxZkJ1TWF4Q3pUNDk1X2Q4ejZFWThvOUFYMVRDRzdwb3pCdjZrNzZiQXNvSjlvbTMwMFl2TFhNNjE0UXdNc05qM2FIdktGSWZPRkFsMUVVTUp3eUhlTkhYNkdPY1ZDWDMzZW1BLTREdEZkdlZxNEMxS0NKbENWYnJHOFB3U2RLMVdkVnlsRmoxUm1SRGYtQmRFcWUxQ3VLd0tkUGE3RXlaaS0zMU8xWGswcV9xVlZjUDYwYmxpSllwc0k",
+      "tipo": "saida",
+      "sujeito": false,
+      "comissao": false,
       "outros": 0
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-17",
+      "titulo": "Grêmio busca acordo para manter Caio Paulista",
+      "fonte": "Correio do Povo",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYTA4aDJPNzFNbk5zTE1OdkJwZHA5ODVGNzVQQkpCRS1tbVA0MXNDUlB5QlROc2hLSjd0R2RqQmdsbC1hdElVQ1VSMUdCQkE0Z01uMUJOZnVlMkNxc0pfbUtfMHcyWVBlY1VZeTV1dV9uNkE0X0MzLVVJMjVvYUVrVnJOeVRmcnhlWF9RbjJ6MWVLMmNQU19Lc0x1RTFwd1R0QU5WcFlRbDdpdFNGZUE",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 1
     },
     {
       "id": "internacional",
@@ -180,10 +300,34 @@
       "id": "internacional",
       "nome": "Internacional",
       "data": "2026-12-17",
-      "titulo": "Internacional recebe proposta de R$ 24 milhões por titular do elenco",
+      "titulo": "Jair Ventura anuncia reformulação de até 80% do elenco do Inter para a Série B de 2027",
+      "fonte": "WH3",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDJoVU1qSDhRQ2EtbDRXSk9oVzFWT3NQTEJpeHhlMjZTSWV1V3lLT2xXenNFY3hDOTk0YXQydTdnSlkxSE9UZzh4ZTA5Y0RXcjNqMXZPcHF2UGNCOFVQZGpkSE11NHdmaGxZanB2MHJCNHZCNFR1bS03NUFmaF80X0w3b3gtd1N2WEwwNGU2bWhDRm1BSWxSc1lIb1NuY2RvU05aZ2lUdmM0WE0wU2NUMDgwMldQMms2WW80STl4VzBaNTc4cW5YeWEyYnUwams",
+      "tipo": "saida",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 8
+    },
+    {
+      "id": "internacional",
+      "nome": "Internacional",
+      "data": "2026-12-17",
+      "titulo": "Roberto Melo anuncia fim dos salários milionários no Inter e revela plano para reformular elenco",
+      "fonte": "Portal Somos Colorados",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGs2YnpzS05VcDd3bjk5ZF9qbTNtcDE5N2hnS3dGUng2XzBLLWpoSENYdUkwSEJZbVBOMmtiVzJ6TFFTOXRNX0JXWEhpeHdnYjZpdy1RTXBVbjZKb0NQak9yTHZUSF9YYndETWcweTlCeHJOM3FFNVYxOERwaEdEZ0F6b2F3MzFUdlZTRHhmNWJoSUtFV3ItdjVKVDdsV1NVTEFpZl9nUzljQ28yc3dIRWVQaWhKRF9nS0p3U180WWo",
+      "tipo": "saida",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "internacional",
+      "nome": "Internacional",
+      "data": "2026-12-17",
+      "titulo": "Internacional anuncia nova dupla para comandar movimentos no mercado",
       "fonte": "SCInter.com.br",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX29IdE16WFgteTNUNUt3Q3dZZkMtV0JuUjZXWnlkcFk0YXV5d3Nodk8zZnFRNFVldEprQ25KcXpRVnJmdWtVU3p5NHBzMkNSOWtsVUdDUkpUc0VjVllscWJndWtwNjdKak5xWG1UZUZ0eENRSkNuQVg0OW8yZHlvc0FJRktpWjVDM2oxcHpFXzllaGZR",
-      "tipo": "negociacao",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN3dqZUhVcm1lOGctZ3dNSlRZaXFHdElVd1BvaVFCZWFMbW9Zc1JqX3lFMFcwU2xkWXU2MFZ0WnVZSDBVcm1MY1hnRlBrRXMwemJWc2diek9vTTRVa1lTa2EwVWpIRHFndFV6d3M5QWtrb0JWS0V1VHoxVGhfdVJBVVVXMTI3QlZ4S0FISkZQYXVDdw",
+      "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -198,7 +342,43 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 1
+      "outros": 3
+    },
+    {
+      "id": "nautico",
+      "nome": "Náutico",
+      "data": "2026-12-17",
+      "titulo": "Borasi negocia saída do Náutico",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMFlReVhOWm12OHF1MDdmWEpOczZFUEdZSVhBOE1RRUp4cTFtY0Q2d2NUMkU4d3lTNFZTbF8xelMxdnoxaUdXNXVMREVZakRLWWpZeDlsVi04aUViM0VrNkxveElCU1JLMnBkTnVyRlE4R3VlUnlxT1Mxa2RDdVpjMVNVbi1RREY0dklhbFZ6ZjJZdFFfT1hlY0xGa21GMlFudVFtTdIBswFBVV95cUxNMEVDY2RtMl9CeDhTZzc2dmkzY3lQWFRBTU1welRkWkZwRTB2NTVpeDZtZzR4UUttTUF5eE9SOEUxTEl4aVhKRVl2R2FfR3E1TVF6dmpDRzhLcVlhaThmLU5LQW9US2w5NHFGN1lsaGhlUlN1R0VLeHpVazZBVVM4ZFltZk1hd1F0S1N4YmZjQS0yWmhneVJCUzNqdTFCbjFtQUhrRzlnT1FzQTVXdnRaWnNROA",
+      "tipo": "saida",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "nautico",
+      "nome": "Náutico",
+      "data": "2026-12-17",
+      "titulo": "Náutico chega a 12 contratação para 2027; confira a lista",
+      "fonte": "LeiaJá",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdXdXU3VTSWoxclM1UFRtaFh5c1RqOEZxRjNlaVcwUVlaSXpBeEtpTEswZC1PbHBBakJ4ZTVyMXBnN0RBcWc0MDM4YnJ3ZG42UmhrTVVOWWFZM28wdlpHZEp2NkROdGM1eHl2ZVFfSGhhR0xSczNDSmlZS1FpSUhSWnFucFdBZUJTd3JITkpfZXF0UXNtUmtfc1R3eDdaUVFudFE",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "nautico",
+      "nome": "Náutico",
+      "data": "2026-12-17",
+      "titulo": "Mateus Silva recebe proposta do Avaí e está próximo de deixar o Náutico",
+      "fonte": "Diario de Pernambuco",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeXZVN2ZKTi1CUVVFQlJwRV9VdXRiZUFBRkxwd18xMWF4cGNEWkRBNG5EZWV3TG9xYkYtNl8wNHdzTGdxOTl6RDdXbm1lZGJJWTRhWm1qSDdMTnBMRHRvb051eHJnN0JQQjZUYWVpQURGUlFVVXk1NEJDeTFVWFc0LTBueEYta1NNTHFsV1Q4ZHdQaS1LWU15Y1U1Y3RhM3B4a0RQbXlHdklwRWFvZzczSzRWcFZLLV9SYU56bTVnZWFYQzhlTWFHYnVweEI2djFvMkZyakRKNGVOVHhHbnlZLTNhVnE4UdIB6wFBVV95cUxPUGhhQXBXWmhxUC1qUjJvS1d5d2tNTFhaQko0M3ZTOG9wRjVFNjJnMVUxeVlsbHpkaTZwWFhXaGsxbHlkMHpwTWs2SEdxUU04TVk1aGhlX2VFbTdVeFNfN2FxTWg0SHA3V3U0aFB0cjctOEZ3b3dldzFrQVkwMFM1cjFVaEVYZWNLVnpORmIyZndhelNjWk5yMEstU0xENnpQblBHWDVfTUxLNzFwSlZzNGotaUNSVDBLaTdPT3luTElfTzcyVlRwMmtlWU9Ea3J0X2N0TlRCYW1DYmN2WkNLdF81QXpmLXBiZzNV",
+      "tipo": "negociacao",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "ponte-preta",
@@ -228,6 +408,18 @@
       "id": "sport",
       "nome": "Sport",
       "data": "2026-12-17",
+      "titulo": "Mariano Soso recusa proposta do Sport e não seguirá no clube em 2027",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbG5xcElPa3RvZFNrbTJDYk1pNmNiOXhOdXN0a1d6NlNXQktWczZ6ZkdMaFR6cEtBWDhEWmdnVFlWMHltVTBkdlhVbFJVZDB5WTN6d2dfRHQ4Yjh4dzE5VFhIb0Z0M0VNVFo1akJwTkFPYzk3RE1nTGk2U1ZscUY1SVRsX2xtYS1Dcjc0MW1LVWxEci0tY05kSlR6RUhJbUg3OVBHaTlCcEY0d25zNFUyTFdQOGh0dnpZYUtZMjFNdmVWdmdFZG15YWxKQ19IZ2PSAd4BQVVfeXFMTllsSTBDZEtaY1M0NUNvYUdJMXVlR0xubjRXd3c0UmpjVUtScTU1VkxNUjI5M2F2Yzl6LTFuV3VfMVFZaDZmQ01tSjduV3VGZ01zQzNLQ3c4bDI3ampCRE14eXBVSTFxdDBGd2hwSVRlbFVPQ1M1a2ROTEhZUTA5dXZmazdTeXBqWFdsUkhKMjQ0Y2RITVZNUHIzeEJvcnNISk9QZlppMzV2NlIxc1JkbmlsWGcxSmtaM3A0b0RnZGtjMEE2am9IRkMtbS1od3A3YW1jTGIxSGc3Skg1RkxR",
+      "tipo": "negociacao",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 1
+    },
+    {
+      "id": "sport",
+      "nome": "Sport",
+      "data": "2026-12-17",
       "titulo": "Sport tenta liberar R$ 1,6 milhão ligado à venda de Zé Lucas ao Cruzeiro",
       "fonte": "Tribuna do Sertão",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONkV2S1NFZU83akU2SDlQTU9kS2RyZHJHOGdSZ29PWHdRU2RGNjdTTW9aTGVULWZjYkhfaVdQeGlGZGdWYldSejg5MjJHRnJRaHAzeGJXSVNRZk9lRW9YSHVvbGR6WFpNaFFCTzV5N0kxQm0ySU0zVHVDb1pSVEx3MzhEc2pMMWZmOHVHbUN5Yms1Ny1JZGgxUDVBMmM0YkhFak9Gay1CaF8wZ0pzYmxZb0hMNVBPT2huUTlycjNmeF9mamhPS2pKUWp0UkVFdw",
@@ -245,30 +437,6 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUl0SHhVVlN1TVBnbEMtVEl3NmN4NFBGbjlNcUFnVFFsaUdKcWVzTWxHT3FrMWFpNDZ2b0dPanoyVkpUdEcxOVV3cUo4ajdqQnZrcUZSdU9GSTBmYVhpMUtJMlI0aXFsVnJWRmhDTEF2SXdIT29kSU8wbmJtaVpnbEpQa1Nla0xRejZoNnhFaVVRUmJC0gGaAUFVX3lxTE1zbE5GamtpejZIVFVZa2NSM09IelR5THJMelhtNnpMSnN6Wk5CODVmMzRoS1NXMkZtaWNOVzZZX2pJLURvUkRqZHR6djl0V0dDdEpaM3VOSnRGY2xtYlc0UVhPTVpicXZ5aG4yd2tDal9PZHIzdHY5Tnh4WU5aRnNUMEIzak9YSnI5STNzZWxqaERuQXhlZ0QzM3c",
       "tipo": "saida",
       "sujeito": false,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "atletico-go",
-      "nome": "Atlético-GO",
-      "data": "2026-12-16",
-      "titulo": "Rival de Goiás e Atlético-GO na Série B, Internacional contrata treinador conhecido dos goianos",
-      "fonte": "Diário de Goiás",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZHVONEU0R1hlanRPd0FjdTY4YVhYLVJBSVl1S0k3bG54bFkzRkhkeldNS0FqWktmckc1bUptWmhkOThBSVNabXZmQUdGS3JtOXZUWGRRZDFCMlRVLTN1QmhoeVYtc05KYm1waXFMU1RncnR4bU8xdDJxNGxXb2xBRGlQd1lQN2JrdE9fUEFwZTQ0dW12cEJQMEtkakxZdjRLdXVXMERBSEFLZTYzODhBNnZBZTJIT2VLaDE4dXNTd1Y0a0lmZVFsRnh0dw",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": true,
-      "outros": 0
-    },
-    {
-      "id": "atletico-go",
-      "nome": "Atlético-GO",
-      "data": "2026-12-16",
-      "titulo": "Atlético-GO encara o Rio Verde em crise e proibido de contratar",
-      "fonte": "rioverdeagora.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkJUQTd6YVl4aEc2Nl8wRGF1ZHdLek5ERTZIcUlqWnExaGZiaHdmbm1vc3FWbFkwT2pOaXhHWDJCNnBwYzE0OTRZckRwV2tQN245UkJ2Z2paeWIweHVxdjBHMnRIdFAwdl9RVXB4VTY3R1g5SVVBLVRSNGVKa2lOeHV6MXFvbnZXTG5OVUM2c3o5X0JqQi1zUVpTbEdGQXJ1azF0Zms2N2w2UlpEZFVSVzZwWkZnSVNh",
-      "tipo": "punicao",
-      "sujeito": true,
       "comissao": false,
       "outros": 0
     },
@@ -291,6 +459,18 @@
       "titulo": "De casa nova! Jô é o novo reforço do Ceará: “Motivado como sempre”",
       "fonte": "Gazeta Esportiva",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeFJIeElhcHM2N21zZlFGRENsbjdnSFpaYWxuRnZJaUZvUkFneVpQdnpsLThOVTNOckliRlNwY2VpeUtOMlBERjlWTk5kdHpaOVo3WVd5ZC00SG9QTTdKT3otVzhxZjNKMlhlbUhKNTJBSG5tbmhKcjRmUjhpS185eWFzTV9kdVZBaF9HT0Roa0hKZm1lVWVKNVRlN2hDcTJOUlVyLWw3b005UdIBqgFBVV95cUxOeFJIeElhcHM2N21zZlFGRENsbjdnSFpaYWxuRnZJaUZvUkFneVpQdnpsLThOVTNOckliRlNwY2VpeUtOMlBERjlWTk5kdHpaOVo3WVd5ZC00SG9QTTdKT3otVzhxZjNKMlhlbUhKNTJBSG5tbmhKcjRmUjhpS185eWFzTV9kdVZBaF9HT0Roa0hKZm1lVWVKNVRlN2hDcTJOUlVyLWw3b005UQ",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "figueirense",
+      "nome": "Figueirense",
+      "data": "2026-12-16",
+      "titulo": "Lateral Eltinho deixa o Juventude e acerta com o Figueirense",
+      "fonte": "Gazeta Esportiva",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSkhJSDNQT3FlS1VEWXRvTURQZU1sLUpHLVRHMUpPV3NOblpvdHlSQjV5NTZDY1ZQX0huSThiT3I1NGdRd1diZmNuMV9QT0RXN25tVFRvVEFPM1N6MmFTSUlJa1NPV3NOeVRuMlpDcE1IZnlVdERuOXAzOUtrUW51QnV1T2VUWmhUaFlOM2NfdXBFRHBQOS1MdFVyTzN4V3E5UVRpZEFwMNIBpwFBVV95cUxQSkhJSDNQT3FlS1VEWXRvTURQZU1sLUpHLVRHMUpPV3NOblpvdHlSQjV5NTZDY1ZQX0huSThiT3I1NGdRd1diZmNuMV9QT0RXN25tVFRvVEFPM1N6MmFTSUlJa1NPV3NOeVRuMlpDcE1IZnlVdERuOXAzOUtrUW51QnV1T2VUWmhUaFlOM2NfdXBFRHBQOS1MdFVyTzN4V3E5UVRpZEFwMA",
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
@@ -357,18 +537,6 @@
       "outros": 0
     },
     {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-16",
-      "titulo": "Fortaleza: Daniel de Paula anuncia férias antecipadas aos atletas",
-      "fonte": "Gazeta Esportiva",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNkRqbW1vZW15cFpJMWxiLWhqeGJqQVZaejFxSm12N0paMWJJUEtDanljWU5WcjdMV3A4MmRPWDZZNnUydld0c3h1ejZnbFYxRkRLenp3QkYwSXhiREx3RmpxZHFWSnhfamxobHo0TDBkaUJPcndrUFpWV3JvTFNtbU9XeFE4Y01IWkVFSzJpNlRVZGdfRC03eERtejVOakU4MnJFRTAxUm96RWN00gGsAUFVX3lxTE02RGptbW9lbXlwWkkxbGItaGp4YmpBVlp6MXFKbXY3SloxYklQS0NqeWNZTlZyN0xXcDgyZE9YNlk2dTJ2V3RzeHV6NmdsVjFGREt6endCRjBJeGJETHdGanFkcVZKeF9qbGhsejRMMGRpQk9yd2tQWlZXcm9MU21tT1d4UThjTUhaRUVLMmk2VFVkZ19ELTd4RG16NU5qRTgyckVFMDFSb3pFY3Q",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "gremio",
       "nome": "Grêmio",
       "data": "2026-12-16",
@@ -376,54 +544,6 @@
       "fonte": "GZH",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWS1BblRQd0RiemNXUjF6Z0JHbTV5aXVhcVdUaVVaUDhIZXBIbURFNzZYUk16YnBzOTJyQ3lURjZ4VG1ZMDdPSGx3X0RKekNqQTMtY1JfcnZsNU9EN3ZNZEwtMWwwRDE2X1JUblF6bW82V2owMi1OYmtxRXk4eDc4bzZwdklhV3U4aHRNTHJaaWlKWDdRcUcwTi1UV2daYzJiUWpSNWg4TUdWRnZsUFo4TkVtWXhONEFYS0diUlI4cFR6MUhhMm5rM3NQeHZyRDZjRXZLcjdjU1pxQnZlTk90T3JxcF9TcWE4cGdILVlYcw",
       "tipo": "saida",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-16",
-      "titulo": "Grêmio encaminha a saída de Paulo Pelaipe",
-      "fonte": "GZH",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkUwbmJzRDRHT2syeS1xUzZtUXA2M2l6dE5UNEVJQW9nSUU5U0pfaDA1Zk5YaXNZYWdjdExXc1d3RGswdEpqclJldlpaTWlJYmlVN2tXSkdEX2FHQzFSYkxnQk8wUXNOWkQ3LVJSMnd3a0Rwbi04MW1ldTEtQnVkaDRxUnJrY2JxRW84amlpdk5uUUlraVdIdS10THE1b2Rqb045R3dkY0NURVBsZDYzTXFXaUJwTFZxaGdBRHdzSlZHN055LW1RSUJTLTNHOUpBeWc",
-      "tipo": "saida",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-16",
-      "titulo": "Grêmio negocia com Palmeiras para manter Caio Paulista em 2027",
-      "fonte": "Terra",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU1hNd1hQSzNpLUpyTElxNGR2QzR2Y0JhLVNTQk51VjNNRFdsY3FWZVVHS1A3Nnh6QXBaNUkzVzBnMGpkcFdNaHYzN3RaVWNiYzI3VUVUZG9lYi0yVFBnNDhPeE1LSF9BUkpBWFdvSW11OTFoUHR3ZjFsWi1oMkJQWUFGYUtXRm52S000ZHpDVVlmeXFSS3IwQm9FVkt3ZjBUOVB6VXo2NHA1ZDVOS1NabDNTa3ZLNHhOcDNLd3RwdWsxcHFSb2Q4d3NiWjNEZ2JYWXZLVlZNdVhUd0xsTmVxR2ZVVQ",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-16",
-      "titulo": "Grêmio encaminha contratação de lateral do Flamengo",
-      "fonte": "Terra",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUVcyYzJkS29qT0tOc0hDNUFNaGFFVlNEdWs0dkl6ZFBCNWJweWEzQXZPWDJXOVNENWhieVJOTGdHU1dZUDRkT0ozVWJWVzJzaHNDX1UtbWxPa09pWlh4NDJoaDBKSjZxYWoxbUNla3hzNFF6bDZ3ZGhTbE1ENUZyOS1DZWdPSzJsUTF6eDNDNk5zYVFESUtud0NSU3VQcUpISER0dTR6YnhWM1ZNdkhoRW5BMTFpQWRwRk5URW85S295SmlabGI0dGtDMTdFeDBMX2Fqd1hZaw",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-16",
-      "titulo": "Promessa da base do Grêmio, artilheiro da Copa SP de 2024 se apresenta para assinar com o Brasil de Pelotas",
-      "fonte": "GZH",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNOGQ4amJUUThkOFlGZ1pWXzVwUWY0aU15N2lHWEltN1JoSjJFS3QxQjRrdkZnQk5JZnpOczZUOV9WYVBQSUc1OTFEMWtucnRTYm9UVGxMamo4czNlb2FXYWJmTjBBM0NSUG1kanBKNlJhOXF5TnB3bzJZUzMwNkVfZE9FLXo0YnpWMHJTOWpmSHRPZjZUTURpaXRUTlpfM2o4SkQ4U0JNQjRDVW92OGN1U281RUlwMWotQjJHdE5CQS13ZlpBaVEwSktBRGV3Vko0U2JHcEhGMnV3WjFOZ0xOeDg5djJqX1R0bUowTDNkUmRtOFU1SjlLclZHRVpnSklrLXFTUV9WSnNCb1RJSGVMMjRJbDN4NGY2NHlFWnVtYlpQS2hOaDZQblVQVQ",
-      "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -439,30 +559,6 @@
       "sujeito": true,
       "comissao": false,
       "outros": 1
-    },
-    {
-      "id": "internacional",
-      "nome": "Internacional",
-      "data": "2026-12-16",
-      "titulo": "Internacional negocia a contratação de atacante do Corinthians",
-      "fonte": "CNN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmpmaWowX2ZSVml6WUtjS0ZZVU1wWGk5NDg2Y01JOTVocGxXZmg0cFdLbjY1bDQ1SHJZaGZZUjZ0TFRJRHpQNjhXMkIyU0x4VTU5TEZ3MlM3UGlCQkJHa0h6YlROYnhrTzJHOF9pUEcweGR6dTZ0ZFl5WUktZ1hBbmJwNUVQQlhJUllMblFPWGVkVFJMM3JtZEktVzVxS0lsWUhWZ3hMNGV5c0tPOUE",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 2
-    },
-    {
-      "id": "internacional",
-      "nome": "Internacional",
-      "data": "2026-12-16",
-      "titulo": "Internacional negocia com jogador que não atua há um ano",
-      "fonte": "LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZmFPNnN6amhWVmI3WlBScHA2ODhiS0pyT2tDQmRzRFZsdWJ0c2JDaTJfU2xkaHdPa01kSnJOV0JDVDU2bGh0QkFsTDBmRlBab1dhb2hfbktCalROeERkRUwyNWhRbGw5bTlyR3FCTzljdmpmYUFjcjZMdkY5akY3ajBEMnJPMEkwQ2xPdTk2cE1sUjUwc0RhTkFjeU1tRHowd3I1Umsxem1kY3BNTW93TVBoV0sxRnVR",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
     },
     {
       "id": "nautico",
@@ -597,30 +693,6 @@
       "outros": 0
     },
     {
-      "id": "amazonas",
-      "nome": "Amazonas",
-      "data": "2026-12-15",
-      "titulo": "Amazonas FC confirma retorno do lateral-direito Kayan para a temporada 2027",
-      "fonte": "Portal Esporte Manaus",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQamc2LUV4T2llYTlkcl9WRUpNWllrdjJHalJVaGxWY3EyT2ZZUk5jOThuUmVzN2lYaUswem5mQ3pva1hYZlBVa1J1Z1VncEpKQ1d0NDF4V29aYzNZaUtjMF9wanBDOUpMcVR4NFJ3dUVPNGw3NGkxZ2tYcXo1dlM4Y2stQkVsN2ZaRERTenI3c1NwMGV0cW1SOHN5emp6Qkk3MXJudENVZnlJZmVFcEQ5TNIBuAFBVV95cUxOZThTVS05TDVGRkxMOWJYOVVBck5ncnpJcEV6WHFockl4dHRCOHpKU1F2NndNbnA5ekszb2pyZXdtRHpqOXNyOGR0YW9JSkZuanlTM0xCSW9kbnZydlh6elQ1cnA3WFl0cFJwWjJwaUp5ZzgwQWE1M0pXMWJBWlFTNy1zdTJva0NYUC1DODlJaG1MNUlLenlHSUp3RG9fc2NMekUwS1YzOE1GejJFN2kxQmNhUndKc1NT",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "atletico-go",
-      "nome": "Atlético-GO",
-      "data": "2026-12-15",
-      "titulo": "Novo reforço, zagueiro Pedro Henrique já treina no Atlético-GO",
-      "fonte": "Gazeta Esportiva",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTEpkTG15UF9LbHcxNkgzZV9CWWlyanZjZGx3VFJZcXM5QjliTENBaWNOc01iS0taVzVGTGZaMHlhMS05ZmtYMVFwQTVFS3lOUURwWktCNWZWYldHc1JpUHhXVS0wNjJBcFMtcHNyRHN6ZWVvSTh5a0Iya2FFMmFFbTRGRGcwSnV4dVc2ZXpiR0N3RU8xc0pmU21tRWtod2RqcXU0X1JjcGxlMTZVSlHSAa4BQVVfeXFMTUxKZExteVBfS2x3MTZIM2VfQllpcmp2Y2Rsd1RSWXFzOUI5YkxDQWljTnNNYktLWlc1RkxmWjB5YTEtOWZrWDFRcEE1RUt5TlFEcFpLQjVmVmJXR3NSaVB4V1UtMDYyQXBTLXBzckRzemVlb0k4eWtCMmthRTJhRW00RkRnMEp1eHVXNmV6YkdDd0VPMXNKZlNtbUVraHdkanF1NF9SY3BsZTE2VUpR",
-      "tipo": "saida",
-      "sujeito": false,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "figueirense",
       "nome": "Figueirense",
       "data": "2026-12-15",
@@ -638,21 +710,9 @@
       "data": "2026-12-15",
       "titulo": "Ex-Vila Nova e Atlético-GO, atacante acerta com Náutico",
       "fonte": "Terra",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSloxcENLVldKQm1PeU8xb2pRVTlZR3RIbjRfSGRQTWdkSUFpUTFYcjhRQ0JJREFZLUN5S1ZnVWtkVHZvcUxOTWdFSFFvR2ZDUjd4ZmZkME1rMk1YNEgybl9lUGNrMU1VbF9vYl9ETVcyUDVoMGRrVENRazdoQWFvcUtMb3VLSnljWEdhTzQ0aW55NDJJZnYzQ0stTXl4MkNJSGg0OGJxVkdYRGtzREtSRG9TalhTc1FLMHY0eDN5cFF3bURtRjNPMTFmUWlDbHNsN0UyUVJNV0VUQQ",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTGNhX0F5aFFlM3FueW5FcUJ3NkVpbTB3N0pCbnM2N2NtaTBkLU8wY2dWbmxta1B6WENZTGt5TDE0SmJRLW00d2FpOC13WTBVNEpRNFAzTEhtLXVxSjlkR1Y4bTVSeTVac0hnOTNsLUxGV01DWEhPM1pJanI4Qm1UaVpQMDljNnBNT2Z6Sk1Nb2NWMENwVGdmdHcwMjF3UDJPQk52RTU0YjV2TExobUZvNGllR3l6LUpZUHJQSXVTUFE5emo0dVJFSDFUVE9GM3JoVTl0YTVnOTdXdw",
       "tipo": "saida",
       "sujeito": false,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "nautico",
-      "nome": "Náutico",
-      "data": "2026-12-15",
-      "titulo": "Náutico apresenta dupla de zagueiros para a próxima temporada",
-      "fonte": "Diario de Pernambuco",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUnluSWd5WjBzbWFtU3VDUFJvLXpoZXhBMmlwSF9QZzBqdS1iMlVjclVxSWRvczNDWEhBa2tZSVdQeFFUbDZWSzlSOVcxcVpSY2ttSGJJd0NDa3laOUZ5cDd4em9QdzJTYmw4a0V0UGNfZ0tTZUdhMXJ1UXRXWTIybjVQVDdiUFhRc2dyWVY5ZDk2aTBNZm1qYjI2LUduUTFZMVlBSTAzbXpvQ0UwYUtMX2QxRF9GSXVURDZIRWlaaGRFVEM0QmNsdEJ0QWZOeDhHcUN2MzdGaUTSAd4BQVVfeXFMTl96ZjgwZXRKWWRCNzZwMEkycFAzT25xSm5BZmpES3JOSUhoQTFpZEhUUmZWdHRGWi04eWdlMDVkU2FDMUZXa1gyWmVZRVdONWExX1lqUTNMVUwxNHNWb0RHcUdtUkpUV3RUY0dtblhTcldocjBjbVBFTWlEX3V2RlJDSkFzTFpKZUNCeDlGU3dSelJzbnhrWTdIYU1wT005VjFBY2VBUkVxdXdZY3pNc0VQZnlLUHByZmNmNkJBekh3bDBHNUJfX1JyZmwzdXFJTExjMlBKSXJDX2Y4WFRn",
-      "tipo": "chegada",
-      "sujeito": true,
       "comissao": false,
       "outros": 0
     },
@@ -681,30 +741,6 @@
       "outros": 0
     },
     {
-      "id": "ceara",
-      "nome": "Ceará",
-      "data": "2026-12-14",
-      "titulo": "Alex chega no Ceará com reforço ex-Coritiba e chega a sete contratações para 2027",
-      "fonte": "UmDois Esportes",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMlAyWlhnc1dpVUJ4UlZHUkFHQlBxTFN5eDBVUVNaWkVrdC1OcUQ2LTVheXBXa3JqSDEtT3haaVBLY1Z6Vi0wUmE2aDBRbDNxNnVMeC1YR0ZJdHF6VGt2dDR4bU1OZmJLS3dmel95OWxab0E2emJGYzZtdWQybnZ3VEJ5TG5CeXJPZkFTWjdJN2QtTWEzNk1tSU55dFlBOGZ6c2ZCcFlkTUxSSUhXcGw0alQ1X2lwSGYwMVJCelp6T09ydw",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "ceara",
-      "nome": "Ceará",
-      "data": "2026-12-14",
-      "titulo": "Ceará anuncia a contratação do goleiro Luan Polli até o fim de 2027",
-      "fonte": "O POVO",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUWJHMkxKRUxsN1hyX0JYVVZmc0hxazFFWXI2VF84dTdkVEg2TmxneHo1eWRJYkcxUU4zZV9nRTVQY3JLZTNIU0JNV1M0R3VvLUJCblRyS1ViUm1zb0JoR1pDV1V6ZUFRZjYwdjVrZDJtU0YyUVBieXJzT0dtT3BrdHFJX2pDaVdFMHlWMnUtNkxXZC1Va2FOYzQzdWNaWmJZamlNNXZva0IxQXJZOG04TDhHQjdqX2Rkemd6c0VtZXFaMERBVzd0bXJBZEpyNWxjcTFB",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "figueirense",
       "nome": "Figueirense",
       "data": "2026-12-14",
@@ -715,30 +751,6 @@
       "sujeito": true,
       "comissao": false,
       "outros": 0
-    },
-    {
-      "id": "nautico",
-      "nome": "Náutico",
-      "data": "2026-12-14",
-      "titulo": "Náutico negocia contratação de atacante Lucas Rian, ex-Ceará e que está no São Bernardo",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYlIxcDVmbjVUOEZEMmFZQ1YyQVcwNE1kV0hKZDRUYlViNkMxa25iZVdjLUlJSWZLTktRczFoT2pxLTB1dGdvLUhuVWxWWlZqTnpNUHdGSExUYXFrYTJCUTNubW10TWZMLW0zNmMyX25QeUdhcHBUQi1LY1JwUHBwVWlYdEFjMVNJdnkzemVHZGlkSUZ4MkZtbWR0UXQ1TTRzNG01UWNFZWROWWFZdi1ueGl1cTBoaWhzYlpkZDJKXzRPN2pvTE04bk9Mb1lJcHJfM2p1M1RHc1BUOFpLN2RxNFliRUVOVF9SbTJxNi1n0gH8AUFVX3lxTE15MXdGazl6azk2XzctODMzUFN0eDFVXzFqTGpkZm1FR0ExRlh4UjRKNDgtVlEzNUxlejU5VHpOeks4VE9jOEd0ajdsOUl1bEZ5RGNaNkdJVHVybUo4WmxOX1FSMzBOMmY1TTdLd0V5WmNkUy1BS3hlcEhwcVRGRjVzTjB4ck5ad0R4TVZzMVRneDZ2NHc4R01RX2VBQVhwejMySWhTTXAyLUcxMDdWZE5zdnlINzFNeXhacTczeWdhcE1YNksxNjE1LS1ObzVWQTFFNl9lNU5BeGJPNHBzZ0V6dmtaMVFna0gyZGtDLTdNQjE2cWVxTnlBY3Q0RQ",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "nautico",
-      "nome": "Náutico",
-      "data": "2026-12-14",
-      "titulo": "Náutico negocia com atacantes para repor a saída de Vinícius",
-      "fonte": "LeiaJá",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMW5fWmZ5WmtUcGM5X0g0VDRVeEVPRDFoRkxEVHpSREJDeWExVERteHZhdDNaVXhJVHBOMFQ5amcwc3ZtTWNiaUQ5aXlKQmNXM0NuRXprbXJqWmMwMU81ZTktTU1hSlRnam5RSEtPVGh0dGU5NjlDaWtWZEZuM0sta1dHbDF0TDB5al9abzZYYkQyVU81eElEcHFNcGt3aVpuTmVqRGdIUQ",
-      "tipo": "saida",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 1
     },
     {
       "id": "ponte-preta",
@@ -801,18 +813,6 @@
       "outros": 0
     },
     {
-      "id": "sport",
-      "nome": "Sport",
-      "data": "2026-12-10",
-      "titulo": "Sport recebe transfer ban por dívida com Cuiabá na compra de Matheus Alexandre",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTVZMN2xmWm5WZlVzY1VCbXlxMjB5LU5sZG1vV0ZQbDdwU3dmNGs5QndDTW9kNVNJYXBUa0xmN3NIT3RVYWFVSWJ0Mko5OXN6Q2ttVlVWRGMtM0wtMDNRQklVSkxPRkJjWnQtNzNfY1pmRW10dlJsbmEtVmI1eHpHd0pPZy1GbmtaekJ1MTUxWDItLV9jVXRySEJKUXo3YzBsakJaSktFT1EwYXVBbzVhSndTVHk4NUg2LTMzZkRuekZ1RHVRZ0FNUkRMYjRENktSRk4tSU9tQmFPaWEtSkJ6QdIB7wFBVV95cUxQUzFhVnlaeFZIcEVSQ21JNmp6UU5GUE9Xc0xUOHQtMkxQZC1HMnJPS2VqNmE2LUxQd1dLai1nZWNTTkQzRW1Xck9tT255WWJhb2ctYTc5NnZocU5BSVJGbEp4dDl5Uk04NmM1cVRjS2EwYmxhLXRkTWJxSDJCa0c3R3phMmF4eFhYZFZfWmlwMk9FMzR6UkJNdUhRVTA3aHdGbmJvTk5QQmZRNHd5WjltUzlVMXBXVy1PLVhjRElTb2FVeERyUTdNdnlyenFGZlRjbnloWlhQT3lndXM1am16NTVodU8yS25aaFc3X1k0bw",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 1
-    },
-    {
       "id": "amazonas",
       "nome": "Amazonas",
       "data": "2026-12-09",
@@ -873,16 +873,16 @@
       "outros": 0
     },
     {
-      "id": "figueirense",
-      "nome": "Figueirense",
-      "data": "2026-12-02",
-      "titulo": "Figueirense anuncia Kleberson, pentacampeão mundial, como novo treinador",
-      "fonte": "Esporte Campeão",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTEVBUFFGcGttRTBXakVWZ2dkM1liOVJHY3ZuZ203d0pKVzlqMUZSeXRzb0NIUEh0allWSkczVjgtR3hZdGcwSTVQeTJYTzBKUDU0U0UycHZtdlJORlBDYVc1MW14TkVkQVFaSFIxYk40cHFFbUROYVJZRjh4enB6b1c3bGNmdTRIbUFRaFVJTEs1dmlSdmUwaHNiQWp5cTlYbng4UVJkemc",
-      "tipo": "chegada",
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "data": "2026-12-07",
+      "titulo": "Amazonas perde Marcão para 2027; goleiro acerta com América-MG após rescindir contrato",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVk01VkhNbmJtQ3FYYVRtN2RTNlZDaTJ3R2FOUVBGVFFsMVhvdmZsU3RVRi1mdjdKRUdIem1BcS1haXZzdVBnai1TWFdrelZjSjdTRVVWejdHNzJGRFotNEFLdDZoSVZKQUh1UHpuUUJaUl82YVp2NW9JakFadTRJaGp2al9HNjZLOW92N2JLb0l3cWYxN3JXekpValRHOThfX1J4VklpZjVZLVo2MDJFQUJ2dmdZcFRlbU4tbU9FckNVZ2FpcjI4TkRWaXkwaXpqVVNBamxjeUVVb2lCb0hTUktrOTZaS0hISmtkRHA5T1J2d9IBgAJBVV95cUxQTzE4QlZCbUZ3NlV1eFBkeEttWW56d1NNN05udkhpTnZuTER5dmpRWHJ0VDNkbnZSWk1ZVkw2a2F5dFNfVzVyb2hReXg0UVRmckRaVXB5VUdGNUNSNnpVeHF3d1dqX0xWdVlYUWdzdHpOekhDT2E2c2lZbGlHMXdNbExxLVY2dlVsUDUycGJJS2FUVGRoRWloYWRjSDRZV0tMblBzTGRaMVhXQ1pwWEtGNU9ocFRfQW9oN1V3TzAwQ1NXVlhQNEV4RmNyUW11UjVSakdSRjBjUDVtdTI4SnAwMGluUWFzUW5mRGZvbUp3SHZQMnVuVHZleTB6bVVjNHFw",
+      "tipo": "saida",
       "sujeito": true,
-      "comissao": true,
-      "outros": 3
+      "comissao": false,
+      "outros": 1
     }
   ]
 }
