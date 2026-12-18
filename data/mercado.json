@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-17T22:32:39-03:00",
+  "atualizado_em": "2026-12-18T05:28:10-03:00",
   "clubes": [
     "amazonas",
     "corinthians",
@@ -21,6 +21,42 @@
   ],
   "itens": [
     {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-18",
+      "titulo": "Grêmio negocia contratação de centroavante da MLS",
+      "fonte": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV2JHOTJYZjR2V2l0NEJMclB0WUY5NTZ6dFlpeWhweDFPaW1HSC1HbXB0R0dKMXRvRnFjMlI3VkRUQjkwcDhTN0I0RkpUY0lmZ2p2UzJJMzZZd19kelJoYU1TVXhxQm9aU2U4QkxyYWZmOFdZZEtoazdSOUhLV19HNm44WWhmRm0zY0dKcTEtQlBnbjFnQTF6YzZidlJ2QTBnR1VWc1JkSWlIRkZnaUEwSXFkbF80ZmFNX0dGcDhWcGZ0bXpXSWwzQV9nWmFzQXRyQ1g5UnFHZFZLWTBE",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-18",
+      "titulo": "Grêmio anuncia a renovação de contrato com Renato Gaúcho até o fim de 2027",
+      "fonte": "Estadão",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc1JDY0x1VEhwNG5XSjJOMUFlZzRwMV9NNFVZYnFUcU1aMjU0YzZzT0lDbVpzM21kcHhFQVVMODQ2bFpZN0JrMjZUeFR3a0pSYnVTZUtCRDBNbE4zazZ2c2l1NEdkUy1tYXFmSVhBR2diV2NQX3dFVDBYSTZ5azNxd3RwVHNmcldvNXJicDRNSkhFcml5bFhaUzJ6N2x2MVN0Q2xIVENnTnpnczNLZzdfcU5jWk9pb0JOM3V3RUxGTUZmRi1va3ExS0ZjTEFnUQ",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 18
+    },
+    {
+      "id": "internacional",
+      "nome": "Internacional",
+      "data": "2026-12-18",
+      "titulo": "Internacional abre negociação para contratar goleiro Tadeu, do Goiás",
+      "fonte": "Jogada 10",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbm54MFgydG9GUjRzLU1tZXprVUZ6WWtMeWVMcWtlNGNMdlJxQTRkdG9ZRzFfZVhQYldjbmpzMTljeVIzeW96SkNaZVVEakJEQVZoM0hYZmpxeEt3aHFidFR6QVdYRk1YMHl3SXcwLWZYbkttd0xmSFpmdHhKMkVFQlI5STk0cUlOWjZQc1RQWm1kejZkb3VR",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
       "id": "atletico-go",
       "nome": "Atlético-GO",
       "data": "2026-12-17",
@@ -30,7 +66,7 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 0
+      "outros": 1
     },
     {
       "id": "atletico-go",
@@ -114,7 +150,7 @@
       "tipo": "punicao",
       "sujeito": true,
       "comissao": false,
-      "outros": 5
+      "outros": 3
     },
     {
       "id": "ceara",
@@ -138,15 +174,15 @@
       "tipo": "saida",
       "sujeito": true,
       "comissao": false,
-      "outros": 4
+      "outros": 6
     },
     {
       "id": "corinthians",
       "nome": "Corinthians",
       "data": "2026-12-17",
-      "titulo": "Gui Negão fica perto de deixar o Corinthians por empréstimo",
-      "fonte": "CNN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd2stQWVybjA3QVZYb0RNVnR0OVZzM1M2QW9hWHZyd3RBWTV3eFRrWV9ha1ZHaldkN093dnloS3JPNGJpVDNISDJuS1FwRTRVNWs4YjVNYllNT0pJdE5xSERNS1ktRTR1aEw4RXZwS0d0aWMxN2xuZHFEZXYzMVU0bWdnbUotQmRXSzB1Qlktc25WME1XcGlJelZLcHlXNGd3LU15MjRwUDgzQUZrYk5JMDVFejlOcEZDN1E",
+      "titulo": "Napoli avança em negociação por André mesmo depois de reduzir proposta ao Corinthians",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVGRoV2laelBrcTQ4emFhVDZyTnRTcWNFMjI0M19iQS1fTFhxeldLaC00T0VnbUJnYXhJUEgtaE8yYkxKWFl3N2F5LWZwUE12clg5SjJzOWtmQVdFbEFVeTJSNXJPcFNkWFJYRUxQYlBablR2UHpsWTIzZS1DMXI1UzgyUWxNRHVJZEUtX0NMaHgzdGdTbUZoSm9Bc29vSjd5X2dTRFhWU2Z2ZHBzTm1tNDFKN0ZTNDFJRHVGdGh6c1RIZFZaUUFSYUYzZVprSFBrcmt2OHpOSEw3ZjZBd0JhU2JtNFI5UDZ0MWRCbUJ30gH8AUFVX3lxTE40T2tGbXA3XzlRdHFKcWFaLWVPaF9sVEJMV2FrWkxhUTY5RmFLcXA3UktVZXdLTkRMaVNLTnhKOUNzczNtdndfSHY3VFlhcGxOZ3hoOWJIUVVXdFdLek9VUHpjN0tkc3FueVRzdk9HbnBQZmhnaWVGeVBZMGhrdGltZTUwenFOM0xLb1hvdjRIVFAyVkdwLTRRMXhDVlRWeFZZRGxYTEhIUS01N2dyV2w4SElOUDB2OHRFYVZlRlRNSDNaNlVXdjJFRmswbm9PaDBVcUE1UnVfYVlXb1Y0TWRNQTFRc3RqT2lDaEZpSm9iT3lYZWVsczA2ZmMwcQ",
       "tipo": "negociacao",
       "sujeito": false,
       "comissao": false,
@@ -156,9 +192,9 @@
       "id": "corinthians",
       "nome": "Corinthians",
       "data": "2026-12-17",
-      "titulo": "Napoli avança em negociação por André mesmo depois de reduzir proposta ao Corinthians",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVGRoV2laelBrcTQ4emFhVDZyTnRTcWNFMjI0M19iQS1fTFhxeldLaC00T0VnbUJnYXhJUEgtaE8yYkxKWFl3N2F5LWZwUE12clg5SjJzOWtmQVdFbEFVeTJSNXJPcFNkWFJYRUxQYlBablR2UHpsWTIzZS1DMXI1UzgyUWxNRHVJZEUtX0NMaHgzdGdTbUZoSm9Bc29vSjd5X2dTRFhWU2Z2ZHBzTm1tNDFKN0ZTNDFJRHVGdGh6c1RIZFZaUUFSYUYzZVprSFBrcmt2OHpOSEw3ZjZBd0JhU2JtNFI5UDZ0MWRCbUJ30gH8AUFVX3lxTE40T2tGbXA3XzlRdHFKcWFaLWVPaF9sVEJMV2FrWkxhUTY5RmFLcXA3UktVZXdLTkRMaVNLTnhKOUNzczNtdndfSHY3VFlhcGxOZ3hoOWJIUVVXdFdLek9VUHpjN0tkc3FueVRzdk9HbnBQZmhnaWVGeVBZMGhrdGltZTUwenFOM0xLb1hvdjRIVFAyVkdwLTRRMXhDVlRWeFZZRGxYTEhIUS01N2dyV2w4SElOUDB2OHRFYVZlRlRNSDNaNlVXdjJFRmswbm9PaDBVcUE1UnVfYVlXb1Y0TWRNQTFRc3RqT2lDaEZpSm9iT3lYZWVsczA2ZmMwcQ",
+      "titulo": "Gui Negão fica perto de deixar o Corinthians por empréstimo",
+      "fonte": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd2stQWVybjA3QVZYb0RNVnR0OVZzM1M2QW9hWHZyd3RBWTV3eFRrWV9ha1ZHaldkN093dnloS3JPNGJpVDNISDJuS1FwRTRVNWs4YjVNYllNT0pJdE5xSERNS1ktRTR1aEw4RXZwS0d0aWMxN2xuZHFEZXYzMVU0bWdnbUotQmRXSzB1Qlktc25WME1XcGlJelZLcHlXNGd3LU15MjRwUDgzQUZrYk5JMDVFejlOcEZDN1E",
       "tipo": "negociacao",
       "sujeito": false,
       "comissao": false,
@@ -192,11 +228,11 @@
       "id": "corinthians",
       "nome": "Corinthians",
       "data": "2026-12-17",
-      "titulo": "Corinthians vende André para o Napoli; veja valores",
-      "fonte": "iG Esportes",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcjI4RVhYWHRhRWxQN3UwbjZQOHRHa0szR05NX0o1a21OWmxlbllEOGhfc0REV0JEaWpyektGZWM0Tm54a0Y2ZWtEVkJCR1JqdHluSE5zVWhoWjZaSC1XR09SdDNxSHBmblRma0s1ZlhmU2o1XzBoejVOOVJkbm1FbVlZenhMR1VpXzBJZEhIa2dXekVNS01BVlJOUUNxMVVMa1HSAacBQVVfeXFMTUpsNTh4aHNweThOcVpGa1MxcUlFTkxyczZPZHFWdG1NWWhRcThzalVwcGw0LWRMTDNRR1VLZTFqMXRNSDZVOU5takFpc0xfRi1SU09lQ0hSbXk3Z251bjdONHNRYzNmY2gtbUlaTzRDZmtCM3BWNHM3RTRPTGo0R0lmS1Q1VFBBZGpjS1RjOGNhZ1R3eU5wSFpBcWp2NjhtSUpRZDRkYm8",
-      "tipo": "saida",
-      "sujeito": true,
+      "titulo": "Inter quer trocar Alan Patrick por empréstimo de Gui Negão, do Corinthians",
+      "fonte": "Band",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd3lzTFU5anRTTlVLbUpleHd2QWFvZzN6UEVTQ29oTjRIS0FSZ01ON21xUW1iMTM5S0ZoNGRZVHNoM1hSYWNPNmM1RTZoS0dmdG9ieFpkR2tldnJmcnBhY1F1NjVhdnhpVi1HQ1h1U2ZNOVZiNkJWcGNiU0toNm8wRGxXRlprdHd1LTB6NTh0S1F0dmJUaDBIU3ZsMmZVdXZKZHNUbjRwTlUyaXQyM2kzYjZvZTJVSFU3UVE",
+      "tipo": "negociacao",
+      "sujeito": false,
       "comissao": false,
       "outros": 0
     },
@@ -208,18 +244,6 @@
       "fonte": "soufortaleza.com",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TcjRUU0o3SFBhZXVTM19MRWhnRmRDeEJtUURzd1hPTFRhNkxkVkRoQXJ6LUxpV1poRUhGTzUzQ0JzbG9LYXdZV0JIQWdyMWhNTldRWW9Wd25DZ1RHcFFUSzhNVHYtbDlqR0xsYTVxYkVWS2N2N19lOQ",
       "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-17",
-      "titulo": "Grêmio negocia contratação de centroavante da MLS",
-      "fonte": "GZH",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV2JHOTJYZjR2V2l0NEJMclB0WUY5NTZ6dFlpeWhweDFPaW1HSC1HbXB0R0dKMXRvRnFjMlI3VkRUQjkwcDhTN0I0RkpUY0lmZ2p2UzJJMzZZd19kelJoYU1TVXhxQm9aU2U4QkxyYWZmOFdZZEtoazdSOUhLV19HNm44WWhmRm0zY0dKcTEtQlBnbjFnQTF6YzZidlJ2QTBnR1VWc1JkSWlIRkZnaUEwSXFkbF80ZmFNX0dGcDhWcGZ0bXpXSWwzQV9nWmFzQXRyQ1g5UnFHZFZLWTBE",
-      "tipo": "negociacao",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -252,11 +276,11 @@
       "id": "gremio",
       "nome": "Grêmio",
       "data": "2026-12-17",
-      "titulo": "Odorico Roman fala sobre interesse do Grêmio em Arthur e Cebolinha: \"Renato teve sucesso com eles\"",
-      "fonte": "GZH",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPV1dJMnVsb0xFV3FscTFQOWZBYUVPNmR2V2pmNzk3SlF4ZE9CZGdVWmtaSFFHbDNKUzdOWHptYU0xeHFUc0UtS2RkeDRGMUtMMjNaWjRYVVV0YldiQ2lFd2ktY3liSFA1STVrSHFGaVJVeGI1TGN2ZGxhWnRfSGdmSjQ1eF9PTUxlRlAyalBkXzU1NVQ2MlRJcTdXdlJCUnFENTdnc3hxMEw0bDlyZ3pPemJaTUd2LTVxdFB0ZmdmeDZRNklUQjRfcEFjQ3VwaEtjMkFDRVhDUEhmX0ZmZWxwZHFyMEh2cDl5eU5idTl3dEhXNVJ4eXg1WkE2NWVpR1RUQ3JnRktkLVNBb1JFeXYyWGx6SDJYb2RMTGc",
+      "titulo": "Grêmio e Palmeiras têm divergências em negociação por Caio Paulista; entenda",
+      "fonte": "CartaCapital",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa1lrNDY5bjFMWG85cU04STRvUVJRdHQ2WHA4QkNldTRLUnZQMFJFMUlNcUtTTXBrNnNHZ21kQ1M5Qm5GWWNxUWhlTWhhd2tsUmZUejM2aFkxUjNFYy1sTVlkaHZ0bWllbEhpMjVkcVprcEZlQ19ZblJjc3Y5WkN3TUtZd0JTdzBxYVBMQTE4cGx5cUlWbnpmU1JVbFA3alNRNTV5UTk2dzY1S1dsNGtRM1pwb0RSNVE",
       "tipo": "negociacao",
-      "sujeito": false,
+      "sujeito": true,
       "comissao": false,
       "outros": 0
     },
@@ -264,22 +288,10 @@
       "id": "gremio",
       "nome": "Grêmio",
       "data": "2026-12-17",
-      "titulo": "Grêmio busca acordo para manter Caio Paulista",
-      "fonte": "Correio do Povo",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYTA4aDJPNzFNbk5zTE1OdkJwZHA5ODVGNzVQQkpCRS1tbVA0MXNDUlB5QlROc2hLSjd0R2RqQmdsbC1hdElVQ1VSMUdCQkE0Z01uMUJOZnVlMkNxc0pfbUtfMHcyWVBlY1VZeTV1dV9uNkE0X0MzLVVJMjVvYUVrVnJOeVRmcnhlWF9RbjJ6MWVLMmNQU19Lc0x1RTFwd1R0QU5WcFlRbDdpdFNGZUE",
+      "titulo": "Odorico Roman fala sobre interesse do Grêmio em Arthur e Cebolinha: \"Renato teve sucesso com eles\"",
+      "fonte": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPV1dJMnVsb0xFV3FscTFQOWZBYUVPNmR2V2pmNzk3SlF4ZE9CZGdVWmtaSFFHbDNKUzdOWHptYU0xeHFUc0UtS2RkeDRGMUtMMjNaWjRYVVV0YldiQ2lFd2ktY3liSFA1STVrSHFGaVJVeGI1TGN2ZGxhWnRfSGdmSjQ1eF9PTUxlRlAyalBkXzU1NVQ2MlRJcTdXdlJCUnFENTdnc3hxMEw0bDlyZ3pPemJaTUd2LTVxdFB0ZmdmeDZRNklUQjRfcEFjQ3VwaEtjMkFDRVhDUEhmX0ZmZWxwZHFyMEh2cDl5eU5idTl3dEhXNVJ4eXg1WkE2NWVpR1RUQ3JnRktkLVNBb1JFeXYyWGx6SDJYb2RMTGc",
       "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 1
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-17",
-      "titulo": "Pelaipe ainda negocia saída do Grêmio. Cebolinha teria que baixar muito o salário para vir",
-      "fonte": "Correio do Povo",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaG55NE1NTHM2NGNna0xNdTZnSkJXMEdlYkJNRl9TTTBDOURzN0IxZkJ1TWF4Q3pUNDk1X2Q4ejZFWThvOUFYMVRDRzdwb3pCdjZrNzZiQXNvSjlvbTMwMFl2TFhNNjE0UXdNc05qM2FIdktGSWZPRkFsMUVVTUp3eUhlTkhYNkdPY1ZDWDMzZW1BLTREdEZkdlZxNEMxS0NKbENWYnJHOFB3U2RLMVdkVnlsRmoxUm1SRGYtQmRFcWUxQ3VLd0tkUGE3RXlaaS0zMU8xWGswcV9xVlZjUDYwYmxpSllwc0k",
-      "tipo": "saida",
       "sujeito": false,
       "comissao": false,
       "outros": 0
@@ -336,22 +348,10 @@
       "id": "internacional",
       "nome": "Internacional",
       "data": "2026-12-17",
-      "titulo": "Internacional quer Gui Negão e propõe ao Corinthians troca por Alan Patrick",
-      "fonte": "Jogada 10",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3Z1NEx6a2ZSVFhfNFU1bTk0S0pwR09YRkZ5ZFVKeGxheVVuSEVtbUROa1UzanpNZE9GcXBzM19sZktsbmdZbkR4eGpQOVA1dTZ6WmtKVVZuWmZodmw1bldEOGU1RGN5N29sWVR3SnFCRlJJeWtKb2lUVFBMcHRCdElzc3RlY1RiTjBaLXVtaXNNUUF3Z1dtWnRIT0toRXllR3fSAacBQVVfeXFMTVFfX2ppem5zTHAxSUdQUzMyV3NtQ3FOa3JMOTU1cEtreTZJWGk3UFBZN2FpRFVIcW9jXzh1encwMFp5OGNkamMzREJlZVBSd0hRWGtfNUtVVWprU21IZXVnQlR2c0U3dHhqNWIwMmhFeUpHQ2hWdHE1OEF4WjhhYXBZTU5sTV9ra1Jmbm16dUdsQTNzdXVYSGlxSl9maDlBU3o4UFhpVW8",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "internacional",
-      "nome": "Internacional",
-      "data": "2026-12-17",
-      "titulo": "Internacional anuncia nova dupla para comandar movimentos no mercado",
-      "fonte": "SCInter.com.br",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN3dqZUhVcm1lOGctZ3dNSlRZaXFHdElVd1BvaVFCZWFMbW9Zc1JqX3lFMFcwU2xkWXU2MFZ0WnVZSDBVcm1MY1hnRlBrRXMwemJWc2diek9vTTRVa1lTa2EwVWpIRHFndFV6d3M5QWtrb0JWS0V1VHoxVGhfdVJBVVVXMTI3QlZ4S0FISkZQYXVDdw",
-      "tipo": "chegada",
+      "titulo": "Inter encaminha contratação de lateral que está de saída do Goiás",
+      "fonte": "Portal Somos Colorados",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTUZTRmNCeUh5WnhzeGF2aEY1U2FKazc4cXpGNDN1OTVnakhIZkN5Rk5pZU9ScjktZ2NRUUJSaWJlUFp2Mi1YVVZmTEsyYXRQRzN1RGcxN3FpLVdsRnBBQlItanFxWDd5TU9VYXo2T3Q3NC1WODFNc3NVeFQzZGVOeXVsZXN2Q29vNUtuaEFtV3dtakxUWjBOMHlDeng",
+      "tipo": "saida",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -432,13 +432,13 @@
       "id": "santos",
       "nome": "Santos",
       "data": "2026-12-17",
-      "titulo": "Fim da novela! Santos anuncia renovação de Cebolinha",
-      "fonte": "LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbWUtd003eWg1SzgyUFVfemdfX28xbHdOYWZyN3BQRFlpS2xtZnhTTUpkZW5uS1o3eGhfMGRjN1k2clh5Zl95T3hwNmRlN1NRU2RINHdjeVRVZFI5UTNkR1lkeGY2blhIUVVQa2ppbk9taGU3d0pRY1ZlYXdQVXNKVG9keEFvaGNlMHJqY3hRWkFoUQ",
+      "titulo": "Santos anuncia renovação de Everton Cebolinha; saiba detalhes",
+      "fonte": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFp6M3IzSWZ3ekNUaFpqLXVtX2ZNdEJWRlpIdjFxRml4a01kU1ZjNzlwMkRPWXVLd0NkY1NVeE56M2FBR1JOVWNQNGk0VEx6T0FSaXA0U0NuMUhUMXA3bnBqSjBpOEhFQkpFWnhaS1BpTEJXQWNVMkZsTjROVHE3RzVEcGlCRzQ0MDdZZksta2xyeHVuSlNHd1phRUZsaHU4M3BKTEJOakQ1b1o3TWZFNDZpX3Y",
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 9
+      "outros": 1
     },
     {
       "id": "santos",
@@ -468,13 +468,13 @@
       "id": "sport",
       "nome": "Sport",
       "data": "2026-12-17",
-      "titulo": "Mariano Soso recusa proposta do Sport; Saiba motivo",
-      "fonte": "MeuSport",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ2JJdjVVSXU5TWtnVVBtVUJmeHZ5QlBfQmI2TVpmQW1xekxUWXhoWnR5czRnUFFrY0ZXdWgxQ2VJbXVhNWk1TFBIM0ZZU1pVZ2VxTUhhWFZnRVdXcjdwUHBpWTc4eTg4WFhOVDYzcFdDUElNOE03NVJvSksyN3R0cw",
+      "titulo": "Mariano Soso recusa proposta do Sport e não seguirá no clube em 2027",
+      "fonte": "Jornal Opinião",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYXRSZ21mQ0d1STc5LVh4a3ZfX3ZCZExtQUhCM2UzZElXbjcxTWR3VVVBMTBMOW9hanNEX3RnY0tsWWNFaTdMcHpBTUQ5U1pFdXJUSzQtSU9tSVRpbjhfSFdkNW55OUszUEZLTUg2MWU2RmVnb1ltLUJLQjJMMXpUY0t2UmpCa2tDZUV4cmZpQmlweVpXUTRzWG1JMA",
       "tipo": "negociacao",
       "sujeito": false,
       "comissao": false,
-      "outros": 0
+      "outros": 1
     },
     {
       "id": "amazonas",
@@ -882,7 +882,7 @@
       "tipo": "saida",
       "sujeito": true,
       "comissao": false,
-      "outros": 0
+      "outros": 1
     }
   ]
 }
