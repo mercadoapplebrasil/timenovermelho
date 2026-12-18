@@ -2,6 +2,15 @@
   "desde": "2026-12-07",
   "eventos": [
     {
+      "data": "2026-12-18",
+      "tipo": "nova",
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "uf": "CE",
+      "qtd": 3,
+      "origem": "robo"
+    },
+    {
       "data": "2026-12-17",
       "tipo": "nova",
       "id": "amazonas",

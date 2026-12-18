@@ -1,10 +1,10 @@
 {
   "fonte": "FIFA Registration Ban List",
   "fonte_url": "https://knowledge.fifa.com/registration-bans",
-  "verificado_em": "2026-12-18T13:22:47-03:00",
-  "mudou_em": "2026-12-17T22:32:39-03:00",
+  "verificado_em": "2026-12-18T17:39:01-03:00",
+  "mudou_em": "2026-12-18T17:39:01-03:00",
   "total_mundo": 1488,
-  "total_brasil": 44,
+  "total_brasil": 47,
   "clubes": [
     {
       "id": "amazonas",
@@ -157,6 +157,46 @@
       ]
     },
     {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "uf": "CE",
+      "nome_fifa": "Fortaleza Ec Saf - CE",
+      "nome_local": "Fortaleza Esporte Clube Saf",
+      "nota": "",
+      "punicoes": 5,
+      "ate_quitar": 3,
+      "feminino": 0,
+      "desde": "2026-10-08",
+      "ultima": "2026-12-18",
+      "lista": [
+        {
+          "inicio": "2026-12-18",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-12-18",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-12-18",
+          "periodos": "ate-quitar",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-10-09",
+          "periodos": "3",
+          "publico": "Masculino"
+        },
+        {
+          "inicio": "2026-10-08",
+          "periodos": "3",
+          "publico": "Masculino"
+        }
+      ]
+    },
+    {
       "id": "internacional",
       "nome": "Internacional",
       "uf": "RS",
@@ -256,31 +296,6 @@
         },
         {
           "inicio": "2026-10-09",
-          "periodos": "3",
-          "publico": "Masculino"
-        }
-      ]
-    },
-    {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "uf": "CE",
-      "nome_fifa": "Fortaleza Ec Saf - CE",
-      "nome_local": "Fortaleza Esporte Clube Saf",
-      "nota": "",
-      "punicoes": 2,
-      "ate_quitar": 0,
-      "feminino": 0,
-      "desde": "2026-10-08",
-      "ultima": "2026-10-09",
-      "lista": [
-        {
-          "inicio": "2026-10-09",
-          "periodos": "3",
-          "publico": "Masculino"
-        },
-        {
-          "inicio": "2026-10-08",
           "periodos": "3",
           "publico": "Masculino"
         }
