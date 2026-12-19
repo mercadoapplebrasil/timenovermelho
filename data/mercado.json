@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-19T11:20:10-03:00",
+  "atualizado_em": "2026-12-19T11:25:26-03:00",
   "clubes": [
     "amazonas",
     "corinthians",
@@ -127,6 +127,18 @@
       "sujeito": true,
       "comissao": true,
       "outros": 2
+    },
+    {
+      "id": "sport",
+      "nome": "Sport",
+      "data": "2026-12-19",
+      "titulo": "Mercado da Bola: Ex-técnico do Atlético-GO deixa o CRB e acerta com o Sport",
+      "fonte": "Diário de Goiás",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSFFOcjhma3ZfU3JjWHNGUktYZkFMMEVrZDRmRHZETGV0THFmaDY2NFdBSmhYV1Q1TW9QOVlGV051QldNTWZVanRtam9wZ0NzNmVyN192LWJRTUVLQnZOYnQ2eTdtZXdOQzNCNHB1aU9SRzVFLUFJdEVxQVlDeE11a0FqaEJLSS1nU1JDQ0VQUzh2M0pycGtoUVhtT3YtM0xEWW9RQjlJVnZxRzRta3FWcQ",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": true,
+      "outros": 0
     },
     {
       "id": "amazonas",
@@ -795,18 +807,6 @@
       "titulo": "Sérgio Ramos dono do Figueirense? Grupo espanhol faz proposta por time catarinense",
       "fonte": "Bolavip Brasil",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YdFhhMGl2SUF2dDVralBjRnduaDE4LTZMd1pOS1l4Q2RjZ0ItUVBiLS1GalgtNlFuSWZLMFpqbjNuenhJelhTVDVzWWY5UWwzOE94cjdOZ3plUnZWS0ZVLUt2ZG9VQzZ0ekNn",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "sport",
-      "nome": "Sport",
-      "data": "2026-12-14",
-      "titulo": "Sport negocia volta do zagueiro Rafael Thyere à Ilha do Retiro",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZTRpdjNaaVZ6WlpWTUJrZjZ2ZGl2NHlMZ3BsV1k2bS0zNEV6T2daX3phNnhUcGpCWTRELWp4NkFzZ1JfUGlKVmRJTjV5ZjF2Mk5fVy13OTBHcE1qalVqRU1FTS1hMlZTTUtIUmg4UVNneXQ1am1LS0JuR1pRdTN1d0xKNHlaN0FtTVpoZTNOb0sxSEhZVU9hUkxQLVpycDR0RGs2Vlo5M1BRd01OSkZmeERiQ084VEUteVZJZXE2TWl4RF9HNllHcThrVdIB2gFBVV95cUxOQ19YdW5kRTFUTFNvT05OaGJlWlgwWGhIeVNUUTd6M1VVTTRHZW9oT0JaOXNtcGNNMEpoVVVjaEhWMk90OFBqanBxUDRTTks3aVEzMVg2bVlldUZWRWNXTTQzWTgtc0NNa3Rpc2V4VERmT0h1TjNjY1JpOXV0WjZMSjlYMEJFeTZaUGdTTHM5ZEZBZldUVjNoeUpxSm83RUJZN0wwT3E3S2hUU1BoaW91OC1vam43T2FORXVVVmZHOHVmVEp4ekVraS1hNk9lTnZsWk9ZUmZ3cDZMQQ",
       "tipo": "negociacao",
       "sujeito": true,
       "comissao": false,
