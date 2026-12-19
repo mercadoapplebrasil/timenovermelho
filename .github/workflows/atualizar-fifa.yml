@@ -36,7 +36,19 @@ jobs:
         run: |
           npm install --no-save playwright@1.49.1
           npx playwright install --with-deps chromium
-          node scripts/atualizar-fifa.mjs --navegador
+          # A FIFA às vezes recusa o robô por alguns minutos: tenta 3 vezes.
+          for i in 1 2 3; do
+            node scripts/atualizar-fifa.mjs --navegador && exit 0
+            sleep 45
+          done
+          # Bloqueio passageiro não é defeito: só falha (e avisa no celular) se a lista ficar mais de 12 horas sem conferir.
+          node -e "
+            const d = JSON.parse(require('fs').readFileSync('data/fifa.json', 'utf8'));
+            const h = (Date.now() - new Date(d.verificado_em)) / 36e5;
+            console.log('A FIFA não respondeu agora. Última conferência há ' + h.toFixed(1) + ' horas.');
+            if (h > 12) { console.error('Mais de 12 horas sem conseguir conferir a lista da FIFA.'); process.exit(1); }
+            console.log('::warning::FIFA fora do ar para o robô nesta rodada; a próxima tenta de novo.');
+          "
 
       # Mercado, páginas e "Salvar" rodam mesmo se a FIFA falhar: os contadores de dias e as edições manuais não esperam.
       - name: Radar de mercado (manchetes dos clubes punidos e lista da Anresf)
