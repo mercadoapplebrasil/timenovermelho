@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-20T02:17:22-03:00",
+  "atualizado_em": "2026-12-20T09:36:26-03:00",
   "clubes": [
     "amazonas",
     "corinthians",
@@ -31,6 +31,30 @@
       "sujeito": false,
       "comissao": false,
       "outros": 1
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-20",
+      "titulo": "Grêmio tem prazo para comprar percentual maior de Wallace e estipula preço para venda",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX0dYMFFubUotaHdZN3J2dk53SDFzbFhtQ09PRUtZRy14QXRYUm5PWEV6NERDeVE3UWMtWUF5MXJ0TC1yZ2NSTk9SNUt5R0pfdHlWRTNweXZWeUZjLTRTdGltQU5UVWFwVENpV0pZMG9xRDlHbGlhMWRyLXFTVGI2RTB2eDBmeWpkaW1YQmJrbGJMMFo4QnBCS2ZteGxmWFcyd0c3SHFaWFpGaUVOTXFIa2h1aWRxNUV2dEhSemFGSmVPUldkclBvT0RMbHYyYXZNVjUtWXdXSTdJRDJvUnZ1Z0RkN1Yxa09KczRJ0gH6AUFVX3lxTE81RHJKNm1kdTV0eVRfcnF4MW0ycnNPb2JiQmJEWmdRV25tUUJmUlZIR0x1WWZfYldvUUEyckFQSldNTEIzQ2xieWR5WEw4RmxzWExIdDROS21BM04xTUxfZ1BUMFZuT19wZmF2YVJaWFBFV0xKTjZqMjE3aXpKdVY5bTc5MzF4azU0czRKOGJLeWdEQ2dkVF9HZm41YUYwazlrRXloSE1fZjZadFlYLU5Sek5TcHhTUEpKczdYVWd4TU5DbnpuZ0dyZy1aZ0ZGd0sxZVZqdFVkeXRoT2k5Q2MzY0h5Y3FDRE1SbmlxUlBFdjBKRFVUSTg4RXc",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "sport",
+      "nome": "Sport",
+      "data": "2026-12-20",
+      "titulo": "Sport contrata Fábio Matias e paga multa de R$ 300 mil ao CRB",
+      "fonte": "TV Sim Brasil",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGhkWk5YQ0F0TE56Mk9xeVQ3VGlOSHVUbGpTTjkxY3lydGRwUjZhbGFQZEE0LThUZDUtSDZ5U1dNdUFmcGU5ME9FeEJqdHAtd0NmRVZBVVk3Mm55THdfSHRpdVdCUzA5M2RzYW5kcFk4YVQ2TGVPOXFSMW1mNTRRdXppMVFTcDR0MlBzLWg5bjBKc2xXVk5CaTcxQWtNQ1ZyUnYwOUE5NXpTOTJKM3YxMnhHQ205UQ",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 2
     },
     {
       "id": "amazonas",
@@ -108,10 +132,10 @@
       "id": "corinthians",
       "nome": "Corinthians",
       "data": "2026-12-19",
-      "titulo": "Inter acerta a contratação de atacante do Corinthians",
-      "fonte": "GZH",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVnpYbThBbXN6SWJ0aExiR09XYjFubjhZNmFuRlJWNXhTYkIxNDRTaGhVVjlpOHFkZWg3bFZzV2dRVGIwUmhVaFV3S3o5TUxrOTRnd0o1c2lVNTBmajA4Nm5fdDNxUURQSGtrVWJsRlRfRW5IeFlHaU9MWlpVOVdSbmhhTTFPRUV4M2lYY3lkdUJhUHV6QTJSSVd6bFFuOGc3OVM4bE9feGR4aERvdmFsd3hCbXhGMXZIQWZWcFg0Vm1PWWRIeEphVERCaU5Gd3RrYUQ2RnJ5cnh6WEpJeUE2LTV0VjhtY0U",
-      "tipo": "saida",
+      "titulo": "Inter encaminha contratação de atacante do Corinthians; veja detalhes",
+      "fonte": "Band",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFB5Y2ExSUlGS0wyU2EyamJmeXB6Qi1JZ3FFTk5tQ2pOdEl3NnktYUJEZElXM0NKaFJaMWFSLWloaDNwOTk0NTd3bkFUSEVSSlJyRmhheHRmRU0tOWphYWQ1X21aTVdYLWs0ZFRpNV9IYjBnNEpoZEJSbW9Zc2NDRUd6SkdiUXFlNEpnanNCOFNOMXp0QnlqdUtwX3VZcTVCOV9MYldiQzdzLTdscnluUkt5Zmw4LUdoTVZHWmM5WkkyZmE2Y3d6TUZQczI",
+      "tipo": "negociacao",
       "sujeito": false,
       "comissao": false,
       "outros": 1
@@ -126,19 +150,7 @@
       "tipo": "negociacao",
       "sujeito": true,
       "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-19",
-      "titulo": "Vojvoda diz 'sim' ao Fortaleza e encaminha renovação de contrato para 2027",
-      "fonte": "O POVO",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2xhSEEyOEpKTUZqVl83LTRTTWtmTEtZdW1Ca2pnRVJiUG54WEl5aWZIdkJaVGhob2FoandfdGlEbW81Y0p6YzJNM1M4bXgtYVdkSFY4Qi1NODR3MFgxNkJ2d0xvUFJrX0oyLWZWUUUtdm03cVFVQjNMbkItWEVXZUF5MFVHTDZMTDU1dXQ2SnZob0xYRndtQmJ4elhuSjhxWnhoeEJMNHAzMXpFMElUVFpWZlI4VUpnVGcyR3lYdEZLZ2RNSnBfNlBUUVZqOVFhYUVUMTVsZHVrSFZrZEZV",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
+      "outros": 1
     },
     {
       "id": "fortaleza",
@@ -192,13 +204,25 @@
       "id": "gremio",
       "nome": "Grêmio",
       "data": "2026-12-19",
+      "titulo": "Grêmio acerta contratação para o setor ofensivo após saída de Pavon",
+      "fonte": "CartaCapital",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVZ2cjVBcl81TGl1elJQWFNPNTBUQVdQWTByRks4VUU3VmRKVHdiWlN6YW81WHZLdGh0b2hhM3czaGl5M3JlLVJqN21RMXRvV1pPZUlXdWhpZ2hVT256Uy1TU3VnWUI3Ym5kNU1TTks4QjFhUDdBSTdwSTh4SE51MmFZSW42QVpIX3VkczNFT09JRXlQeEVDTHRQc1BSemRDS2JnUHE2VnVwLWxz",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-19",
       "titulo": "Grêmio acerta contratação do atacante Bruno Rodrigues",
       "fonte": "Correio do Povo",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNWp5dkNFWjlRYjRNUUFFb2JrRl9CX1hnVUJQb3I2UVhUdzR0a1prQi1lZFMyTXRhVHVXTDl6QlVDbGp4eU5DZEZGYlN6VkZGcEQyTlhPSWxGLUFkRi1rcjhMN3RvVmE0dVZfenc1VkdJTUhrR2tnVF82ZS12c29BLUlZZ2FQejdaa0M5X1ZVVjVLX1QzYXUtd1VLVFFOUWU4RlBjamFwbnZ3b21Idl9ITFRIZ0FFcjNM",
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 6
+      "outros": 7
     },
     {
       "id": "gremio",
@@ -231,30 +255,6 @@
       "titulo": "Grêmio aguarda resposta de Amuzu sobre proposta de renovação; saiba como está situação",
       "fonte": "ge",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLXBKM245R3h0NXZpbUZIbXFSOUJDdkJJQTRLTU1OWmFMQ2RISDhyR1B3b3lsQ0NoMzFoN0xWNXZIckdaNE1GNkd2STBPUHNoZWFhZHRFRkRYWXAxWUZXRl94YVpFYkx6bU01dmlWRHlqUWpndG5YM2VaR2t4eXNoV1hfT1R3U0pDY29QSlFRRkJzNWwteGc3cnBpTk1GZVRtN1drYmdZeVBVSkJDU0VLUGxkdldTSXE3Z0RtTU4zTHJXZkpzQkhFRHdXUXZxekFZamlILXBoVDZwVFR2X2wxZWp2UVk2eEdMTnlN0gH6AUFVX3lxTE5KbDdMdU5yOUFOSTQxa2ktVmdJV0EtVGktZFkxQVk1NlpPYTJ2M2lpbmY0T093QjQzUHNsOU5ZY1RGbkdBYXU0UnZLVHNnUUwtalhrdjZyWGpJSC15aWlmUHRSczRtUFM1Zk9ZbldhLUliYlctdEs2QWFBODY4VGZnU0RxWHN3Y2MzSTFBaTVsNG5pczdWX0hYMndrempwa3BGYl9fZ2hSU0xScENlWVd1TDg4N3ZnWHkyUTNXSGJ0VmVEMTNzR29kRmtLaGt4d2hyeDFHUkZTRnJfV3VpUjNDTnV4ZmJBZElwVS1ISE56MHViTUhWbGlfRmc",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-19",
-      "titulo": "Grêmio acerta contratação para o setor ofensivo após saída de Pavon",
-      "fonte": "CartaCapital",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUnpWWE9jTzNLa0JtLXlmYXRFdXhGdlI4cXhJbXh6NW1tRU82RFFVV2Noay11T0VqVjBxYmRjOXJmS2FRZS1abExLZm9UNUpiQ0UxRjdwcUM1MTE5WUJhczh6aEwxd3ltYnVPWUNoQ2JBYW1TcnRqVzV5Sk83cUdQRlM3VnJLbzF1SVpVd2U2NV96SEl5NVdfc092LXFEMHVMVWxuMDlSYlVvcGppWV9MR2Nxd1M0WVU5dTVTTFcySV9LNzctU2p3N2FiYTZHWlZKX25US2dNUVFGTVc0R0V6R3E2a1lOQUxDYXVTRFlzWC02YTl5V0E0b1Z0b2RFQQ",
-      "tipo": "saida",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-19",
-      "titulo": "Amuzu diz que está longe de renovar com o Grêmio e revela interesse de outros três clubes",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeUdWaXdDZlZ0aHRNb1I0WXdDazFJM2c3ekYwUk1DTWRyZEw1c3dkY0p6UzJUUERwM0lPeUVNRkRENjF3UFNHR1NZdjlOLUJacGtMRFNWdktGb1htWldFMTJXUnZmVllIbUJrbFRtV1FtbnE2djUxMzB1NVhLV1lLQ1VPZGFETXhDTVhZS2JEQ3NycmEwYm83MFgzdE1OTFZUVXUzRmVubEoyaGZ3Mk5uUG95dDFicUlJU0ZvTTRkSTJoWWlrYXRtbXB6T1ViLUF4RVJqek11VGZqSk93RkZ0b3A4UWFUa2N3UlVuU1prc1LSAf8BQVVfeXFMTnlGQ2ppaEFZNl9ab0I1TTl3Yi1EX09KNzgzX3NCMk5pdHY5N05yLUxpUFJvSmp5c2xKdnBUbXpRTGJYc0h4Qll6SlN0U0ZleU5OSmU3VjRPZ25UTENtdWJ1dzczTDRpTnpLSWZEVFU4b3U1LThidUQxTzFGRjNrNHlPZHV0LWw1ZlA2d2tuSjk0ZXVqdUhFVzZKeGx1OXV2Q0tFWGJJdFpraUszQ2FKM3RBYjMtdkZiczYzZE96bkN0VXcxdjIyQ1FpbjZxM1lxdFBfWWNpcnRwYm9qUXhZWGV3ck9LRF9yQnR3TV9KVmVSbWVGMlItZnFpTUM2c0RV",
       "tipo": "negociacao",
       "sujeito": true,
       "comissao": false,
@@ -366,7 +366,7 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": true,
-      "outros": 4
+      "outros": 2
     },
     {
       "id": "sport",
@@ -561,6 +561,18 @@
       "outros": 0
     },
     {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-18",
+      "titulo": "Ceará e Fortaleza sofrem transfer ban, enquanto Grêmio, São Paulo e Atlético-MG se regularizam",
+      "fonte": "Estadão",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNENoQjBBeHJFSXF3T1ZzZGY0djZvRjNMOHhYOS14WGxDMFBnYVM2ZWRaWUZuZEFIREVNREZ0LTRYU3NrTU4xVnM3UHdOUjFiNHlyOENuRDJSTlhHVUR4VjZrS3F5cHVmY21fU0VGT1ZkbTNNVnpWb2FCdGJRQ0sycFY1dDVPNkxWal83eFdKNDFXMGVfaXlkN1pxTE1XamtzcVp1Y0lrNTVtMjRoemRURTRtZHpBNmd5aV9vOWoySkhwM1lPUUHSAcsBQVVfeXFMTjZibTBGUDZZQ2xqUW9SMnhVQ2M2dWRuREl1NGo2VXVrUjJpenZCZ0pfV3ZVVzkzWmpDWW1wdnh1M2dqQ2doNjFIS2htUmNsOVFUaE5FMzU3bWRfQkZ6ODVTZE5HM2VJMm4tWmFJcWUyTXhHaVRrWktITXFkdXZJMk0wWmJTcllfQmVYU3RSbEtfRTI1eVlYdFJRaTFrN0k0LTBWZDFWak1KMk9zN0dGbU5pbkpZYmJlYmpPSEtsV3YtU0F5QjFWV2hLbW8",
+      "tipo": "punicao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 1
+    },
+    {
       "id": "nautico",
       "nome": "Náutico",
       "data": "2026-12-18",
@@ -678,7 +690,7 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 2
+      "outros": 3
     },
     {
       "id": "santos",
@@ -765,18 +777,6 @@
       "outros": 0
     },
     {
-      "id": "sport",
-      "nome": "Sport",
-      "data": "2026-12-17",
-      "titulo": "Sport tenta liberar R$ 1,6 milhão ligado à venda de Zé Lucas ao Cruzeiro",
-      "fonte": "Tribuna do Sertão",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONkV2S1NFZU83akU2SDlQTU9kS2RyZHJHOGdSZ29PWHdRU2RGNjdTTW9aTGVULWZjYkhfaVdQeGlGZGdWYldSejg5MjJHRnJRaHAzeGJXSVNRZk9lRW9YSHVvbGR6WFpNaFFCTzV5N0kxQm0ySU0zVHVDb1pSVEx3MzhEc2pMMWZmOHVHbUN5Yms1Ny1JZGgxUDVBMmM0YkhFak9Gay1CaF8wZ0pzYmxZb0hMNVBPT2huUTlycjNmeF9mamhPS2pKUWp0UkVFdw",
-      "tipo": "saida",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "figueirense",
       "nome": "Figueirense",
       "data": "2026-12-16",
@@ -808,6 +808,18 @@
       "fonte": "Bolavip Brasil",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YdFhhMGl2SUF2dDVralBjRnduaDE4LTZMd1pOS1l4Q2RjZ0ItUVBiLS1GalgtNlFuSWZLMFpqbjNuenhJelhTVDVzWWY5UWwzOE94cjdOZ3plUnZWS0ZVLUt2ZG9VQzZ0ekNn",
       "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "data": "2026-12-11",
+      "titulo": "Amazonas FC apresenta planejamento para 2027 e aborda dificuldades financeiras",
+      "fonte": "Portal Esporte Manaus",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcnprb1FEUy1ScllHcG5yWXg3S0ZmVUQ0Tzg2MDhyeFZ6aTYxSTZPQVNOLWlsN2tUb3E0S0doQW5aVVNNRGwwRlZhTE1CbGwzM0xaUzFlZXRKZXhNdkVOdy0zNGhvNjVtdGhCX2U1NUptM1ZOTzhMTkFDX3QzajliWnVhblF2elhvZXB6RXNxckVHLUdGQzhmaUsxSEc4bURZSEpDdmFXblpqLVhxX1h4MzFSbzbSAbwBQVVfeXFMT3VFVU90MUdGSHFDUmFsRm05ZldUZENMaVJ6b0xFSW1EVFZfOGhnYXZBNFZMendxTTQzSGNRZ0lFZWdUNF9aRy1nNTJWdWRoZDBEbENYUnAzYkZOZl9lbFUtWWMxLTYtZ3RfWWFpZFJDMGYzSTBZQ3Z2REZZZGVUQzN5MUFFWnU4dGJkYTQ4SllQQ1o4Ykd3SjFKTU9BUHdnOHotWnZUSkFDb3NDTmNHSUR0T1NFMnhxUW1PTE4",
+      "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -871,18 +883,6 @@
       "sujeito": true,
       "comissao": false,
       "outros": 0
-    },
-    {
-      "id": "amazonas",
-      "nome": "Amazonas",
-      "data": "2026-12-07",
-      "titulo": "Amazonas perde Marcão para 2027; goleiro acerta com América-MG após rescindir contrato",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVk01VkhNbmJtQ3FYYVRtN2RTNlZDaTJ3R2FOUVBGVFFsMVhvdmZsU3RVRi1mdjdKRUdIem1BcS1haXZzdVBnai1TWFdrelZjSjdTRVVWejdHNzJGRFotNEFLdDZoSVZKQUh1UHpuUUJaUl82YVp2NW9JakFadTRJaGp2al9HNjZLOW92N2JLb0l3cWYxN3JXekpValRHOThfX1J4VklpZjVZLVo2MDJFQUJ2dmdZcFRlbU4tbU9FckNVZ2FpcjI4TkRWaXkwaXpqVVNBamxjeUVVb2lCb0hTUktrOTZaS0hISmtkRHA5T1J2d9IBgAJBVV95cUxQTzE4QlZCbUZ3NlV1eFBkeEttWW56d1NNN05udkhpTnZuTER5dmpRWHJ0VDNkbnZSWk1ZVkw2a2F5dFNfVzVyb2hReXg0UVRmckRaVXB5VUdGNUNSNnpVeHF3d1dqX0xWdVlYUWdzdHpOekhDT2E2c2lZbGlHMXdNbExxLVY2dlVsUDUycGJJS2FUVGRoRWloYWRjSDRZV0tMblBzTGRaMVhXQ1pwWEtGNU9ocFRfQW9oN1V3TzAwQ1NXVlhQNEV4RmNyUW11UjVSakdSRjBjUDVtdTI4SnAwMGluUWFzUW5mRGZvbUp3SHZQMnVuVHZleTB6bVVjNHFw",
-      "tipo": "saida",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 1
     }
   ]
 }
