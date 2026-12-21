@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-21T02:53:26-03:00",
+  "atualizado_em": "2026-12-21T12:45:57-03:00",
   "clubes": [
     "amazonas",
     "corinthians",
@@ -20,6 +20,174 @@
     "ponte-preta"
   ],
   "itens": [
+    {
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "data": "2026-12-21",
+      "titulo": "Corinthians e Yuri têm acordo para venda, mas prazo curto afasta ofertas",
+      "fonte": "UOL",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZV9IWW9qYm40NUE2OTJKbkRwZHkwUHJKWWtobWJ4b01INjIzTEVUUGhpS3ZPSnlxLURXUy16SVAtakh4aGNqTVQyTF9tVXpSTnAya19QVnptNzlMTEt1Vm52NmdEVjZmMEtJb1gwYkxReXlvQ2xLczlSTVVuWk9YaDU1cWtSbGpGbDE4UHh1UEtVUXlQMlpuN2E1NnNWYmFVMDFqdWw5d1l6azdLYUt2MDRGYmlmMFYtTGtJd3hiaG5PRXdZLXVz",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "data": "2026-12-21",
+      "titulo": "Corinthians anuncia saída de Vic Albuquerque e mais 3 jogadoras",
+      "fonte": "Band",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdU5KNmI3cU94UzM0eFFwZFVmbmtUX3ZBRVozcXlNRlhKNmYwVnBranl0WElMN1lNR0lTVW1Sa2h6Y2owMFVIR2had2RILXpRRENxa2tsdXdqbGJMcm9aS1U5cWxNSTUtTS1FUGVORXpIRVhqRHV6Z3JXWEZOYV9lSFpFQlpaSzdRZFh4Slptd3lNMzF6VlprSTdGMnRHZGl4NndKUVZITDZsLUJnXzJZWVFydzhRVWMtbDlLYllObw",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-21",
+      "titulo": "Fortaleza de olho! CBF anuncia regra que pode tirar nove pontos dos clubes",
+      "fonte": "soufortaleza.com",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84S290bU9WWTZobDFOZkxrMWRMc2Q0Q2Uzbkg1VjRJVFlHclZFd2FJVjA5X3lMZjc5Z09sUUVCSmw5NDBiMko0cUxnNEJoelFETi00dVZKNktibUplaV9iX0liVEdKU1VoVENwd3BkM05heFllemxmWTNCSmk",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-21",
+      "titulo": "Grêmio negocia troca com o Flamengo por Luiz Araújo; saiba",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONWlORVMwRmFaS05tei1NNDdwQ3I3dkJLd0tjN3owczBEdE9ScUE0RS0tZDRWelhqbi1saGxuOER5LWFOWURPUHFnWlVLbzJvVmtMbHlzRkJ0ODNpWGJiT1Y2STY5dk9YeXp3dUppN2ptTjZCeF90TlRjV1luZW03VTlzMEhraE9BNEdCaWlaanlsYlBFRlQtR01wT3pDTFhweUpsNm9uek1ma0lMZ2hmNHRRYTZGdHPSAcYBQVVfeXFMT1pMcFlNcFBFSHkzOGlHTlFlSU9ZTEpBNGRZQzd5aGJ1R3JWUkJlMFlsY0RhTEVORzB4ek1tVllSWnJCb1VqZXhYMGxCUUZzYXlEc1JfeEpGYVJkZXprVDM5aWxIcFV5bXdjQ1E4WmZRZjQ0aXFTSHN6Rmw0SFl3ekxsbDNzZ0FDMllXWmtRV3BXdDlwMzdTbUhSZTFNYVdGeWxDY3ZMUGdPcm9DM2J6QUFKVS1EUVZQZUJhbGloVVZRWllBc2VR",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 8
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-21",
+      "titulo": "Grêmio faz oferta de renovação a Amuzu, que avalia futuro diante do interesse de outros clubes brasileiros",
+      "fonte": "ESPN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUG9MNUNVbXNwajdlbU1Mbk5jZXZHVEg3RzhIOGhBWlpRcG5RdlV2STRmSjBWYkhfVEU4ZmhPX1F5UlJoanJrUjgxd0RmZXgzak0yanV2RE1YM19TclFEUDgtUWYtMWhZOHR2U1pyeWwwbnVlcHBPU3doS2g4UzNUZURsd2J4VG9pQW4xYlNiekN5TVJ2LVlPVXVQX0h4M1dSUFVuSm5hLWR5dDRkUnBJX2lXRXB4Z1N4R3d4eXlUU2VSUERpbTVLQ1lmVXJVQS1lZEhNMmtZZzBZQ2NjUmtvZU44bjQ",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-21",
+      "titulo": "Grêmio tenta viabilizar a contratação do meia-atacante Luiz Araújo",
+      "fonte": "GAZ",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMWlZbjNpOHF3dUdiTHlDR1ExMkNTV2NSSXAyQTBKVnIzMFBOOVhlTDVfakhlQ3Jyd2ZaVXYxWFNqT2p6ZWVobC1MSHdGMmNNb0VwQ0ZlTTRzcnh6OHllUFp4SkNtMDNOdmR4TDlwM25HUjJ0azZMN2FtVnhncUlSSFJjQTl6Y1VTUU1qbGNZdFV6cWdW",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-21",
+      "titulo": "Grêmio anuncia atacante que não vingou no Palmeiras como 1º reforço para 2027",
+      "fonte": "Diário do Grande ABC",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUk5VkRieXp2M3MybVV2R1lnMmVLdHRmOHNTaU5yUV8zSmVqaC1NdVdvQ0VfVklCM21ONnZtcDhKSDJQMFZhY0d1cGpRUG11Y25XTkF1X05QbnJRVTIxNXVKeGtkVjRPUXBnRU9sN21ZemtmV1lSeUJ2OUZpOGtMbUJSNlUtV01ybjdNbFNFX0lmUnpZSDd1R2VZODhwOXlMSVExZTJJVDc4TjU1emhBeVgxdmZCb3lx",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "internacional",
+      "nome": "Internacional",
+      "data": "2026-12-21",
+      "titulo": "Inter acerta contratação de centroavante do Corinthians",
+      "fonte": "Leouve",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPanIyUEFvMmJvZHdpSkxvRjgwM1cwLVpJWUxVWG9IaDU0VnhCUGxzeXFrZDRYRlFRYjQ5a0JGaGNVT19jVEg0TTBLRG5EOFRkMFlDVXhPbFB0cHl2Yjh4MkpBcXdra3FHclY2OE9ZNjhiYTAzYXl6OVB3UldMb08wcnBIeGNGNmtueWZTSm95MTk",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 4
+    },
+    {
+      "id": "ponte-preta",
+      "nome": "Ponte Preta",
+      "data": "2026-12-21",
+      "titulo": "Justiça atende ao pedido da Ponte Preta e reativa transfer ban",
+      "fonte": "Band",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOS0zTGF6TTlIMlE2SEJHQ0N2N05sRWVYVF9FQUxjRE9fSmhscVQzX092YW1DRWlxVVJRcUxHY1BYM0pFQnIxN29hTVc1eFNhMDQ4XzFmSTRTSUNNZHVCcWRpaWNCX1JvQXN4cGNMT252Uks1MllycG1vWnFUY19FM2NmOHZQY3YyNE5EMHFtQmJFTXVtYWRRTmZoUQ",
+      "tipo": "punicao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 1
+    },
+    {
+      "id": "ponte-preta",
+      "nome": "Ponte Preta",
+      "data": "2026-12-21",
+      "titulo": "Em nova medida judicial, Ponte Preta volta a estar sujeita ao transfer ban",
+      "fonte": "Hora Campinas",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUt6TEdfOTZ6aDRObXB1Um0weTBpM19sLUhNYmZ1VVA4VktaMnJNODFldnAwR256Y09PTXJLUWx0VVFIUjRnQWJBMG1mMjN1UUoxUnhnSzJBdkIwNjNkeUgtc1d3NXFZWWZQem1RN2RtS0ZfdkdfVjZFOXJpUVJnd3Q5RHA5VUlXaWRpazctRjRWR2RVVjhIWVd4YlQ3UWRvNkxwTA",
+      "tipo": "punicao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "ponte-preta",
+      "nome": "Ponte Preta",
+      "data": "2026-12-21",
+      "titulo": "Ponte Preta recua e pede para manter transfer ban da Anresf",
+      "fonte": "www.correiodamanha.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTEozZ1h5aTRDdUxQX2Jla0ZLV3pGSmUxY3pBMU50Q2kwVDFBbzcwZTcybHF1U0tTZmRZZFp1OUEzZEhGUE5IaHdGNDBET0JYSmQ4LVJFbmlXSnIyZVJxdDg3c2pfcEJDbnZBc3NSTkhsS01jazFEa2ozZlpRbzQ5VzhUM2hlc1VTUzV3UDNmYkZ4aW4zREV5cG1PQ3dCZ1I1M2ZidF9XV1VCZU43YjR3MGVla1RiQ1JUR1dMVm9kcDBuS2kzcFBsd3d4TkxZaWxmdURnbmxEX2JVMGFMV1hmVGZ0Rkc3a2U5Y25Cb003Q085QQ",
+      "tipo": "punicao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 4
+    },
+    {
+      "id": "ponte-preta",
+      "nome": "Ponte Preta",
+      "data": "2026-12-21",
+      "titulo": "Ponte Preta pode negociar mais um atacante para aliviar folha salarial",
+      "fonte": "Futebol Interior",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVFZc1FrMnI2NFZuOExYQWtCMWdySEgyUE55R3lCM01MTy1QZGlwX0lMUkduSE9LQ29icE9UUnpsR3pscjFrUzhrdGs0VkJleVVlMzRqYzlzc0NTaE9GVkNVSEV4aTZyMERST2hobGZuZnBYTEYxODVzNTd2QUpfck5FQW1YYjZOaVNDUmRhN0tJaER0b21IUVc4M1BFZTltLXhPbjlwS0xFdw",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "santos",
+      "nome": "Santos",
+      "data": "2026-12-21",
+      "titulo": "Santos recebe investida por Luisão, mas Cuca tenta evitar saída do zagueiro",
+      "fonte": "Terra",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUTJVSGNYZEhlM2ZnMTNZT05XajlsSEJnbVNBRm5KTzE4SDdfT3Rhd3dBaVdCaU1SUjhJQXVzNm1IaWRYTnpZZlp4a3N1T2JNdUJaSW5XLVlFUTlNbzJrdHB2QTNlVkNESVBCNDZUcWRoZ243SjBMekxtZUlnZ2lqb1Vvc3Noa3RvMFVvNm5UcWdZZ0tsblBBTS15ckY2Rjh5MS1Wd3FyWUlRWVVKNUVONGhLSV9hbVk4Wl82ekpZTjNCTlk1Tk5zV2RDdUtXcEtRNzd6cWlKRFBNZWJIeGZVVGJ0Sm1md1Uxak9abnl1TTVUZkk",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "amazonas",
+      "nome": "Amazonas",
+      "data": "2026-12-20",
+      "titulo": "Polícia investiga venda ilegal de fórmulas nutricionais destinadas a crianças no Amazonas",
+      "fonte": "AM POST",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa2w2aTVqVlBKYnl6TmtINnZka25jak0wOHN0SDZsRXZTZ2c2bFhrbjNFWnctM3FTODhyU1g4RDRkYkpseVJFa0ZVelNSeHE2MDkxOVVmZ3JvMnJuUXZWTC1LYmxISW5fLWNnZkpuOUdOaUlsbHR6c3c5cHU2TzNJVFJrM1lsMjNMWnRzQV90QXF3S2cwT1ZyeVRpLVVnWDVnWEJSdWNmTk0tWFIyaHI0a2hwNGNFcmlpYWVlQQ",
+      "tipo": "saida",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
+    },
     {
       "id": "atletico-go",
       "nome": "Atlético-GO",
@@ -81,18 +249,6 @@
       "outros": 0
     },
     {
-      "id": "corinthians",
-      "nome": "Corinthians",
-      "data": "2026-12-20",
-      "titulo": "Corinthians e Inter esbarram em salário e condições para negociar Gui Negão",
-      "fonte": "UOL",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa2NPSVA5ZTNmako2ZU9wUmIyMTBfYVJaNHd1RXV3RjNlNEFpSl9nZ29YSDE3Z2UzenNwRmtWYV8yVDNBLVJfc0huSXZjVXNpTk1DLVhOcER5SjgyR1RFWElXbnRiYWM5cEtiODh1XzhTLUJ1ODY3aFRXZWM5OHRoZWEtWUZjM3B1bHNuWmRRRjYxRHd0S3J3dGFtYUdTZGRkSjBueXNkQnRycC1fWUhqVDgxQk9wYkN4RXJWWEpRd2dmajA0WERXN2g2a2VSLV8ya0dGWDdDTkc0MVNNbTZlVA",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "fortaleza",
       "nome": "Fortaleza",
       "data": "2026-12-20",
@@ -126,7 +282,7 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 10
+      "outros": 7
     },
     {
       "id": "gremio",
@@ -139,54 +295,6 @@
       "sujeito": true,
       "comissao": false,
       "outros": 10
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-20",
-      "titulo": "Grêmio negocia com o Flamengo a contratação de Luiz Araújo",
-      "fonte": "O GLOBO",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3I4aUFrU3V6VEo0THFqYld3MUZpVGoyb3ZIWXdBbWdSNXFxMFp4eE9HMVpXQ3VHT0Rfa0dSLXFpMjRCalVzMlliQVBPdEhpMjFKY1V4VE1YLVp6OHBabEdrNVhMVW1IYldJbzZyMzFCdjhiMGF0dVBWVFhqSnNVSVNaMzl4WEJIbnJlTTJrV1FveWtLcTBrWXQxT3gzLVBkT3JKYnNoc2NFblptZU9ibkNXX3M2STFJYVZPRzZRNDPSAc8BQVVfeXFMUEQ1b2doMGYyTEk1Y285YVk0VzF3V3Y3WERNbzRWS2VnNU1WNmh2WE9JclVHQ3RBaTlQa2Vpak43NlFOM3FJWV9idUhnZVM0alhuV1NNSUIzNEtVREM2RDBzWnVzelJhNEhwWUZiWVRjYW5QTmdmNzlrNTljaV9JcTduWndkZWlQRVZfbktQenAtaEhRdDFNS2N4dVRDRkwtMlVsakdLTGNwWVd5Nm02aV9QTmtLSHZZTm1FZlRhYktqUjBGSUlLTV9MdjN5Z2VV",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 2
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-20",
-      "titulo": "Palmeiras negocia contratação de joia do Grêmio 'descoberta' por Luís Castro e agenciada por irmão de Ronaldinho Gaúcho",
-      "fonte": "ESPN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ01wU1dyaWFIR29EMVVKdENqSFlRMmNEWVN0RzVtN0lERWJ2LTlCS2JnWHdQaDFwal80aVVXZTN1S3praDMtX2ppSWVPQUZ3S1ZldmtpdFRzckExeHV2ZXppU3dTNHVaLVJ6MGFlc09VWDNfRG1NS1UtbU9rT0pvNFF5LUlxcU9OUzg3OG5VdmxBZnlhNnNpVzlxVGNEWUFHWGlUZzlqdWJ5V3RWWGhHbDlMQzhMTHNwbU5MTG8zWWhlMGRCWDQyT2RRdmVpeG9GaER2dGZIMVY2c0J3dE15VVpQeW45dw",
-      "tipo": "negociacao",
-      "sujeito": false,
-      "comissao": false,
-      "outros": 1
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-20",
-      "titulo": "Grêmio quase acerta venda de Cristian Olivera para o Athletico; saiba o que impediu",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbktNR2NyNGxpQlRLVnI4UzVmUWhzMndrQWNxZWJnOXB1SHNETTVIMW1nYUlNQnBmOVVLRC0yTTlvOFNWUmsxbU9rUWRoMHBmMUVQemRvcG1xdE5DYngzak1jdnpZOHZsNTRSZHNtOUJRNDdQVjNLcFh5bEtrNW9aRF9jRTRsbDNSc25GcjhRdmE5MTQ0R2lhaHBVTkFNZnhROU95XzlBUjZFZHhWYXZTYlpTbjZSc1FkNWN4RUpId04zWEpfRzdpVFE1SdIB2gFBVV95cUxPcDZ0RURQM0RzbFR5T1UtQ3pEWlBycUJjc3FaSVV5blpGRzg1dXE1R3JLeUZEN2RIMHNsX0Jya0JQWXdkX21qOTZac2pZVTJyZ0pSTmstUlJ5STMxZ2VmSi1Hdmo1WG9JZmZud2hod0FFdFVCZmwxTXN0TzRFa3gyQXFZNnFBNjZVYlhQSXFMd29kMENVNjhUTlFTOXFLVldVTVJGSnpoZldSaDZfZHJPRXBUTEFWQzdmTE5jbVhpcG95alpHY0lXcVZxNC1tQVF3VDRYWHFPMUZKdw",
-      "tipo": "saida",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-20",
-      "titulo": "Grêmio contrata Bruno Rodrigues, ex-Cruzeiro, até 2029",
-      "fonte": "CNN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcHBkQjhlS0RQQVBoTWlGdlk2NWlWUTRXc1RhTHd3SHhYWUFzUTJpRUxtUVk2QWFNbENweFlORVdvaE1Ca1MweEI4VDV3X3F0d0Qza202enZKZm5TaHQ1Z0p4TDFKM3ZjWXpURlZmUTB1Q0FJVVFmdGFDaGRoZmhGbmlGaEpVVmNuRU1XSkNLTXFpN2w0aWRBamFjaS1GZDlWRFlLekNPc3FWUQ",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
     },
     {
       "id": "nautico",
@@ -218,7 +326,7 @@
       "data": "2026-12-20",
       "titulo": "Justiça acata pedido, e Ponte Preta volta a ficar com transfer ban após polêmica",
       "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZHpTTi1VQi1tdUJfaGNsSDhQVG40ZXh5YW5zcGQwZDVjWmlNdkJSQUpOWGxjajhfYnl6Z3pFLVpCT2U5dDBqQmFwdXRsZVZYRDhYRlM5c216X3E1QlI2NXRGWWVibWdVYlRULWl3czFvbjU4TFl6RHZZTHNVV01SZ1lfYVBiR01UZ1hjdHJkUFZTdGV2Z3lKaHk0Y3ZMQ3dDYjdyWjdRRGF2SlllV2hqeXRjU1ZsaFd5bkVGLVBLV1BqaFZmcEV6d282dGZSQlc3TnZQcnNwemhHRFhrclEtNW5xUEU1c0ZCSkhfUnpFbWhBZVBaSTBlVWM5Y2U3aXpOVFHSAZACQVVfeXFMTkhWcFRHS3RjeE05UGdwVm9OLWZwM2FJV29lZER4SEdDNXhCTUVoNXctbnd4NmNES3VWbWhlRGs2NVZub015YUpUZFM4RkNEbUo4czhmTXNRSGNFOVVXNXZlYnRDeWo4SnYxcW1Vb3V6OXllbUczNlllR2FSbXNsUXRuQjhLeERWS3ctMUwzRGVPSlFMaDc0aUlTNW9ucS04WEp2Wmw3OGQwY0l3dWV6Y2FpSEFBNExyVnlPal9pS3NQSUlWck8xbDBBcm55NExESi1YdTNUMVlBdlVMakt6Z2hmd2I0b0NKaGlLb0szTTJpdzBaVC1DYjFEV00xaEJFdGlpcUFRaExpV0o0Q0doUGw",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZHpTTi1VQi1tdUJfaGNsSDhQVG40ZXh5YW5zcGQwZDVjWmlNdkJSQUpOWGxjajhfYnl6Z3pFLVpCT2U5dDBqQmFwdXRsZVZYRDhYRlM5c216X3E1QlI2NXRGWWVibWdVYlRULWl3czFvbjU4TFl6RHZZTHNVV01SZ1lfYVBiR01UZ1hjdHJkUFZTdGV2Z3lKaHk0Y3ZMQ3dDYjdyWjdRRGF2SlllV2hqeXRjU1ZsaFd5bkVGLVBLV1BqaFZmcEV6d282dGZSQlc3TnZQcnNwemhHRFhrclEtNW5xUEU1c0ZCSkhfUnpFbWhBZVBaSTBlVWM5Y2U3aXpOVFE",
       "tipo": "punicao",
       "sujeito": true,
       "comissao": false,
@@ -261,18 +369,6 @@
       "outros": 2
     },
     {
-      "id": "corinthians",
-      "nome": "Corinthians",
-      "data": "2026-12-19",
-      "titulo": "Internacional acerta com Pedro Raul, do Corinthians, por empréstimo; veja os detalhes",
-      "fonte": "ESPN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWGZTN0xuWjBvUmNhUk4wNTRsbXVqTGpOS2ZLMGdydzVCQ25ia2dscVdqWVRFUGRLR3Vaa1hxSHYzMkM1U0daYldTN1NWN0lUa3ZMakptYkU0WmhWU24xMmNJM3ZIN1o1UjV1MUk1bzkyY3FZWnNiN0VHOUtsT2Z1bmVvaWx3ZjBZZjktTUw4Z1EwX0FYc2ZydmZGS2VKaENTMjEyel9Zd2c3YV85b2hPRDBwMHU0SEVYZHRrUUtn",
-      "tipo": "saida",
-      "sujeito": false,
-      "comissao": false,
-      "outros": 3
-    },
-    {
       "id": "fortaleza",
       "nome": "Fortaleza",
       "data": "2026-12-19",
@@ -307,30 +403,6 @@
       "sujeito": true,
       "comissao": false,
       "outros": 0
-    },
-    {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-19",
-      "titulo": "Com proposta do Fortaleza, Léo Coelho deve seguir no Botafogo para trabalhar com Rodrigo ...",
-      "fonte": "FogãoNET",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU2pQY241YTc1V3BlMW5TcVVjVlV4WnJFd1phd0hvSUJvNno5dkJ6TWhhRGh2SFpWQlI4ckhPMTFFLVBiSjYtZ1oydkU3OE4xTnJkUXFVQ1pnTEg4NElWSGZoYl9TalFZODV1QXl1MXAwcm1Fd1ljOFNyNURiUW1oSmNhTm5UWFZwUGE4bHNuMTNKM095OHo5WmlPWV9TMEVxclNteElpcmZyWjZ6WTFRTDdUVnBzYWtKVkFlV2EwUEs",
-      "tipo": "negociacao",
-      "sujeito": false,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "internacional",
-      "nome": "Internacional",
-      "data": "2026-12-19",
-      "titulo": "Inter acerta a contratação de atacante do Corinthians",
-      "fonte": "GZH",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVnpYbThBbXN6SWJ0aExiR09XYjFubjhZNmFuRlJWNXhTYkIxNDRTaGhVVjlpOHFkZWg3bFZzV2dRVGIwUmhVaFV3S3o5TUxrOTRnd0o1c2lVNTBmajA4Nm5fdDNxUURQSGtrVWJsRlRfRW5IeFlHaU9MWlpVOVdSbmhhTTFPRUV4M2lYY3lkdUJhUHV6QTJSSVd6bFFuOGc3OVM4bE9feGR4aERvdmFsd3hCbXhGMXZIQWZWcFg0Vm1PWWRIeEphVERCaU5Gd3RrYUQ2RnJ5cnh6WEpJeUE2LTV0VjhtY0U",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 3
     },
     {
       "id": "internacional",
@@ -391,18 +463,6 @@
       "sujeito": true,
       "comissao": false,
       "outros": 1
-    },
-    {
-      "id": "ponte-preta",
-      "nome": "Ponte Preta",
-      "data": "2026-12-19",
-      "titulo": "Ponte Preta pede à Justiça para manter o próprio transfer ban; entenda",
-      "fonte": "D24AM",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHUtSDJaeWZLS1phSjlYWHRmaVlGaUt1dmNYcWFzVGhKdXFBcUMtNXMzVEliVy1Ccmk4SVhMZUk5M3F1SXczWUZFU213NGh0dndVMG0wMmYwTkFvNUwyWEJqZjB6Yk9xRVBadlpwdklYSDVSYnk2aEt5bzBzLVRjQ05ydVp3Vnh0ZTRncTlveXZnMEliUE1hZmUtMDVHSEpHSzJLTUlMM2c",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 3
     },
     {
       "id": "ponte-preta",
@@ -504,18 +564,6 @@
       "id": "atletico-go",
       "nome": "Atlético-GO",
       "data": "2026-12-18",
-      "titulo": "Presidente do Atlético-GO diz confiar na solução do transfer ban até o começo de 2027",
-      "fonte": "O Popular",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOczhybllKeVVaTm5wOVAzaHQza0hNMVNwVEdiNG1hZkluamdXelRLV0VRUHlmOTV6X1dLNHRGSm5YWkhXWGVidXVRM01KTDc5YVRoV1NhTDhmaTlycl9QelBLcUFiN3pkY19yLTRrSWVXYUhES2JlUmstUENxaG03MnhzT2d5NTBBNWNkSWhTX1NJbktkNHVndzFRUl9UMEV6c3BUWTAxUlRlRV90ZmpNVXZTZ1dQTWdYcHRhalQwUzhMSHRJU3c",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "atletico-go",
-      "nome": "Atlético-GO",
-      "data": "2026-12-18",
       "titulo": "Ricardo Catalá quer construir legado no Atlético-GO e aposta na base para 2027. Veja vídeo",
       "fonte": "Diário da Manhã",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVVVwMWtOYnRxMjVoaVlDdjFvN0EwOURobV9JS19xUGc5Mm1WUWZOMTlmcVNoMndrRXJzdHZ6blIwX1dlQk0zTGhWSlJGblJUVmRQUkRVUExPRFZGbkVrZ0FtMWloN2c3WW9QQlZubVltbmhQb0VkbW5vWVlNSzRFdW9mMlZZX0EyVVdlZS1pN201bmFyMmg3VEEyZndUNFRMdG9JMEF1SFZlaGlrVVNN",
@@ -535,6 +583,18 @@
       "sujeito": true,
       "comissao": false,
       "outros": 0
+    },
+    {
+      "id": "atletico-go",
+      "nome": "Atlético-GO",
+      "data": "2026-12-18",
+      "titulo": "Atlético-GO começa a montar elenco para 2027 e acerta contratação de lateral-direito do Vila Nova",
+      "fonte": "Portal 6",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdEtTdVV2UWE3VzJObks4NU01TWN0ZzhrRlBEb2dWQ2ZHQlRvVGptbTlfMEY5ZENOWVFjajdBd0ZIc0g5Q1czajVsSE9wWVI0TGpZVF93SHNpU0YzRTNNNU5nbEJKcHpxUXBmYXp5clRuUkNtRDdHZEgwTUpSeVpQZm9LZFFESm1xYUg3Y3VERlh2TVFOZE5JTXpIenZzWVAtaGR2bFZwUjA0YTBuUjJsSlYtS29HQVJPNGNFd2NYaXNDMzdQSWZhTkJ0bE8",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 1
     },
     {
       "id": "ceara",
@@ -588,18 +648,6 @@
       "id": "ceara",
       "nome": "Ceará",
       "data": "2026-12-18",
-      "titulo": "Ceará anuncia contratação do zagueiro Kaique Rocha, ex-Inter e Athletico-PR",
-      "fonte": "Diário do Nordeste",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUFUVm1sNjNONGNnbmpocjBGa2VjSjFBRm45Rm5jTzVrSEdEOFVBaXg2SkxOdWlaMmszNWVManZDU2V6QkJLUFpFUmNmcTNuYTl1RkJ3d08tcTdRdWR1YkdPd2ZreUxVLTN6Tm5RY2JmSUZWNG9LOWNETENoRnJJb2hCeERfSUYzRVZoZ0syeXE2MUh5cUxVbWhackYwZnVFNlYyeDQ5WGxMMFZPWDliTGxxdDYweW1WYXh6OVZubTVyTEhOVkRqeEM2V2Uxb25O",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 1
-    },
-    {
-      "id": "ceara",
-      "nome": "Ceará",
-      "data": "2026-12-18",
       "titulo": "Ceará contrata, mas não pode inscrever jogadores; entenda o novo transfer ban",
       "fonte": "Terra",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcTBBb29wWVpKVnVNT2tTV1ZoVEhRbkpONW5iTVlWSjBSNDBaZ19zb0tHUEY5NjU3dGxpMVN3bkhFeGhOWFR5QW10V3pUd2hsdUt5WmFRSGZYMnNPajBaM3ZVWkJSc1A5MDBiZ2FpR1dMZGJNYm1OR1RlVGt1VTNEbnZicU1ycXlrSFZjREVlT3l6RVEybFRycUhnWl9aMHUzVnNnclJXdTE1SkRRR3RBUWo0ck11NXdJSVBqVjNob2V6eHpXdlJKLWVvZ2otVm5tSkh4dGJXc1VVbnFQZERzS3puRWM5ajU1eXhaNTJHOHVrZFU",
@@ -607,6 +655,18 @@
       "sujeito": true,
       "comissao": false,
       "outros": 0
+    },
+    {
+      "id": "ceara",
+      "nome": "Ceará",
+      "data": "2026-12-18",
+      "titulo": "Ceará anuncia contratação do zagueiro Kaique Rocha, ex-Inter e Athletico-PR",
+      "fonte": "Diário do Nordeste",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUFUVm1sNjNONGNnbmpocjBGa2VjSjFBRm45Rm5jTzVrSEdEOFVBaXg2SkxOdWlaMmszNWVManZDU2V6QkJLUFpFUmNmcTNuYTl1RkJ3d08tcTdRdWR1YkdPd2ZreUxVLTN6Tm5RY2JmSUZWNG9LOWNETENoRnJJb2hCeERfSUYzRVZoZ0syeXE2MUh5cUxVbWhackYwZnVFNlYyeDQ5WGxMMFZPWDliTGxxdDYweW1WYXh6OVZubTVyTEhOVkRqeEM2V2Uxb25O",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 2
     },
     {
       "id": "nautico",
@@ -645,42 +705,6 @@
       "outros": 0
     },
     {
-      "id": "ponte-preta",
-      "nome": "Ponte Preta",
-      "data": "2026-12-18",
-      "titulo": "Ponte Preta tenta reduzir desgaste com clubes e pede reativar transfer ban",
-      "fonte": "Band",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaUU3OVotcHAyTWQ1cUp3ZU5CZUVjOG9pWEI1RjA0WGxQNzJpQ201bV85c1ZLNU9fNi1lVF9tT1JYVFJ3N1VnRFNiMGl1Y2lmbU81WjE4MVEya0FtdW03SWRib1lyNXZ1STZtQ3RYcGdhWmhRVXdDU0EycHdIaGtaTmt6Ty1hTHlsa005UkhKaXFUUUlockZjdFR5MlF1Ti1ha0J6RnJNNHk0VW8",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "ponte-preta",
-      "nome": "Ponte Preta",
-      "data": "2026-12-18",
-      "titulo": "Após ameaça de boicote, Ponte Preta muda posição sobre transfer ban",
-      "fonte": "Esporte News Mundo",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktpTzF2VjBUOE0tSWFpSUdYbWtHcG5nV1hxRG1DbHFLbENGWmprNEdZdGtXUUdTTmIwb0RwSUtPT2VQZHVfZzZOemFoVHlUSnRlUF9JRUwxV0dLQzFNMTF5Umo0ZHZob09pTEFiSFpYTC1DVjZaSklvUFZSRDhFbFNfMl84U0hBTlluZUpINjFMRzNwNFhaYzVEX0dmMzJC0gGmAUFVX3lxTFBqRHZzMG5uWHFrZzF5NHJXdzlURGtlQUlKcEFfX3Z1RVZoWTM3aTVFZk9qdjFJb2ttWU1yTWtwNTk4dl9iSUxidWJVZDhpcHFxcURFZ2xUWnZiLVFtU21LU0pzelV0V0VPbGdrejFuZTdJbkJmckNwc29KQmtjQmh4eVh0MVdLNGdReXF3d2Q1LVUwUDlVajhlbE81T2hrSmxpQjBDVHc",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "ponte-preta",
-      "nome": "Ponte Preta",
-      "data": "2026-12-18",
-      "titulo": "Ponte Preta: clube busca reaproximação com equipes após boicote e pede à Justiça para reativar transfer ban",
-      "fonte": "Portal CB",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdjFIX1IwWEVxUFlscTdsRFpLa2ZkOFJqX194SVB5Vlp2aUhrYnlwWEdjSmdEcWRfbTh4NEc3ZzZGNEoxZVFVTkVRcmFlZFg4LWV5Vmp0aS1ZNzlUOGJTbFlxbktNN0VlVEFOSWpMaXJ6UG9LaHRzTzhIQ2V3aU5UZXI0bnRLZlhfRGc5VUZxVHBOS3hkenV1WjN5NFBWd05zUWVwVWtfM2pCYi0ybW9vaWhFOUVjU0dmdHVkcEludERlUmNLU3RuaTAwY3BYQlFGRXFPR0daMlI",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "santos",
       "nome": "Santos",
       "data": "2026-12-18",
@@ -714,7 +738,7 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 9
+      "outros": 10
     },
     {
       "id": "sport",
@@ -760,30 +784,6 @@
       "fonte": "Gazeta Esportiva",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSkhJSDNQT3FlS1VEWXRvTURQZU1sLUpHLVRHMUpPV3NOblpvdHlSQjV5NTZDY1ZQX0huSThiT3I1NGdRd1diZmNuMV9QT0RXN25tVFRvVEFPM1N6MmFTSUlJa1NPV3NOeVRuMlpDcE1IZnlVdERuOXAzOUtrUW51QnV1T2VUWmhUaFlOM2NfdXBFRHBQOS1MdFVyTzN4V3E5UVRpZEFwMNIBpwFBVV95cUxQSkhJSDNQT3FlS1VEWXRvTURQZU1sLUpHLVRHMUpPV3NOblpvdHlSQjV5NTZDY1ZQX0huSThiT3I1NGdRd1diZmNuMV9QT0RXN25tVFRvVEFPM1N6MmFTSUlJa1NPV3NOeVRuMlpDcE1IZnlVdERuOXAzOUtrUW51QnV1T2VUWmhUaFlOM2NfdXBFRHBQOS1MdFVyTzN4V3E5UVRpZEFwMA",
       "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "santos",
-      "nome": "Santos",
-      "data": "2026-12-16",
-      "titulo": "Ceará não paga Santos por Zanocelo e sofre terceiro transfer ban em 2026",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ2R4V0lVZDQ0c2JlOWd1TEVTdmpLLVJhMTcyVkpCUEV5WlZvdDFvT3EzT0ZveVB6U0xTTVlURjJVV1Fra3FWUVdvQkdQNFI4SWN6TFMyWFpWMlJiMGhrME1MYzJwOUNqVTVPTEVWYzhMTnE1OHd4OXJZQ1U5SVRvMm9STkhmODh3TW5VbTBoU3Bad0RRQ3loN1VWU3lhTFJheUVielR6c1d6dGd5ZFpRR3ozWFFHdFNzNmo0LW9CU2hqZV9BNHdlT25kRVZDVUhDSzhhUVNrTzjSAecBQVVfeXFMTmljd1FST0Y3WWp5S2oxVEZOTVNqYlJEclg1NlNhMjNTSE9uVUswc3QxYnlhYjk5eS1vOFBSQXhOSGFHUmYtallDejIzMGRBTm1EbXNXTHVqMXF3WjVpOFJGNjVMZ2RTZXI1R1FWTXRldGpLU0lEQkVvVm95WVp4LXBHTkhmYzBhNzVuZDRkYkh6NFB3YWNfdTJ4YnFsYnNDM3VJOFJsNmdZNGlIM05tMDlMcl9sSmlYdTMzcjZsTTNlWWZnNU03OHlXV1hiWFdRbGhvTkt5R0ppbUJnbkp2b1J6dHRNTjNz",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "figueirense",
-      "nome": "Figueirense",
-      "data": "2026-12-15",
-      "titulo": "Figueirense recebe proposta de compra de 90% do futebol do clube; entenda os próximos passos",
-      "fonte": "CLICSC",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeC1ZWEJpRWNMVmhlQlJNWmFiNWQ0d1FiejZBdkl3QUZEQWpFcEdSbklDb3lDNjZ1ZFBlN1NmWVJQeFlxbFVNZ3lQek9wcWZGVk9TQkZrTndNMWZBaHpHazJTdFZ3TEZQTGpqQ3Brdk1VSHhOd0ZPaGJNUDFWOTlQcm5PQ09DQlU",
-      "tipo": "negociacao",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -873,16 +873,16 @@
       "outros": 0
     },
     {
-      "id": "amazonas",
-      "nome": "Amazonas",
-      "data": "2026-12-07",
-      "titulo": "Amazonas sofre novo transfer ban da Fifa e chega a sete punições",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdXl0SGY0dVlUeVdRanVVWnZsekt1dEtGMlp2cTM4UkEtNm9rdkIta2xBZXBLclRrMlhiUGZNdlk2WlFIY2JtalFYMmtmaUpEWE5FVHZBTTFZa1B0X19Ram9TWUFLSXdBMTMtRjQzQUt6N0JNS1Mxcmh1aFVneUo4LXY2ckkxcGJ2WHgySjZUY1k4UDNmS09VcnlEWXhtQm1GRmVtQmNjNm5kTG1zZFp0b2JMaVB4LUgtdlpHUGhRVk9Edl9GMllaeDZjZENmeWRoS1Z5SkotWdIB5gFBVV95cUxOT01oZ3p0QTZQRExHLU1HVHdobEZzT1FlendlSUczdzgyd1Rqa3Z3aXM0X0lZQUNGU0pyUHk3Z01TbFpTVWt0Y1VsZGRCWWJTMDlMc2pjSVBsZjgtaGtaTGI5Ri1aZGdQTU9HWFVzSDBoQVpiQnAzbXlsQ0hzTmw0b2JHYk5yTzZ6N0xpNTZWMFAwYmVRU1NUU1FycE5qUWQteWgwdTFGYVg5SVhQVHpiYmlSb3hGT1B5Wi1kRWJjN3dISmc2WmZ1aDA5c0RlNUtmckJsNWJIcmNtZDFKdEt1bFIwVjJldw",
-      "tipo": "punicao",
+      "id": "figueirense",
+      "nome": "Figueirense",
+      "data": "2026-12-02",
+      "titulo": "Figueirense anuncia Kleberson, pentacampeão mundial, como novo treinador",
+      "fonte": "Esporte Campeão",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTEVBUFFGcGttRTBXakVWZ2dkM1liOVJHY3ZuZ203d0pKVzlqMUZSeXRzb0NIUEh0allWSkczVjgtR3hZdGcwSTVQeTJYTzBKUDU0U0UycHZtdlJORlBDYVc1MW14TkVkQVFaSFIxYk40cHFFbUROYVJZRjh4enB6b1c3bGNmdTRIbUFRaFVJTEs1dmlSdmUwaHNiQWp5cTlYbng4UVJkemc",
+      "tipo": "chegada",
       "sujeito": true,
-      "comissao": false,
-      "outros": 0
+      "comissao": true,
+      "outros": 4
     }
   ]
 }
