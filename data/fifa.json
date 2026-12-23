@@ -1,10 +1,10 @@
 {
   "fonte": "FIFA Registration Ban List",
   "fonte_url": "https://knowledge.fifa.com/registration-bans",
-  "verificado_em": "2026-12-23T08:38:12-03:00",
-  "mudou_em": "2026-12-18T17:39:01-03:00",
-  "total_mundo": 1493,
-  "total_brasil": 47,
+  "verificado_em": "2026-12-23T16:07:45-03:00",
+  "mudou_em": "2026-12-23T16:07:45-03:00",
+  "total_mundo": 1505,
+  "total_brasil": 48,
   "clubes": [
     {
       "id": "amazonas",
@@ -13,12 +13,17 @@
       "nome_fifa": "Amazonas Saf - AM",
       "nome_local": "Amazonas Fc - Sociedade Anonima de Futebol",
       "nota": "",
-      "punicoes": 16,
+      "punicoes": 17,
       "ate_quitar": 15,
       "feminino": 0,
       "desde": "2026-10-02",
-      "ultima": "2026-12-17",
+      "ultima": "2026-12-23",
       "lista": [
+        {
+          "inicio": "2026-12-23",
+          "periodos": "3",
+          "publico": "Masculino"
+        },
         {
           "inicio": "2026-12-17",
           "periodos": "3",
