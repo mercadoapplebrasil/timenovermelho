@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-25T23:25:06-03:00",
+  "atualizado_em": "2026-12-26T08:05:14-03:00",
   "clubes": [
     "amazonas",
     "fortaleza",
@@ -20,6 +20,30 @@
     "ponte-preta"
   ],
   "itens": [
+    {
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "data": "2026-12-26",
+      "titulo": "Corinthians encaminha venda de Duda Sampaio a time dos EUA por preço recorde no País; saiba valores",
+      "fonte": "Estadão",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYmJ1ZE1tNzJJYjNwVWJ1ODB1UzNnMVRqdTlKUDB5QnA1ZlA1c0R5ZDIxeWNvQVdmM3oxZ2JwSnhwM0NtN1ZwT2FlRE5Od0xCRVdoWmdUZ0lYdF9Vc2drMk92ejFGbVlsZlJuaHYwejFjeDdRT20xQ1dNbWdsMEhRaXNVNXQyb2hKQkktYW0xbmFDSHVleTJqUjMxOTg2MEFVak5UV29Wa0NGWEh2Y183NGhnWEtUUG5TZF9xeXBoNWJTQnZnLW12bkNlRjdPbDhRN19LMzhhaXNlclo4WGhRWEpWR09pdw",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 2
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2026-12-26",
+      "titulo": "Centroavante da MLS reabre disputa pela posição no Grêmio após saída de Carlos Vinicius",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZHYwVjdmMklNZmg3NDlPVWlGQzByeEZHeTJCb19OemkxNUFMU2JUNWUtcUR5NElEbmpUWnpjNC1kTlFDYUh1alotX2NaS1ZBNGFSc1F2NlMzeE1vYmVVamVFUWVyY1pyRk5HR05XM3FYZ3VUcWpsQkxWbmxLNmg2VVZFQWxPNk9jSGRwUGItaElMZG8xbG9iNWYxQW5zMWIweVhsSGNwR2dvUG9tWWJKc3A4TnQ5TXY3SzVzSzVTVFJSNlZUOWdsbHJsRDVjQXVyU3VYR1M4c0NrUkpvR2FlZjhyQ0MxTXBBejVqd01n0gH8AUFVX3lxTE5jUk50a1BiZ3Y3ZFd0eVMwanRJWHNhdkVXeEc3c3d4bGMwNlIwTXZzTkhKT0YtY2toelFEZnNXVDJOSDRwdXB6UUZsQTFWcWpZVGlJcUdSOHJSTUtWa3h6VDFyWXQzMG41ZHVrdHl4a2lmQVRUa0Z4bjJ2ZEJVYW4wSVJyMW94TnhvZWtfdzhzclBFLXNXb25oa09EMloteGZLZTZ1dm9ISkZaaEJfUGdKT0xFUGdFV3hUNEswaE55WU9LVVFaV1p5TjVTWldpOXl5Y25PSWQxQWgyV2ItUGRuN0d0N0ZvNk51eVRlcDdZeUxhNkZmUUl5dDVJZw",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
     {
       "id": "atletico-go",
       "nome": "Atlético-GO",
@@ -69,30 +93,6 @@
       "outros": 1
     },
     {
-      "id": "corinthians",
-      "nome": "Corinthians",
-      "data": "2026-12-25",
-      "titulo": "Corinthians encaminha venda de Duda Sampaio a time dos EUA por preço recorde no País; saiba valores",
-      "fonte": "Estadão",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYmJ1ZE1tNzJJYjNwVWJ1ODB1UzNnMVRqdTlKUDB5QnA1ZlA1c0R5ZDIxeWNvQVdmM3oxZ2JwSnhwM0NtN1ZwT2FlRE5Od0xCRVdoWmdUZ0lYdF9Vc2drMk92ejFGbVlsZlJuaHYwejFjeDdRT20xQ1dNbWdsMEhRaXNVNXQyb2hKQkktYW0xbmFDSHVleTJqUjMxOTg2MEFVak5UV29Wa0NGWEh2Y183NGhnWEtUUG5TZF9xeXBoNWJTQnZnLW12bkNlRjdPbDhRN19LMzhhaXNlclo4WGhRWEpWR09pdw",
-      "tipo": "saida",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 2
-    },
-    {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-25",
-      "titulo": "Presente de Natal: Fortaleza anuncia renovação de Vojvoda até o fim de 2027",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRjI2ZS0wM29fSmQwbmVEekYwanhBS29KQ1VIQzU0S2RweVRGaWxIZUpCRS1oUl9YcjBSNFpfLWNYRHE4T25CX3BZakZna1Z4SXQ0OEhUd0E2NUZvVEJvUDlUTDNTNUZDbXEyOFlzaWxtM0FrMEhtTWh1WGVKZTVQLUQtZ3NCczdKT2RjWGZITmlzQlZXaU9GcW9KbUNteXgzRnZsZ2hwc1I4eWMwZzBMNkt4S2dOeC1mdnA0dzB5MElfc09OM2ZxREdqcmUxbC1BVXZIdDFxMjFDbmo2VUVUT9IB7wFBVV95cUxPTHJfNlNlUmliTE1RNTZadGkyaFhGMGFpUFUxTlc5ck1KdzVkM3phT2s2aHpMVFBZb2R4X216RENZZ1NRczkwWGlkMldrX3V6UzJCVk51TDlBcUFNbExYNTNhcWMyVXBMLTNUNmo0MUV4Q1ZzbVQ0ZnJwZDhlM1NiU0IzT2xHU0xodmxuU3dVSGJXWVVId0huMzdYMzhaUXdKY2FPc2FsNjRfdy1IblVHMHFlcHc4UFJySGU5WS04RTV3UWozdlZRanhjYzBvSDgzUVg4c2dmU1ZNN0JEQWJzOHJjWk1ycG9XekRpMkRVQQ",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 6
-    },
-    {
       "id": "fortaleza",
       "nome": "Fortaleza",
       "data": "2026-12-25",
@@ -108,13 +108,13 @@
       "id": "fortaleza",
       "nome": "Fortaleza",
       "data": "2026-12-25",
-      "titulo": "Vila Nova supera concorrência de gigantes e acerta com lateral que foi artilheiro do Fortaleza",
-      "fonte": "Mais Goiás",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc1liOGk1UXk2c09YaTVXakQ2Q1JGWVlIRnBvWVhYRmV6RDlpWVNUby1rMENXWUxXVFhuT1RKVi00ZHkzaXVzdnlKVUpfS0FQUXJUc0x5a0xzeTREd0k5ZHFHQmNIN2ZRNGZaOGdSNUF2SUtHTkRoNW1RMU93dVdxaWlCdmJuY29jWW5NdllrdWxiZExoMVdmSXZmY3gzUWI0NzZmZldEWW9ZSURPNmVXekpnUy1GVnVISGhpdlJaZ1ltdE9iNURrYURONXN2RlZvbFdaUUdxNEdQYVZfTk85TVBnanVxeEpySERfRjEyVFJPSjEzenc",
-      "tipo": "saida",
-      "sujeito": false,
+      "titulo": "Fortaleza anuncia renovação de contrato com Vojvoda",
+      "fonte": "No Ataque",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeTZmMmstb08wU2ZtcE5wTU04LXRSeVYzYXFNZXJQbnFsQ2hNdlZvc2pvVndtemdCbnFLSmpXSU55M0pBT0JxNEl5UzN5QzFYT2V3VTJYWE0zSm1GZ09yTlZ5ZGZJRWUzaHJzNUlCTHhVZHpZQmVoTXQ4OVhVakxUSVlhS0luMV9BSkhmRWlIeHBXVF9iSEV4NUFJM1lReVhIVTZjU3h1S2MzVThLQ3FTczc5bjdSQzJYRWc",
+      "tipo": "chegada",
+      "sujeito": true,
       "comissao": false,
-      "outros": 0
+      "outros": 5
     },
     {
       "id": "fortaleza",
@@ -125,6 +125,18 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMld5ZkZNUkZRQ1VwbGdsVUlnYXp0WlB5XzFuMVFoMW1QTEdGbkt3MVpvdlFUaFdCOUhwQXM4aDlLRkVlWDBWS2tDTm8xb2kxUGRoeFVMU1dWOFI4aTdPX3NybURDMGlwREk3bWFPb0EzSzVqZmNrU2x4ODNNZ1poa0lPRVFSTjE2V25FekFqclJRWHdhYmlrSEpwSdIBoAFBVV95cUxQdTF3U2FQelNvUmV4VUNrYkR6bjAzOTUwbENKRURBOXp6dU9Pa242bThubXpPaFBnMUJPMU00aWE5T05HLXhCaVRSdEJCSFpmQWxYd0daNjF3R3ZPTDdiQ2JuNXpVOTFVVDBZdnpqVVcwMEt0RWtadzMtTUZqYzZOb29xQk1RbmlCVHN4S1FReWFYZHk4dkg1RURZdXAzUXg1",
       "tipo": "chegada",
       "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-25",
+      "titulo": "Vila Nova supera concorrência de gigantes e acerta com lateral que foi artilheiro do Fortaleza",
+      "fonte": "Mais Goiás",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc1liOGk1UXk2c09YaTVXakQ2Q1JGWVlIRnBvWVhYRmV6RDlpWVNUby1rMENXWUxXVFhuT1RKVi00ZHkzaXVzdnlKVUpfS0FQUXJUc0x5a0xzeTREd0k5ZHFHQmNIN2ZRNGZaOGdSNUF2SUtHTkRoNW1RMU93dVdxaWlCdmJuY29jWW5NdllrdWxiZExoMVdmSXZmY3gzUWI0NzZmZldEWW9ZSURPNmVXekpnUy1GVnVISGhpdlJaZ1ltdE9iNURrYURONXN2RlZvbFdaUUdxNEdQYVZfTk85TVBnanVxeEpySERfRjEyVFJPSjEzenc",
+      "tipo": "saida",
+      "sujeito": false,
       "comissao": false,
       "outros": 0
     },
@@ -174,7 +186,7 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 1
+      "outros": 2
     },
     {
       "id": "gremio",
@@ -216,18 +228,6 @@
       "id": "internacional",
       "nome": "Internacional",
       "data": "2026-12-25",
-      "titulo": "Inter encaminha contratação de zagueiro do Vasco",
-      "fonte": "Correio do Povo",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObWZlcW5tSDZpOEFqdXZaNGo1blBtRW0wWE1pQ2tIbHhmRzFfeUJTSjNtWDY4REVqclRJY0cwazZwM3NieGt5cFpUZkVqX2VFQ0g2YkxyY1MzbXdDZUcwM2wzWXFfX21lcTYzcE9OUlllN3VFX3ltQ3dVTzI3WWRpS3QzaDdESWlkMHVzWDB6amw4NklaRnlaSWhMRTgxY3FxMnc",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 1
-    },
-    {
-      "id": "internacional",
-      "nome": "Internacional",
-      "data": "2026-12-25",
       "titulo": "Inter negocia empréstimo de zagueiro do Vasco",
       "fonte": "GZH",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkFRZnYxYTFTQk1uYnQzZG1mWFpXTEw1YkNOX005ZWlwdUk1eVRtTm5KYXA0ay1uLUxEeHQ5cWFYR24yX29SRUlLNjNJV0VQekplRHVKQ0JQdnJlQzBRX1dLMlRqWlZBd1p0R0VrSENOTjBYTTcwZW9vNVc1RTBkblA3MVZpTm5tS0F1SEl1VjVwU3BKY2VNWU9sSXpVVU9kWDRMdGZVdUlHdjkwdDdoUEJiLU5pQ2JJbFQ1cmRjak9TVEY3WHRNVUhoa3pqejZoMXAydll3",
@@ -235,6 +235,18 @@
       "sujeito": true,
       "comissao": false,
       "outros": 2
+    },
+    {
+      "id": "internacional",
+      "nome": "Internacional",
+      "data": "2026-12-25",
+      "titulo": "Internacional encaminha contratação do zagueiro Lyncon, destaque do CRB na Série B",
+      "fonte": "Portal de Camaquã",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObVFDcWwtZlRQZHpoalVFaUpWS25wMFZTYlhPaHBBNjVTdi02SFF1UUtCUE85M3Q5NWJnRE5pQ1UwWm1Ub0x3V0JBRmVXQ2dYNjhBMC1OVWZpZFY4ZVByZDE1UXlIcHVGajNfdS1za2ZTZU14Rm5uRTd2ZFE0ZlhKSE43RzQtZzRVcmEyaWVOa0s3SnduMVBteG5KT1d0eTNhOGtpdkk4RFFDMTdsR2dRZHBnelpteTZaRXlfZmdLVUI5Qnc2WkJsZ2dVY0UyUDJMNklz",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "santos",
@@ -247,6 +259,18 @@
       "sujeito": true,
       "comissao": false,
       "outros": 2
+    },
+    {
+      "id": "santos",
+      "nome": "Santos",
+      "data": "2026-12-25",
+      "titulo": "Quanto o Santos precisa pagar para acabar com o transfer ban",
+      "fonte": "LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY01vSVNsQTNCOTFMR2dJZjFQajMxaklsdUQ4ZTVBSGlqUDdrbkdWZ3RubF85S3ZwNE5TcWNRbjh0OFNyN1FCcU9kYzhrU25jR3JUVGJfOS1SUURCd2pmRjBKRDRMeTdzeVUycTBVZHZOWmF2NE5Td0NrVkRVV21lc3FubUtGTU9SMXlPeGhhUlRoOEYxR2EweGk2UXlSZjRNcUg0YzhiMWtrNFRaRHVCUnZrUnU4UWNjUUJpWDdBZ1k",
+      "tipo": "punicao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "santos",
@@ -381,18 +405,6 @@
       "outros": 1
     },
     {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2026-12-24",
-      "titulo": "Santos, Grêmio e mais 3 clubes têm 10 dias para evitar transfer ban",
-      "fonte": "Poder360",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3BXZlRNYnY0bW10SzJabV9TM3VNNE84SklQNXNXWmpPQ0RzZnlyd0d2THF6dVF2dXhUTG5TWnYzT0VoUFRSd2xUMm9HZ3IwaEZaYkdTamlSV1RxNGhpNENhU2I3T2RGRzgzYi1vY3JsTGdJazNJTGdhSlFXQVhnUmZ1RXJPSy0xYy1KMkpRbHpSOGxPQkg4VF92TVJCdXBUMW10UHZETFI2VFg4OFFPMg",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 1
-    },
-    {
       "id": "internacional",
       "nome": "Internacional",
       "data": "2026-12-24",
@@ -484,18 +496,6 @@
       "fonte": "ESPN Brasil",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONEZwaXlWUHBYMXdzeVJLaU9LXzBSTFBYWkV6TmczM3lxRnBpa2hMOERWZm1KZHVBM3c3QWk3LTJHRlU4eFBWV29MTW4tQTdndGUzUFJUR09odzhESkRBUS1qeHJ4aTN2d1dXbi1fLUxVeDdHSi02WmR2TnRtbkx3eXZqd1FmQzBXTU9IbmJVYUc1V1o3ZXNQQXQ4R0xhZEhRaE9jY2NkR3lBamplUkZsWGJraDYwdXZiUkcxaE9ZX0FkSkU",
       "tipo": "resumo",
-      "sujeito": false,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "santos",
-      "nome": "Santos",
-      "data": "2026-12-24",
-      "titulo": "Claudinho aceita proposta do Santos para 2027",
-      "fonte": "Terra",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM2lCZ3p1WmZjbVdZVzRudFNlQTZRSUZ5QlFrWWdDZzFsNTRBUG50dUUyQ2JzU1NhRDZycUdlOE9NVTBuUkhnYUF6TXIwSTJNdHI1R2JnMnp6ZjFDbHRQSlBWTkdPUzQtLWtKbzJHZC1HSmlaSUxqOGYzLUxtSzN4ckZ4T1BPXzFkX2VJMzBkbC1qWlc1bmdHZFAwM0EzNW5FTHRwXy1hVDdKbFkwcHlOYVVFSjRfR1dtaFM5MTB1dFhGcnFTazhvRDZpdTc",
-      "tipo": "negociacao",
       "sujeito": false,
       "comissao": false,
       "outros": 0
@@ -690,7 +690,7 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 9
+      "outros": 7
     },
     {
       "id": "nautico",
@@ -738,7 +738,7 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": true,
-      "outros": 4
+      "outros": 5
     },
     {
       "id": "sport",
@@ -828,13 +828,13 @@
       "id": "ponte-preta",
       "nome": "Ponte Preta",
       "data": "2026-12-21",
-      "titulo": "Em nova medida judicial, Ponte Preta volta a estar sujeita ao transfer ban",
-      "fonte": "Hora Campinas",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUt6TEdfOTZ6aDRObXB1Um0weTBpM19sLUhNYmZ1VVA4VktaMnJNODFldnAwR256Y09PTXJLUWx0VVFIUjRnQWJBMG1mMjN1UUoxUnhnSzJBdkIwNjNkeUgtc1d3NXFZWWZQem1RN2RtS0ZfdkdfVjZFOXJpUVJnd3Q5RHA5VUlXaWRpazctRjRWR2RVVjhIWVd4YlQ3UWRvNkxwTA",
+      "titulo": "Ponte Preta recua e pede para manter transfer ban da Anresf",
+      "fonte": "www.correiodamanha.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTEozZ1h5aTRDdUxQX2Jla0ZLV3pGSmUxY3pBMU50Q2kwVDFBbzcwZTcybHF1U0tTZmRZZFp1OUEzZEhGUE5IaHdGNDBET0JYSmQ4LVJFbmlXSnIyZVJxdDg3c2pfcEJDbnZBc3NSTkhsS01jazFEa2ozZlpRbzQ5VzhUM2hlc1VTUzV3UDNmYkZ4aW4zREV5cG1PQ3dCZ1I1M2ZidF9XV1VCZU43YjR3MGVla1RiQ1JUR1dMVm9kcDBuS2kzcFBsd3d4TkxZaWxmdURnbmxEX2JVMGFMV1hmVGZ0Rkc3a2U5Y25Cb003Q085QQ",
       "tipo": "punicao",
       "sujeito": true,
       "comissao": false,
-      "outros": 0
+      "outros": 3
     },
     {
       "id": "figueirense",
