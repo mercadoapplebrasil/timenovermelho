@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-25T18:22:48-03:00",
+  "atualizado_em": "2026-12-25T23:25:06-03:00",
   "clubes": [
     "amazonas",
     "fortaleza",
@@ -20,6 +20,18 @@
     "ponte-preta"
   ],
   "itens": [
+    {
+      "id": "atletico-go",
+      "nome": "Atlético-GO",
+      "data": "2026-12-25",
+      "titulo": "Atlético-GO completa dois meses de transfer ban e espera regularizar situação em janeiro",
+      "fonte": "O Popular",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOXI0aGw5YUVTRGEtTURKWGh6eGpVWW1OWXhFbWh4VjcxU01wN0VvUG5NSzBlVFBuMGhhRFlUdXcxMDlkOGlIdHljQUNGV3FDQmtQZk5BUmtRb3lGNmxHLXFwZUNpZjFRa1g3TnRXekN0aVNJQTloME5xYkhtUVZsWHlzWi1ESlVLWFBlY3NCTWZJSVIyRGVYSVVWUXlncXpNRUlVOVotS1Myb2g0Z3kwRThYTkdkZldNNnA0Zm5aOGNmRVU2c3NwRFN3",
+      "tipo": "punicao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
     {
       "id": "atletico-go",
       "nome": "Atlético-GO",
@@ -57,6 +69,18 @@
       "outros": 1
     },
     {
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "data": "2026-12-25",
+      "titulo": "Corinthians encaminha venda de Duda Sampaio a time dos EUA por preço recorde no País; saiba valores",
+      "fonte": "Estadão",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYmJ1ZE1tNzJJYjNwVWJ1ODB1UzNnMVRqdTlKUDB5QnA1ZlA1c0R5ZDIxeWNvQVdmM3oxZ2JwSnhwM0NtN1ZwT2FlRE5Od0xCRVdoWmdUZ0lYdF9Vc2drMk92ejFGbVlsZlJuaHYwejFjeDdRT20xQ1dNbWdsMEhRaXNVNXQyb2hKQkktYW0xbmFDSHVleTJqUjMxOTg2MEFVak5UV29Wa0NGWEh2Y183NGhnWEtUUG5TZF9xeXBoNWJTQnZnLW12bkNlRjdPbDhRN19LMzhhaXNlclo4WGhRWEpWR09pdw",
+      "tipo": "saida",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 2
+    },
+    {
       "id": "fortaleza",
       "nome": "Fortaleza",
       "data": "2026-12-25",
@@ -66,7 +90,7 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 4
+      "outros": 6
     },
     {
       "id": "fortaleza",
@@ -96,6 +120,18 @@
       "id": "fortaleza",
       "nome": "Fortaleza",
       "data": "2026-12-25",
+      "titulo": "Fortaleza anuncia permanência de Juan Pablo Vojvoda para 2027",
+      "fonte": "Imirante.com",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMld5ZkZNUkZRQ1VwbGdsVUlnYXp0WlB5XzFuMVFoMW1QTEdGbkt3MVpvdlFUaFdCOUhwQXM4aDlLRkVlWDBWS2tDTm8xb2kxUGRoeFVMU1dWOFI4aTdPX3NybURDMGlwREk3bWFPb0EzSzVqZmNrU2x4ODNNZ1poa0lPRVFSTjE2V25FekFqclJRWHdhYmlrSEpwSdIBoAFBVV95cUxQdTF3U2FQelNvUmV4VUNrYkR6bjAzOTUwbENKRURBOXp6dU9Pa242bThubXpPaFBnMUJPMU00aWE5T05HLXhCaVRSdEJCSFpmQWxYd0daNjF3R3ZPTDdiQ2JuNXpVOTFVVDBZdnpqVVcwMEt0RWtadzMtTUZqYzZOb29xQk1RbmlCVHN4S1FReWFYZHk4dkg1RURZdXAzUXg1",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-25",
       "titulo": "Vojvoda acerta renovação com o Fortaleza após acesso à Série A",
       "fonte": "Correio Braziliense",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWUxMb1JBWUloUmctaW5pY01HOXdBQUtWZm5jMHdJR2VueHIwejV4T2dZMGNNUVc3NWpFeUpjTXRTZ1llVzJYM2pYTmh6X1hhTkF2Z0N0UkhZY1plRm1sTkVROGxRS1U4c2R6Tml1czgtcmtCdW52eTQwMGVnR1B5Tl9kcE54VVZhdG1QZi1BUGZxX0V4em5USzh6U0t6cW92U1dwUGpqZkRzMnFLaGR2OEp6emJ3bktKZ2FfeHBQM3NIZkNNRkVCcUFR0gHPAUFVX3lxTE9JRHZvN2J2VVE3bEttNWZQOFppNGhfTlJmWnhNYUxPR2VXWGdNbmliU0hES2tpMUVXUTJiVmxBdlp1cGxWdHFTQjZSMktQWEJXb1Q3V25NQ3Z6clFpMllFbVptblNNOEVjMHdBaG9UY3lkOHg4LXZ1ZXotYVNDTmR5TkxpQjQzMGdyUjlCdHc3aUVmUlhDY2dQY2ZoQmZ6bVFKeE5PSnRKdDhtcFo2YWJiMG5aR0h5cWNIMFEwT0w5RVE4ZXdxWGEyNUJxaDVYZw",
@@ -103,18 +139,6 @@
       "sujeito": false,
       "comissao": false,
       "outros": 2
-    },
-    {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-25",
-      "titulo": "Fortaleza anuncia volta de ‘velho’ conhecido e define missão na base",
-      "fonte": "soufortaleza.com",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yUDI5c1MzZDV4LVVEUEZQTWYzd1d6WjE1ekgwY05JTmx5S213aWY2eE8wZ0JjbElFZWI2OG9IRFFFQVBSTzZQNjNVc0hnZkFxeTVnQXhRYXFBTlduZjN0NVVKWUhadkZRS0FHSkJ4MHYySXhMckMzVlhNNEEwZw",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
     },
     {
       "id": "fortaleza",
@@ -192,13 +216,25 @@
       "id": "internacional",
       "nome": "Internacional",
       "data": "2026-12-25",
+      "titulo": "Inter encaminha contratação de zagueiro do Vasco",
+      "fonte": "Correio do Povo",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObWZlcW5tSDZpOEFqdXZaNGo1blBtRW0wWE1pQ2tIbHhmRzFfeUJTSjNtWDY4REVqclRJY0cwazZwM3NieGt5cFpUZkVqX2VFQ0g2YkxyY1MzbXdDZUcwM2wzWXFfX21lcTYzcE9OUlllN3VFX3ltQ3dVTzI3WWRpS3QzaDdESWlkMHVzWDB6amw4NklaRnlaSWhMRTgxY3FxMnc",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 1
+    },
+    {
+      "id": "internacional",
+      "nome": "Internacional",
+      "data": "2026-12-25",
       "titulo": "Inter negocia empréstimo de zagueiro do Vasco",
       "fonte": "GZH",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkFRZnYxYTFTQk1uYnQzZG1mWFpXTEw1YkNOX005ZWlwdUk1eVRtTm5KYXA0ay1uLUxEeHQ5cWFYR24yX29SRUlLNjNJV0VQekplRHVKQ0JQdnJlQzBRX1dLMlRqWlZBd1p0R0VrSENOTjBYTTcwZW9vNVc1RTBkblA3MVZpTm5tS0F1SEl1VjVwU3BKY2VNWU9sSXpVVU9kWDRMdGZVdUlHdjkwdDdoUEJiLU5pQ2JJbFQ1cmRjak9TVEY3WHRNVUhoa3pqejZoMXAydll3",
       "tipo": "negociacao",
       "sujeito": true,
       "comissao": false,
-      "outros": 1
+      "outros": 2
     },
     {
       "id": "santos",
@@ -211,18 +247,6 @@
       "sujeito": true,
       "comissao": false,
       "outros": 2
-    },
-    {
-      "id": "santos",
-      "nome": "Santos",
-      "data": "2026-12-25",
-      "titulo": "Quanto o Santos precisa pagar para acabar com o transfer ban",
-      "fonte": "LANCE!",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY01vSVNsQTNCOTFMR2dJZjFQajMxaklsdUQ4ZTVBSGlqUDdrbkdWZ3RubF85S3ZwNE5TcWNRbjh0OFNyN1FCcU9kYzhrU25jR3JUVGJfOS1SUURCd2pmRjBKRDRMeTdzeVUycTBVZHZOWmF2NE5Td0NrVkRVV21lc3FubUtGTU9SMXlPeGhhUlRoOEYxR2EweGk2UXlSZjRNcUg0YzhiMWtrNFRaRHVCUnZrUnU4UWNjUUJpWDdBZ1k",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
     },
     {
       "id": "santos",
@@ -468,6 +492,18 @@
       "id": "santos",
       "nome": "Santos",
       "data": "2026-12-24",
+      "titulo": "Claudinho aceita proposta do Santos para 2027",
+      "fonte": "Terra",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM2lCZ3p1WmZjbVdZVzRudFNlQTZRSUZ5QlFrWWdDZzFsNTRBUG50dUUyQ2JzU1NhRDZycUdlOE9NVTBuUkhnYUF6TXIwSTJNdHI1R2JnMnp6ZjFDbHRQSlBWTkdPUzQtLWtKbzJHZC1HSmlaSUxqOGYzLUxtSzN4ckZ4T1BPXzFkX2VJMzBkbC1qWlc1bmdHZFAwM0EzNW5FTHRwXy1hVDdKbFkwcHlOYVVFSjRfR1dtaFM5MTB1dFhGcnFTazhvRDZpdTc",
+      "tipo": "negociacao",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "santos",
+      "nome": "Santos",
+      "data": "2026-12-24",
       "titulo": "Briosa contrata goleiro do Santos por empréstimo",
       "fonte": "Jornal da Orla",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaXNmcFR1dTJyb1lzMEt0WHN1VTRPV3N3Y002b2hDdm1BNnJ4NUllamc2WVY4SVBlc0k1TDNWektBa2VSS2kzWHU1TG1KOFg0ZXBaUlU0WlhLZjFjbkpjcVBoLWFweG1iZzlVN25tb05IeVJsdHpZMVBCZ2VGcER5Z0dMajJ0UU9MLWFZUEtUSQ",
@@ -496,18 +532,6 @@
       "fonte": "O Popular",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONkxSeVZGWW5LNEFUVUZZbmJITTNIYnNtSTJDLTZIUnQ2MzIzOFNVYzhfeXRXSHlJb3ZybnZ4ZkRlZjNvcWZ5R1BxYi0tVkRUTnBWZnh4TG1KQm1FVnBJVzkyNThFbUN2cEFrdjEwNmJvMUZNdVBFMGFSY1RXbzNYWWQwbkZhMFhDZjZyalhvN09kNWlhVzBlb1VXSlRQb2xaRGN2TlN3ZGx2YndWSUY3d0ZWT1puMVc1RjFUMDJsYW5tSTVkZDlwOVNxSEctNGowTFNVa1ltX3lXNl83SGRFTjhR",
       "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "atletico-go",
-      "nome": "Atlético-GO",
-      "data": "2026-12-23",
-      "titulo": "Atlético-GO envia proposta para meia ex-Remo, que atuou pelo Ceará neste ano de 2026",
-      "fonte": "Mais Goiás",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQclVUeTA5dnR6X2pleUVjN3ZyZEhQa1JYdkZ0ZmphR21jZlFTSkluSUtad045S1RkbFRqRE1MZGVZWjgwWmx0TDRtMHhYM3laWXN4aHVLc09wOUdTZ01ZSEJLeEFBNlhCX09IMl82YjEwOVUydzg4UVIya0ttODZRRUswdWZTTnpWRWpQM2NETzhmUDFtTjJoUWxYVFNYSEcxd2NsOVcxS3hCNEpqYnZNbEdKYlh2QQ",
-      "tipo": "negociacao",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -561,18 +585,6 @@
       "outros": 1
     },
     {
-      "id": "corinthians",
-      "nome": "Corinthians",
-      "data": "2026-12-23",
-      "titulo": "Corinthians anuncia saída de Íris Sesso da gestão do futebol feminino",
-      "fonte": "Surto Olímpico",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLU85SF9XZGVGdmF2STl2a3dnRmtUREFpdzVydlp3Qm1RZ3pKV3R4OWJnYTlKaUozMkFzVkxvMU9qMkpXdXJaNFJyenV4RWZwcjhwY1pDRXJySXZlSTFIN29KODhXbmtYclZOdFFtakpYYTRGMmdzNENlcEh3Y3BqeTJtWjNodUxwUWoxOXdPbXFpU0hEUU5fdkRXOFFuWTVoTW00bUlGTG5GUkhod0E",
-      "tipo": "saida",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "internacional",
       "nome": "Internacional",
       "data": "2026-12-23",
@@ -582,18 +594,6 @@
       "tipo": "saida",
       "sujeito": true,
       "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "internacional",
-      "nome": "Internacional",
-      "data": "2026-12-23",
-      "titulo": "Inter anuncia retorno de Daniel Pavan como preparador de goleiros",
-      "fonte": "Portal Somos Colorados",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd3N3X05SUTZzcXdNcEFIdGNMZXN6VGQ5U0FuVEVZa3pGcnpWZnJYa1c5Nk5fZFN1RFpva2VrcmUzQ0tmbkgxZ1IxQ0ZqbHE4NmswaGtLM3Z1UnNjMEZaOXgwdVZCOTRpTkxGRU1seXhsUTAxdlNOZFBGZ2RQT2NvajNMVVUxai1HcExZUW53dTRmRDNRZXRV",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": true,
       "outros": 0
     },
     {
