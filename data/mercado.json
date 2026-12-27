@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-27T05:59:13-03:00",
+  "atualizado_em": "2026-12-27T14:00:10-03:00",
   "clubes": [
     "amazonas",
     "fortaleza",
@@ -20,6 +20,30 @@
     "ponte-preta"
   ],
   "itens": [
+    {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-27",
+      "titulo": "São Paulo e Fortaleza fazem proposta por atacante do Vasco",
+      "fonte": "Terra",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmw4N3kxdW1rczZPd0czSHBhUFAtc1BNOEo1S0FjT0NtdE53anJBOGlJVVZfTGctNmdnUUJHVmtvZnNZLU9VTk1HaTloUEwwT05CTS1BZ2lqT3dzN1FjT2YxLVpQTkl5UmxUTVR2VzBRMVNIaDRpTW91dUV5RFlxdW5tOEZ6R0p4RmRWa3Z3MTlOazZkeTEzSDV6RzRlQXRuSGJuTmRUWnJZNGowUkZsc3FKamJWT2JELTlIaUZ0RUFHTmhvMUQzSE5qNE41dXowbEROVQ",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 1
+    },
+    {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-27",
+      "titulo": "Grêmio negocia venda à Europa e pode frustrar o Fortaleza",
+      "fonte": "SouGremio",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mM3RiMnBDYkl1Z0ZYc1dDREhiWXhPX2ZtSG13M29tN2xfSGsyUmZISVlPcmp3bHA4T1J4aHVVemQ2RFlyQ3Eyd3ZvWHlxaGJOaWxoOVgtWm84Y1d1Qkd4OHpGSFdGQTlzY0JMZEJ3ZmpVZXc",
+      "tipo": "saida",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
+    },
     {
       "id": "amazonas",
       "nome": "Amazonas",
@@ -96,18 +120,6 @@
       "id": "fortaleza",
       "nome": "Fortaleza",
       "data": "2026-12-26",
-      "titulo": "Fortaleza anuncia ex-Palmeiras bicampeão brasileiro para liderar retomada à Série A em 2027",
-      "fonte": "NSC Total",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORUNIVXlfc1Z4MF9wYWphY2tqWjdYTU5QY3Nfc3dYdUlMMTBZamZORS1iNzM1dV9nRzN6a1RRTDdvQ1ZZckd5ZUlYZTVjX285WmNxaGpWZDZhdWF6eExHZUVIcHNpd21Kd1JJQTRBUjJvZE91N1RFU2hWdUF2UktQZFpkdWY2MmNWTkM0Z0JNZ0R2WVZJT3ZZWTdkc0dyQXM1bElkeEV2emp2b0Z6LUk0VmlleFJCUWp5dkFjbFptck9VdlFOb2l3",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-26",
       "titulo": "Retrospectiva 2026: Maracanã faz história, Ceará enfrenta dificuldades e Fortaleza anuncia retorno",
       "fonte": "O POVO",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV1l3OTE4blhlX2phOGVVUjdqMUJXLXd1T2NYTkZvcTZNSXRZWG1TREtlazFyWXRxZklsZHNRb0pvbDdzZ01DcWdLMVlJSEpBenlFT0JHc0VBbk9zaW1MNUhvMWhLcEJKSFNXU2lUb0VORnNMZER5bXJDX0VtYlRWQ2RFTGxvUUdJT3dZODZFakFmQ2pPNVlxdWRVb19lTWw5eEx6S2llc3ZYLWtaSHh0aFY5QWxETEFraGp5bG1INnR0bi1pUmJTcG9wV1VzeGpvWUFoaUFmTThtRnc1cVhaNjVhN1BqejlBd0E",
@@ -120,11 +132,11 @@
       "id": "fortaleza",
       "nome": "Fortaleza",
       "data": "2026-12-26",
-      "titulo": "São Paulo faz proposta ao Vasco por Adson e disputa atacante com o Fortaleza",
-      "fonte": "Blog do São Paulo",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0E2MDlsZUkwTEJkaXVvV0p1cmNDZ00yQ2gzZGJuVF95eE1xcXlTQjBRSnhnSTFpdEFNb05SdkhNbTRvLS1tZFFOTzh2S0prQXo2dlpKVDBWS2JtRU5tTURpRnB3SVNsOUc2d1V0dzNsSGZNb3g0NGhmSEhPNFJzZWgtYmxKeTMzQW5SMWpPdy0tWmdfNlZOMA",
-      "tipo": "negociacao",
-      "sujeito": false,
+      "titulo": "Fortaleza anuncia ex-Palmeiras bicampeão brasileiro para liderar retomada à Série A em 2027",
+      "fonte": "NSC Total",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORUNIVXlfc1Z4MF9wYWphY2tqWjdYTU5QY3Nfc3dYdUlMMTBZamZORS1iNzM1dV9nRzN6a1RRTDdvQ1ZZckd5ZUlYZTVjX285WmNxaGpWZDZhdWF6eExHZUVIcHNpd21Kd1JJQTRBUjJvZE91N1RFU2hWdUF2UktQZFpkdWY2MmNWTkM0Z0JNZ0R2WVZJT3ZZWTdkc0dyQXM1bElkeEV2emp2b0Z6LUk0VmlleFJCUWp5dkFjbFptck9VdlFOb2l3",
+      "tipo": "chegada",
+      "sujeito": true,
       "comissao": false,
       "outros": 0
     },
@@ -168,10 +180,10 @@
       "id": "gremio",
       "nome": "Grêmio",
       "data": "2026-12-26",
-      "titulo": "Clube campeão da Champions League faz proposta por volante do Grêmio",
-      "fonte": "GZH",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOblVkenlzMzZBUUY5dDYzbFUxcFZQUFg2Zm03MC1vWnFIYjFzOFh6YnlhWEhGalJZQ1VEYWozVHp6SGEtNW9JZ3VmeWNPSTRZNGt2RzNMRmg4Nl9VR0dPTVZfd2YtNTl5TkswTUs5bllOU1ZleEFwQ1BDM21SXzBkNkdvREt4SDl5b0dacVh2Zk0xMlFaRGlDUGNtb3RFYUFLTC1GSkxscXpFRWJTTWYzSndHaEV6VF9Pbk1YX0Vpd0wtVElfRHdfd2psaURyU2hfWVFTdi04bFJORXBRRk9sazk1TUlXYUgzb0VYU0o4bTJaVHpPSkE",
-      "tipo": "negociacao",
+      "titulo": "Uberlândia anuncia meia Gustavinho, campeão com o Grêmio e ex-Athletic",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3hqdTl5S3ItdVp3R25kdVMtdlg2Q3NMRjF4dm5fT0poNm9Pd09uR2xxMlJJWE8xTW5ncVFReGFkT2V4WFA4bERfYVNsb2FCQ1NQNlZEQWt0ZU1sQU1SZU01UGZETFhMenFETm5UNmVZSkRjdS02RGFqZVpJdmRkbnRnWF9kb0stMzhLdlBhM2dKTHl1eXZtUXFrYTJBMnlqN3RwcVRxOFhRbWQwblRqS1ctZzMyZ19EdU8xN1M2OVJDVDhDXzJmMmRRNmFCY25RVjZSeXFQVFJwZHN3YVgtVDYxN2lwN2NXRDVkVWVvTnpReG_SAYICQVVfeXFMUFZIRFAyUnZmTzcydGpkWVo0Q1p3TjVBT3Zrc1dyb1B3QzZxNmhtZ2EwZ19WbGdPQ1RPWThkY3hPRGdWRk5uVmhUSHk5X3c4NjVVcTNvOTNlVjEwdkEtYnM1VHB0S19mazFpOXRtRzRCN1Z5NjgyTHVaeU04TFJrTGF5cHptRVZtRXRhMHJfeG9lNEUwVTBoeTBrMVhhTTBjdTRDbjEzMG1aaEZpSjdVZmphWEJWUy1fejA2ZDVhUGFhZGlqUEd3N2Q3WEgtbGU5VEMxVFctd0tFdXhWX3pqUGR6bFZkQVg4MlhyNkNnUDFXM3BMV2NCUWpIV1hCTVFUTFJB",
+      "tipo": "saida",
       "sujeito": false,
       "comissao": false,
       "outros": 0
@@ -180,10 +192,10 @@
       "id": "gremio",
       "nome": "Grêmio",
       "data": "2026-12-26",
-      "titulo": "Uberlândia anuncia meia Gustavinho, campeão com o Grêmio e ex-Athletic",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3hqdTl5S3ItdVp3R25kdVMtdlg2Q3NMRjF4dm5fT0poNm9Pd09uR2xxMlJJWE8xTW5ncVFReGFkT2V4WFA4bERfYVNsb2FCQ1NQNlZEQWt0ZU1sQU1SZU01UGZETFhMenFETm5UNmVZSkRjdS02RGFqZVpJdmRkbnRnWF9kb0stMzhLdlBhM2dKTHl1eXZtUXFrYTJBMnlqN3RwcVRxOFhRbWQwblRqS1ctZzMyZ19EdU8xN1M2OVJDVDhDXzJmMmRRNmFCY25RVjZSeXFQVFJwZHN3YVgtVDYxN2lwN2NXRDVkVWVvTnpReG_SAYICQVVfeXFMUFZIRFAyUnZmTzcydGpkWVo0Q1p3TjVBT3Zrc1dyb1B3QzZxNmhtZ2EwZ19WbGdPQ1RPWThkY3hPRGdWRk5uVmhUSHk5X3c4NjVVcTNvOTNlVjEwdkEtYnM1VHB0S19mazFpOXRtRzRCN1Z5NjgyTHVaeU04TFJrTGF5cHptRVZtRXRhMHJfeG9lNEUwVTBoeTBrMVhhTTBjdTRDbjEzMG1aaEZpSjdVZmphWEJWUy1fejA2ZDVhUGFhZGlqUEd3N2Q3WEgtbGU5VEMxVFctd0tFdXhWX3pqUGR6bFZkQVg4MlhyNkNnUDFXM3BMV2NCUWpIV1hCTVFUTFJB",
-      "tipo": "saida",
+      "titulo": "Clube campeão da Champions League faz proposta por volante do Grêmio",
+      "fonte": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOblVkenlzMzZBUUY5dDYzbFUxcFZQUFg2Zm03MC1vWnFIYjFzOFh6YnlhWEhGalJZQ1VEYWozVHp6SGEtNW9JZ3VmeWNPSTRZNGt2RzNMRmg4Nl9VR0dPTVZfd2YtNTl5TkswTUs5bllOU1ZleEFwQ1BDM21SXzBkNkdvREt4SDl5b0dacVh2Zk0xMlFaRGlDUGNtb3RFYUFLTC1GSkxscXpFRWJTTWYzSndHaEV6VF9Pbk1YX0Vpd0wtVElfRHdfd2psaURyU2hfWVFTdi04bFJORXBRRk9sazk1TUlXYUgzb0VYU0o4bTJaVHpPSkE",
+      "tipo": "negociacao",
       "sujeito": false,
       "comissao": false,
       "outros": 0
@@ -309,18 +321,6 @@
       "outros": 0
     },
     {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-25",
-      "titulo": "Presente de Natal: Fortaleza anuncia renovação de Vojvoda até o fim de 2027",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRjI2ZS0wM29fSmQwbmVEekYwanhBS29KQ1VIQzU0S2RweVRGaWxIZUpCRS1oUl9YcjBSNFpfLWNYRHE4T25CX3BZakZna1Z4SXQ0OEhUd0E2NUZvVEJvUDlUTDNTNUZDbXEyOFlzaWxtM0FrMEhtTWh1WGVKZTVQLUQtZ3NCczdKT2RjWGZITmlzQlZXaU9GcW9KbUNteXgzRnZsZ2hwc1I4eWMwZzBMNkt4S2dOeC1mdnA0dzB5MElfc09OM2ZxREdqcmUxbC1BVXZIdDFxMjFDbmo2VUVUT9IB7wFBVV95cUxPTHJfNlNlUmliTE1RNTZadGkyaFhGMGFpUFUxTlc5ck1KdzVkM3phT2s2aHpMVFBZb2R4X216RENZZ1NRczkwWGlkMldrX3V6UzJCVk51TDlBcUFNbExYNTNhcWMyVXBMLTNUNmo0MUV4Q1ZzbVQ0ZnJwZDhlM1NiU0IzT2xHU0xodmxuU3dVSGJXWVVId0huMzdYMzhaUXdKY2FPc2FsNjRfdy1IblVHMHFlcHc4UFJySGU5WS04RTV3UWozdlZRanhjYzBvSDgzUVg4c2dmU1ZNN0JEQWJzOHJjWk1ycG9XekRpMkRVQQ",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 5
-    },
-    {
       "id": "gremio",
       "nome": "Grêmio",
       "data": "2026-12-25",
@@ -376,6 +376,18 @@
       "fonte": "LANCE!",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY01vSVNsQTNCOTFMR2dJZjFQajMxaklsdUQ4ZTVBSGlqUDdrbkdWZ3RubF85S3ZwNE5TcWNRbjh0OFNyN1FCcU9kYzhrU25jR3JUVGJfOS1SUURCd2pmRjBKRDRMeTdzeVUycTBVZHZOWmF2NE5Td0NrVkRVV21lc3FubUtGTU9SMXlPeGhhUlRoOEYxR2EweGk2UXlSZjRNcUg0YzhiMWtrNFRaRHVCUnZrUnU4UWNjUUJpWDdBZ1k",
       "tipo": "punicao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "santos",
+      "nome": "Santos",
+      "data": "2026-12-25",
+      "titulo": "Notícias do Santos hoje (25/12): futuro de Coutinho e saída de Gabriel Menino",
+      "fonte": "Revista Oeste",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50M1dYNzJ4YURURzQ5Tmp3dWtqUjY2a3J1R01vMkF4ZW9DdWlXZDN4d2pManZEWFVVMzZ3VXNWZ0VZYzREaXJiSHpkeFRVQnhMN0M4YkRPWGFTeVlrUDJleml5SDhwTXhKZmRuLWFfUUtGYkJON0k0",
+      "tipo": "saida",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -573,18 +585,6 @@
       "outros": 0
     },
     {
-      "id": "santos",
-      "nome": "Santos",
-      "data": "2026-12-24",
-      "titulo": "Briosa contrata goleiro do Santos por empréstimo",
-      "fonte": "Jornal da Orla",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaXNmcFR1dTJyb1lzMEt0WHN1VTRPV3N3Y002b2hDdm1BNnJ4NUllamc2WVY4SVBlc0k1TDNWektBa2VSS2kzWHU1TG1KOFg0ZXBaUlU0WlhLZjFjbkpjcVBoLWFweG1iZzlVN25tb05IeVJsdHpZMVBCZ2VGcER5Z0dMajJ0UU9MLWFZUEtUSQ",
-      "tipo": "saida",
-      "sujeito": false,
-      "comissao": false,
-      "outros": 2
-    },
-    {
       "id": "amazonas",
       "nome": "Amazonas",
       "data": "2026-12-23",
@@ -732,13 +732,13 @@
       "id": "nautico",
       "nome": "Náutico",
       "data": "2026-12-22",
-      "titulo": "Náutico tenta a contratação de Nicolas Cavani, ex-Criciúma",
-      "fonte": "LeiaJá",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWl1UHBtbWllQXFlcXpiTF8zaXU5aHhRbXhUS1RLbkl1b2tQenVJakM2OEZ2LWtrcHQyejVPU09YTzdLMHNGU25KYmRGcHFZa1E3VUpjY2wzeWE4cFE3OC1sMXFCOTlaUm1vVGQ5MWMxbHRQWUVPeHZrODNKQlVVc05qaHFxbkhsMDJoWk1pNDROc1BfUkRwWkpWRGhDenI4Wi1n",
-      "tipo": "negociacao",
+      "titulo": "Náutico anuncia retorno de Marco Antônio e contratação de Lucas Rian",
+      "fonte": "Jornal do Commercio",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMWIzTWxOZnBPR19TSDNrc1pqQjA0OW4wRjdLT1AtTERocDRuNDFIbFZfMkdUUU5hRUpDUU5JN2dMaGpTRllQNnR0M2xKU1ZTSnZZTnAyWmZSWS0tb3lZczgxbzZHaEhNMnozMElxXzRGS1RYUldHWDhabFdKaUMySWV1LWk1N19wc0JwX3BXOWRfZ0twR0xUTm1LYnltM3JzcjRidEM4M1huZVpOWVZHRDdPTld3eWVtRnZjejhGb2Q",
+      "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 0
+      "outros": 7
     },
     {
       "id": "ponte-preta",
@@ -749,18 +749,6 @@
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMlNZSWFfa0RGMVo4WkZ1NElKNWhSNkFUakNhR29fTldyTmFGVm43YzN4d2J0SUw1ZWtjZU9TeU5TVzZKOWt1Zktsd2M3ZWNobnN0QVlrY3ZZbXE2Qm5nSVIxY28zTGpxNmp0bEVJOFA5bDZqYnkwUmNWX1lIZHg5SUlLMWdpU0ttMjJ1d1lMMWRTV0dMUk54UnNuX3R5ZnNZTHVwMV9nT21Wa3A3aXg0VDBIdTJSQTVWLVh1dVY0TWZuQXBhSDJpRmFuWnNKTUxGSHlJanpsSHFRdTlqeThqS0ptT0tUSnlYVzNWcE1GaTk",
       "tipo": "punicao",
       "sujeito": false,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "ponte-preta",
-      "nome": "Ponte Preta",
-      "data": "2026-12-22",
-      "titulo": "Ponte Preta: atacante desiste de acordo, recusa sondagem do Guarani e acerta com o Maranhão",
-      "fonte": "Portal CB",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaHJSbE9NbEQ2QUFvZVZmeWlWRWRoa3FaMTVFMkhLQ0YyUmQwYkMtWHFhZVpZMzA0MUxHdUJfU251VHVjT3hxRV9jMnFTeHYyX2ljaHJ3Zm5xZGV3VUd6UkJKeVdNTl9wSUViVFhvZmtwNVkyZ3lwV241T09raHRtVFFyMVRibVFxaDdMdFNIY1AwY3dJSkMzc3lNRFdlRkFHLVlDZ0N6SzMxZlMta3FMcGJDZTFhVkNyNF9XX21heFJHZw",
-      "tipo": "chegada",
-      "sujeito": true,
       "comissao": false,
       "outros": 0
     },
@@ -822,7 +810,7 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 2
+      "outros": 1
     },
     {
       "id": "ponte-preta",
@@ -835,6 +823,18 @@
       "sujeito": true,
       "comissao": false,
       "outros": 1
+    },
+    {
+      "id": "ponte-preta",
+      "nome": "Ponte Preta",
+      "data": "2026-12-21",
+      "titulo": "Ponte Preta recua e pede para manter transfer ban da Anresf",
+      "fonte": "www.correiodamanha.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTEozZ1h5aTRDdUxQX2Jla0ZLV3pGSmUxY3pBMU50Q2kwVDFBbzcwZTcybHF1U0tTZmRZZFp1OUEzZEhGUE5IaHdGNDBET0JYSmQ4LVJFbmlXSnIyZVJxdDg3c2pfcEJDbnZBc3NSTkhsS01jazFEa2ozZlpRbzQ5VzhUM2hlc1VTUzV3UDNmYkZ4aW4zREV5cG1PQ3dCZ1I1M2ZidF9XV1VCZU43YjR3MGVla1RiQ1JUR1dMVm9kcDBuS2kzcFBsd3d4TkxZaWxmdURnbmxEX2JVMGFMV1hmVGZ0Rkc3a2U5Y25Cb003Q085QQ",
+      "tipo": "punicao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 3
     },
     {
       "id": "figueirense",
