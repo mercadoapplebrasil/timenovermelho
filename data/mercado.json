@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-26T19:01:49-03:00",
+  "atualizado_em": "2026-12-26T22:40:35-03:00",
   "clubes": [
     "amazonas",
     "fortaleza",
@@ -26,7 +26,7 @@
       "data": "2026-12-26",
       "titulo": "Justiça suspende restrições, CBF nega volta ao associativo e Amazonas segue com 17 transfer bans; entenda",
       "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeHhlVlM5bjlEWHROZ1NyeWhXTHd4dnROQTNrSXV2dmZaWDk3VUVqTFIyM3dUeHRfUTQyRVZiYnVZYlNFN1hPbGZWbElRNWNFYXNra3E0OWVObU43N2VMejlNX181LW9pR1h6SF9obkpaS2xVX1lzX3VNNjlydEVsWGVzaHVfd2h1bmVzZmh6RGdBRXdza2FPRVRoaktBODdUZFQ2b0pkMzFfT3J5Wk5ZZWhiSm9sX1hVajR2TV9zdDdBRWliNDdfcXlNWm9NTnFJeWplZy14SHJVWTJ1cmhxRjZlRTgtSU9CRE9PdWRHRVFkS3ZNVURac3R5MnJTSXBVSC1ENVgtdVRXZw",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeHhlVlM5bjlEWHROZ1NyeWhXTHd4dnROQTNrSXV2dmZaWDk3VUVqTFIyM3dUeHRfUTQyRVZiYnVZYlNFN1hPbGZWbElRNWNFYXNra3E0OWVObU43N2VMejlNX181LW9pR1h6SF9obkpaS2xVX1lzX3VNNjlydEVsWGVzaHVfd2h1bmVzZmh6RGdBRXdza2FPRVRoaktBODdUZFQ2b0pkMzFfT3J5Wk5ZZWhiSm9sX1hVajR2TV9zdDdBRWliNDdfcXlNWm9NTnFJeWplZy14SHJVWTJ1cmhxRjZlRTgtSU9CRE9PdWRHRVFkS3ZNVURac3R5MnJTSXBVSC1ENVgtdVRXZ9IBmAJBVV95cUxPeDcxX1FHSkpCNWgySngwbFItejhpeWV4V2FlMzU2OUwxNTNEVFNFU3pTTEJFLV9xcmlncDBpdnA1NC1ra3hjeER3UGZjbnRhbDQtSlFIN2FfMGxKcEhXdnV1eTJRb21pNkZMUWVJSl93MHNtQlNrMjduZUhhUkV2b3ExMjktSWdINjdzeFJ2eF9PbGdESFBtbE9ualByRTM2dENuWXVuMTBxOHN0WU9oTmo5VWRVeHF1VVhMeDk2eEhpTUd6Tnd4WXVHVEYxRmZycDJiSGhnNmZQdE15eTBOT2Y3U0pwNUxxSjBCeWtmVFBja19IcWtYbnFaMUhBYldxTk9JYlBNLU5JVEItUW9VemhGY3dfMTVC",
       "tipo": "punicao",
       "sujeito": true,
       "comissao": false,
@@ -45,18 +45,6 @@
       "outros": 0
     },
     {
-      "id": "ceara",
-      "nome": "Ceará",
-      "data": "2026-12-26",
-      "titulo": "Retrospectiva 2026: Maracanã faz história, Ceará enfrenta dificuldades e Fortaleza anuncia retorno",
-      "fonte": "O POVO",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV1l3OTE4blhlX2phOGVVUjdqMUJXLXd1T2NYTkZvcTZNSXRZWG1TREtlazFyWXRxZklsZHNRb0pvbDdzZ01DcWdLMVlJSEpBenlFT0JHc0VBbk9zaW1MNUhvMWhLcEJKSFNXU2lUb0VORnNMZER5bXJDX0VtYlRWQ2RFTGxvUUdJT3dZODZFakFmQ2pPNVlxdWRVb19lTWw5eEx6S2llc3ZYLWtaSHh0aFY5QWxETEFraGp5bG1INnR0bi1pUmJTcG9wV1VzeGpvWUFoaUFmTThtRnc1cVhaNjVhN1BqejlBd0E",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "corinthians",
       "nome": "Corinthians",
       "data": "2026-12-26",
@@ -66,19 +54,7 @@
       "tipo": "saida",
       "sujeito": true,
       "comissao": false,
-      "outros": 2
-    },
-    {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-26",
-      "titulo": "Alvo do Fortaleza, volante do Grêmio tem proposta de clube da Romênia",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHZMcmpSRWxSV2ZzeWxPQVpRZjhYRzhaQ3JYMElvX1RiOTd6bllLWEVYSzhUSzhySVl4d3JWUDdWYTNFQWVYR0lZcmlWOFpEdzdZT2NlSl9QOUpKbk1MaVdDMl90OU9sQlA2aFdCdGw4WEozLVFtTkFhTHlsLXQ2VjZNVGRVdXhQSjBQTlBoWHJodVFhYzgtZWtVb0xVQ0NFUTJNSW1oenloQlFVOFZrSUJtaVhqT0lOYlFnYUw0SHNDemPSAdIBQVVfeXFMUFRSX1dDYUVESFNxM2J3UUw3b2RyblZxNzRySnliU1dZX3FCelZmNmt2cHJ2a2NEYzBCSG50OU9TbVFfSzJCRkUzanZUV1NNYjg4MUFtZkxqLU8zRWlMQ3hWS3U5elozN201N1k1WWRlM25lY1JsczVialRwV3hSR21NY1gxV0s2Tk5ZZmduX0hPUlRzd0hQZFY0VVRLci1wMTRQWlI0SU9PN3pfb1dHUkV2emx5TnM0UjE0MUIzOU1reGhNZm8tS21vSXpZQ2lDUFdn",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
+      "outros": 3
     },
     {
       "id": "fortaleza",
@@ -101,6 +77,18 @@
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV1l3OTE4blhlX2phOGVVUjdqMUJXLXd1T2NYTkZvcTZNSXRZWG1TREtlazFyWXRxZklsZHNRb0pvbDdzZ01DcWdLMVlJSEpBenlFT0JHc0VBbk9zaW1MNUhvMWhLcEJKSFNXU2lUb0VORnNMZER5bXJDX0VtYlRWQ2RFTGxvUUdJT3dZODZFakFmQ2pPNVlxdWRVb19lTWw5eEx6S2llc3ZYLWtaSHh0aFY5QWxETEFraGp5bG1INnR0bi1pUmJTcG9wV1VzeGpvWUFoaUFmTThtRnc1cVhaNjVhN1BqejlBd0E",
       "tipo": "chegada",
       "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-26",
+      "titulo": "São Paulo faz proposta ao Vasco por Adson e disputa atacante com o Fortaleza",
+      "fonte": "Blog do São Paulo",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0E2MDlsZUkwTEJkaXVvV0p1cmNDZ00yQ2gzZGJuVF95eE1xcXlTQjBRSnhnSTFpdEFNb05SdkhNbTRvLS1tZFFOTzh2S0prQXo2dlpKVDBWS2JtRU5tTURpRnB3SVNsOUc2d1V0dzNsSGZNb3g0NGhmSEhPNFJzZWgtYmxKeTMzQW5SMWpPdy0tWmdfNlZOMA",
+      "tipo": "negociacao",
+      "sujeito": false,
       "comissao": false,
       "outros": 0
     },
@@ -270,7 +258,7 @@
       "tipo": "negociacao",
       "sujeito": false,
       "comissao": false,
-      "outros": 1
+      "outros": 0
     },
     {
       "id": "fortaleza",
@@ -804,6 +792,18 @@
       "id": "figueirense",
       "nome": "Figueirense",
       "data": "2026-12-21",
+      "titulo": "Volante Breno deixa o Figueirense e assina com o CRB para 2027",
+      "fonte": "ogol.com.br",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRE5oOGhraC14MEgwNDdvaXhQbWVQYVdOb3NZRGl3ZzhyQk84NFliM3ZDR0lqNHRiZkpWMmlFVlZ3UFdKajRDOWkxZUZBSWZMNHNhR3pOalJHT0xQTG94eV9kUDZTcW04N05uZEx3Wjc5ektUck5BRkFGay1uZGJsbjJaalViMHN3ZV9vaE9sbzI",
+      "tipo": "saida",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "figueirense",
+      "nome": "Figueirense",
+      "data": "2026-12-21",
       "titulo": "CRB anuncia atacante formado no São Paulo, lateral ex-Vasco e volante que estava no Figueirense",
       "fonte": "ge",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRTdPcmI2UlVnckhjUWdLZmFEbmIyWkFyYnBMOHZScVNZYURBRGotbUhMcUU4UFlfQzg5ckR3TGZPMkJVckpYTWFGRWk5OFE2MVhjRHFBX3RTYjl2R1FsdUlOeXh4QjBja2lzb0JnMWprbkY0dWoxR1dtc1UwbUpvZVZ0ZDBvaGs2ZElCdTlwaUtSTXVZZUNTcNIBpwFBVV95cUxOQlNmUkEzS0ZqbmdZYURUX2NyQVBsNkhfV0lJMWJtU3JQenA4YmtoX1JZZlcwaEFoRnM3d0VTSFZTSHI4dm96UW91ZHFfaVR5SGxLbWRraEZsQjJGZzJuZ3hnRjB1c2JaUUhiSEVSWVlHWXRhbjNDM0hnY1hHaDJIcXBIMHpSM2FQSDc0S3lfR2UyaE1jc1RNeE9lWGE0bWxza0Z6WUhLWQ",
@@ -819,6 +819,18 @@
       "titulo": "Justiça atende ao pedido da Ponte Preta e reativa transfer ban",
       "fonte": "Band",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOS0zTGF6TTlIMlE2SEJHQ0N2N05sRWVYVF9FQUxjRE9fSmhscVQzX092YW1DRWlxVVJRcUxHY1BYM0pFQnIxN29hTVc1eFNhMDQ4XzFmSTRTSUNNZHVCcWRpaWNCX1JvQXN4cGNMT252Uks1MllycG1vWnFUY19FM2NmOHZQY3YyNE5EMHFtQmJFTXVtYWRRTmZoUQ",
+      "tipo": "punicao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 1
+    },
+    {
+      "id": "ceara",
+      "nome": "Ceará",
+      "data": "2026-12-18",
+      "titulo": "Ceará sofre transfer ban por dívida com Santos; trio tem casos regularizados",
+      "fonte": "UOL",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPV2hCaWcxV0VQeUVmdWF6cy1tYzZ3UEhKX3EyQWhIMGV0QWNULUpQemZKa3l0QTFMQk1RS2F5M0tCbTRsNlFOb29vTkp0OF9INEpFYXlQX215dmZMblNQZEpSclNMSDRrRUhteE05NWtMdXdWeU52eVFkVEFRRzg5am1zYVNuaUtzWkFOUFVpZGNEeVhoWkVrUTI1clJ2NjNZN3pFWngzTjlsc2pyaUFsVTN0REtJRUlsLWxkMDBsY0hPLVhsT2p1ODVxZTZlRjNuWk1sbVVuY2lFenE2Z2VmVw",
       "tipo": "punicao",
       "sujeito": true,
       "comissao": false,
