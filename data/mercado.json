@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2026-12-26T22:40:35-03:00",
+  "atualizado_em": "2026-12-27T05:59:13-03:00",
   "clubes": [
     "amazonas",
     "fortaleza",
@@ -45,6 +45,18 @@
       "outros": 0
     },
     {
+      "id": "ceara",
+      "nome": "Ceará",
+      "data": "2026-12-26",
+      "titulo": "Retrospectiva 2026: Maracanã faz história, Ceará enfrenta dificuldades e Fortaleza anuncia retorno",
+      "fonte": "O POVO",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV1l3OTE4blhlX2phOGVVUjdqMUJXLXd1T2NYTkZvcTZNSXRZWG1TREtlazFyWXRxZklsZHNRb0pvbDdzZ01DcWdLMVlJSEpBenlFT0JHc0VBbk9zaW1MNUhvMWhLcEJKSFNXU2lUb0VORnNMZER5bXJDX0VtYlRWQ2RFTGxvUUdJT3dZODZFakFmQ2pPNVlxdWRVb19lTWw5eEx6S2llc3ZYLWtaSHh0aFY5QWxETEFraGp5bG1INnR0bi1pUmJTcG9wV1VzeGpvWUFoaUFmTThtRnc1cVhaNjVhN1BqejlBd0E",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
       "id": "corinthians",
       "nome": "Corinthians",
       "data": "2026-12-26",
@@ -55,6 +67,30 @@
       "sujeito": true,
       "comissao": false,
       "outros": 3
+    },
+    {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-26",
+      "titulo": "Alvo do Fortaleza, volante do Grêmio tem proposta de clube da Romênia",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHZMcmpSRWxSV2ZzeWxPQVpRZjhYRzhaQ3JYMElvX1RiOTd6bllLWEVYSzhUSzhySVl4d3JWUDdWYTNFQWVYR0lZcmlWOFpEdzdZT2NlSl9QOUpKbk1MaVdDMl90OU9sQlA2aFdCdGw4WEozLVFtTkFhTHlsLXQ2VjZNVGRVdXhQSjBQTlBoWHJodVFhYzgtZWtVb0xVQ0NFUTJNSW1oenloQlFVOFZrSUJtaVhqT0lOYlFnYUw0SHNDemPSAdIBQVVfeXFMUFRSX1dDYUVESFNxM2J3UUw3b2RyblZxNzRySnliU1dZX3FCelZmNmt2cHJ2a2NEYzBCSG50OU9TbVFfSzJCRkUzanZUV1NNYjg4MUFtZkxqLU8zRWlMQ3hWS3U5elozN201N1k1WWRlM25lY1JsczVialRwV3hSR21NY1gxV0s2Tk5ZZmduX0hPUlRzd0hQZFY0VVRLci1wMTRQWlI0SU9PN3pfb1dHUkV2emx5TnM0UjE0MUIzOU1reGhNZm8tS21vSXpZQ2lDUFdn",
+      "tipo": "negociacao",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "fortaleza",
+      "nome": "Fortaleza",
+      "data": "2026-12-26",
+      "titulo": "Fortaleza anuncia a Athleta como nova fornecedora até 2031",
+      "fonte": "Mantos do Futebol",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NT0R2TXAydm5vSTVYVTl6U0lHT0J5c0l6a085MzJqcnJ5V0ZPVnQyWlZ1Q0Q5N0ZMWF9OT0FnV3FGcVZCOWcxZXZpRTcwYVdHcEdaRXpyUDktcWFQbW4yRkFZNng4YkFoOFBiejFreXVNUHphQUFjZTdqb1NfQlE",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
     },
     {
       "id": "fortaleza",
@@ -132,10 +168,10 @@
       "id": "gremio",
       "nome": "Grêmio",
       "data": "2026-12-26",
-      "titulo": "Uberlândia anuncia meia Gustavinho, campeão com o Grêmio e ex-Athletic",
-      "fonte": "ge",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3hqdTl5S3ItdVp3R25kdVMtdlg2Q3NMRjF4dm5fT0poNm9Pd09uR2xxMlJJWE8xTW5ncVFReGFkT2V4WFA4bERfYVNsb2FCQ1NQNlZEQWt0ZU1sQU1SZU01UGZETFhMenFETm5UNmVZSkRjdS02RGFqZVpJdmRkbnRnWF9kb0stMzhLdlBhM2dKTHl1eXZtUXFrYTJBMnlqN3RwcVRxOFhRbWQwblRqS1ctZzMyZ19EdU8xN1M2OVJDVDhDXzJmMmRRNmFCY25RVjZSeXFQVFJwZHN3YVgtVDYxN2lwN2NXRDVkVWVvTnpReG_SAYICQVVfeXFMUFZIRFAyUnZmTzcydGpkWVo0Q1p3TjVBT3Zrc1dyb1B3QzZxNmhtZ2EwZ19WbGdPQ1RPWThkY3hPRGdWRk5uVmhUSHk5X3c4NjVVcTNvOTNlVjEwdkEtYnM1VHB0S19mazFpOXRtRzRCN1Z5NjgyTHVaeU04TFJrTGF5cHptRVZtRXRhMHJfeG9lNEUwVTBoeTBrMVhhTTBjdTRDbjEzMG1aaEZpSjdVZmphWEJWUy1fejA2ZDVhUGFhZGlqUEd3N2Q3WEgtbGU5VEMxVFctd0tFdXhWX3pqUGR6bFZkQVg4MlhyNkNnUDFXM3BMV2NCUWpIV1hCTVFUTFJB",
-      "tipo": "saida",
+      "titulo": "Clube campeão da Champions League faz proposta por volante do Grêmio",
+      "fonte": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOblVkenlzMzZBUUY5dDYzbFUxcFZQUFg2Zm03MC1vWnFIYjFzOFh6YnlhWEhGalJZQ1VEYWozVHp6SGEtNW9JZ3VmeWNPSTRZNGt2RzNMRmg4Nl9VR0dPTVZfd2YtNTl5TkswTUs5bllOU1ZleEFwQ1BDM21SXzBkNkdvREt4SDl5b0dacVh2Zk0xMlFaRGlDUGNtb3RFYUFLTC1GSkxscXpFRWJTTWYzSndHaEV6VF9Pbk1YX0Vpd0wtVElfRHdfd2psaURyU2hfWVFTdi04bFJORXBRRk9sazk1TUlXYUgzb0VYU0o4bTJaVHpPSkE",
+      "tipo": "negociacao",
       "sujeito": false,
       "comissao": false,
       "outros": 0
@@ -144,10 +180,10 @@
       "id": "gremio",
       "nome": "Grêmio",
       "data": "2026-12-26",
-      "titulo": "Clube campeão da Champions League faz proposta por volante do Grêmio",
-      "fonte": "GZH",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOblVkenlzMzZBUUY5dDYzbFUxcFZQUFg2Zm03MC1vWnFIYjFzOFh6YnlhWEhGalJZQ1VEYWozVHp6SGEtNW9JZ3VmeWNPSTRZNGt2RzNMRmg4Nl9VR0dPTVZfd2YtNTl5TkswTUs5bllOU1ZleEFwQ1BDM21SXzBkNkdvREt4SDl5b0dacVh2Zk0xMlFaRGlDUGNtb3RFYUFLTC1GSkxscXpFRWJTTWYzSndHaEV6VF9Pbk1YX0Vpd0wtVElfRHdfd2psaURyU2hfWVFTdi04bFJORXBRRk9sazk1TUlXYUgzb0VYU0o4bTJaVHpPSkE",
-      "tipo": "negociacao",
+      "titulo": "Uberlândia anuncia meia Gustavinho, campeão com o Grêmio e ex-Athletic",
+      "fonte": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3hqdTl5S3ItdVp3R25kdVMtdlg2Q3NMRjF4dm5fT0poNm9Pd09uR2xxMlJJWE8xTW5ncVFReGFkT2V4WFA4bERfYVNsb2FCQ1NQNlZEQWt0ZU1sQU1SZU01UGZETFhMenFETm5UNmVZSkRjdS02RGFqZVpJdmRkbnRnWF9kb0stMzhLdlBhM2dKTHl1eXZtUXFrYTJBMnlqN3RwcVRxOFhRbWQwblRqS1ctZzMyZ19EdU8xN1M2OVJDVDhDXzJmMmRRNmFCY25RVjZSeXFQVFJwZHN3YVgtVDYxN2lwN2NXRDVkVWVvTnpReG_SAYICQVVfeXFMUFZIRFAyUnZmTzcydGpkWVo0Q1p3TjVBT3Zrc1dyb1B3QzZxNmhtZ2EwZ19WbGdPQ1RPWThkY3hPRGdWRk5uVmhUSHk5X3c4NjVVcTNvOTNlVjEwdkEtYnM1VHB0S19mazFpOXRtRzRCN1Z5NjgyTHVaeU04TFJrTGF5cHptRVZtRXRhMHJfeG9lNEUwVTBoeTBrMVhhTTBjdTRDbjEzMG1aaEZpSjdVZmphWEJWUy1fejA2ZDVhUGFhZGlqUEd3N2Q3WEgtbGU5VEMxVFctd0tFdXhWX3pqUGR6bFZkQVg4MlhyNkNnUDFXM3BMV2NCUWpIV1hCTVFUTFJB",
+      "tipo": "saida",
       "sujeito": false,
       "comissao": false,
       "outros": 0
@@ -197,6 +233,18 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdUY4YzAzbFdaNnNKd3U0TGVad1JYZ0Z2SDhvSGNPbGQ0RVQxdjBLYm5xSEpxMDljU0tVRUFsR05FV2VHSGZVT2hCbjhDZzkwTjNMMHZhZm5uREJzYzBlVEhPLXpTNnhqN1Y5RGF5UG9wVlMxMXhsVlZNN2JlX0l3RHRIeGZaaloycV94OWI5N1RjVmtkU2N4c0dqZGUxMjJSVVZob3FEc0lFcTRMSEd5LUZoOTNnMksyZ0hLSllVd09LNUdwMXNlVzI1ZWM",
       "tipo": "saida",
       "sujeito": false,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "santos",
+      "nome": "Santos",
+      "data": "2026-12-26",
+      "titulo": "Santos tem interesse na contratação do zagueiro Arboleda, do São Paulo",
+      "fonte": "Terra",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVHBjMDdfX1h4UU9lSWtYMGk1V2JDN1FVTXNjUmhMcXlpUUFIc0NpbEFJek8zX0pCRW1tb3ZwOTZsSjJSVHYxUW9HRlVaeGRqNDhUQXVqNFdURGRXdzI1LXdsZVNqTUdLVzFuSHctYlc1a2hBUDhIaDY3NzVUSWJGRHl5MDNreXprYkNnU0NQV01STzNTZXRRbHNVVVllZ282dW0zQlFuT2ZNZVQyUDBTaVFHc0FNUTNad3c3eXRmbXE4TUdTaTgyTE84c09BZ2dKbEt3dXk2N25jek1mMWRtcExLOXBUeFZ1VkZBQ3otWXQ0SkpqaVV0OWVSU3VoMndVTFFr",
+      "tipo": "negociacao",
+      "sujeito": true,
       "comissao": false,
       "outros": 0
     },
@@ -270,31 +318,7 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 6
-    },
-    {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-25",
-      "titulo": "Fortaleza contrata Marcelo Sant’Ana para comandar futebol em 2027",
-      "fonte": "Diário Causa Operária",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUnF5by05TlBmSk1ha0o4eFpMcmFmYndsR0t0WUtEdXpTRHlMOTROWGZLMVRZMHhjbmtYS1RkdWpzOVNqY1dkS3d6NnVKdXltVG9nb0pkbWI4a0V5X2tTODU1Rzc1dTNQUkxjd3ExZlRVY1lldHVLbVNqa2xRR200bllKZ2w0QXY1OHM4WDF0UGlQR0ZKYVZSemh4T0plWXd1",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 1
-    },
-    {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2026-12-25",
-      "titulo": "Fortaleza anuncia permanência de Juan Pablo Vojvoda para 2027",
-      "fonte": "Imirante.com",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMld5ZkZNUkZRQ1VwbGdsVUlnYXp0WlB5XzFuMVFoMW1QTEdGbkt3MVpvdlFUaFdCOUhwQXM4aDlLRkVlWDBWS2tDTm8xb2kxUGRoeFVMU1dWOFI4aTdPX3NybURDMGlwREk3bWFPb0EzSzVqZmNrU2x4ODNNZ1poa0lPRVFSTjE2V25FekFqclJRWHdhYmlrSEpwSdIBoAFBVV95cUxQdTF3U2FQelNvUmV4VUNrYkR6bjAzOTUwbENKRURBOXp6dU9Pa242bThubXpPaFBnMUJPMU00aWE5T05HLXhCaVRSdEJCSFpmQWxYd0daNjF3R3ZPTDdiQ2JuNXpVOTFVVDBZdnpqVVcwMEt0RWtadzMtTUZqYzZOb29xQk1RbmlCVHN4S1FReWFYZHk4dkg1RURZdXAzUXg1",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
+      "outros": 5
     },
     {
       "id": "gremio",
@@ -352,18 +376,6 @@
       "fonte": "LANCE!",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY01vSVNsQTNCOTFMR2dJZjFQajMxaklsdUQ4ZTVBSGlqUDdrbkdWZ3RubF85S3ZwNE5TcWNRbjh0OFNyN1FCcU9kYzhrU25jR3JUVGJfOS1SUURCd2pmRjBKRDRMeTdzeVUycTBVZHZOWmF2NE5Td0NrVkRVV21lc3FubUtGTU9SMXlPeGhhUlRoOEYxR2EweGk2UXlSZjRNcUg0YzhiMWtrNFRaRHVCUnZrUnU4UWNjUUJpWDdBZ1k",
       "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "santos",
-      "nome": "Santos",
-      "data": "2026-12-25",
-      "titulo": "Notícias do Santos hoje (25/12): futuro de Coutinho e saída de Gabriel Menino",
-      "fonte": "Revista Oeste",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50M1dYNzJ4YURURzQ5Tmp3dWtqUjY2a3J1R01vMkF4ZW9DdWlXZDN4d2pManZEWFVVMzZ3VXNWZ0VZYzREaXJiSHpkeFRVQnhMN0M4YkRPWGFTeVlrUDJleml5SDhwTXhKZmRuLWFfUUtGYkJON0k0",
-      "tipo": "saida",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -486,7 +498,7 @@
       "tipo": "punicao",
       "sujeito": false,
       "comissao": false,
-      "outros": 1
+      "outros": 2
     },
     {
       "id": "internacional",
@@ -581,6 +593,18 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdlVYQ1JVQWxGT0FlMEgxSk9XNDVlZnh0dXZfZjc5OWxuOVVQai1DcmJYMnFqMjlmVnVBZzVYVUVBYV9jYkFvcUdYWVRmUkhwZ2xJRlphVlprNVV0X1MwWmZqWThRT05hWDZDX193Y01SYm9RaVdzSlhCVWI1eERoemlUcEloR082V2lXd244Q3drNjFWV2tXZGM5UmcxU254b0Ewel92V2NYZENs0gG0AUFVX3lxTE1kc1RlM2NxT0RSd1lOTkdBUUs3c3hLdXgzSndYRjE2dHBNTjR6WEMtWG95VkJHMndKMFpwVVNvTzRNUmkzenJlbjZYN3M0LUNCRkVZMHhOeU1ocV8xUFJfb3RFTm5iM0c3OWlPdzJ5azNTSlNFSFRsWGlBMEZKeHhfOXlfN25tRWZJVk5JcW12cjVTaWczRGpLeHNCeVgwNVZHbFZ4VG9GeTljVWh2Z1JXMFlONQ",
       "tipo": "chegada",
       "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "ceara",
+      "nome": "Ceará",
+      "data": "2026-12-23",
+      "titulo": "Corinthians tenta voltar a vencer diante do Ceará",
+      "fonte": "Gazeta Esportiva",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa094ejNnNXFiTjZzaTlEZ0hKcHktTU83ZTI0VlNkdFBqXzExY1JUSUFvMTAtUnNxRVlCRUdJZzNnUTJOOXZpRU5pNFIxMmdRcWRKVWhwdmNjcjJCYmRKNnh0QUdUYmxfb2pCa1hlZ1hta2dsaUhZZTFKUjFsNkMyMmVYVmtDUjJKY1Q3NDRPeDBCYnNIX0pYbtIBmAFBVV95cUxOa094ejNnNXFiTjZzaTlEZ0hKcHktTU83ZTI0VlNkdFBqXzExY1JUSUFvMTAtUnNxRVlCRUdJZzNnUTJOOXZpRU5pNFIxMmdRcWRKVWhwdmNjcjJCYmRKNnh0QUdUYmxfb2pCa1hlZ1hta2dsaUhZZTFKUjFsNkMyMmVYVmtDUjJKY1Q3NDRPeDBCYnNIX0pYbg",
+      "tipo": "negociacao",
+      "sujeito": false,
       "comissao": false,
       "outros": 0
     },
@@ -708,18 +732,6 @@
       "id": "nautico",
       "nome": "Náutico",
       "data": "2026-12-22",
-      "titulo": "Náutico anuncia retorno de Marco Antônio e contratação de Lucas Rian",
-      "fonte": "Jornal do Commercio",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMWIzTWxOZnBPR19TSDNrc1pqQjA0OW4wRjdLT1AtTERocDRuNDFIbFZfMkdUUU5hRUpDUU5JN2dMaGpTRllQNnR0M2xKU1ZTSnZZTnAyWmZSWS0tb3lZczgxbzZHaEhNMnozMElxXzRGS1RYUldHWDhabFdKaUMySWV1LWk1N19wc0JwX3BXOWRfZ0twR0xUTm1LYnltM3JzcjRidEM4M1huZVpOWVZHRDdPTld3eWVtRnZjejhGb2Q",
-      "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 7
-    },
-    {
-      "id": "nautico",
-      "nome": "Náutico",
-      "data": "2026-12-22",
       "titulo": "Náutico tenta a contratação de Nicolas Cavani, ex-Criciúma",
       "fonte": "LeiaJá",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWl1UHBtbWllQXFlcXpiTF8zaXU5aHhRbXhUS1RLbkl1b2tQenVJakM2OEZ2LWtrcHQyejVPU09YTzdLMHNGU25KYmRGcHFZa1E3VUpjY2wzeWE4cFE3OC1sMXFCOTlaUm1vVGQ5MWMxbHRQWUVPeHZrODNKQlVVc05qaHFxbkhsMDJoWk1pNDROc1BfUkRwWkpWRGhDenI4Wi1n",
@@ -777,18 +789,6 @@
       "outros": 1
     },
     {
-      "id": "ceara",
-      "nome": "Ceará",
-      "data": "2026-12-21",
-      "titulo": "Radar do Blog: falta 1 semana para o Fortaleza começar 2027, Ceará perto de mais um reforço e recorde no futebol feminino",
-      "fonte": "Howl.link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1EdTlWS0laeEVmaGJrRmZEeW9ncVVNM1B2bFVhY01aY2E5T2dxaWhaOUZnQ0lWazJPd1hz",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "figueirense",
       "nome": "Figueirense",
       "data": "2026-12-21",
@@ -813,6 +813,18 @@
       "outros": 0
     },
     {
+      "id": "nautico",
+      "nome": "Náutico",
+      "data": "2026-12-21",
+      "titulo": "Náutico acerta empréstimo do volante Marco Antônio",
+      "fonte": "nauticope.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0t1dUctMmd5OW16bnV4QWc2cjY5UXlUY3VjYjZVLU5EdmpETjFNNlpnamQ2N19qU2hXVnp3UGRGNmEyb29abGltSGVDd09VWXlnaldLZ3ppdmxYX2Y5YnN0VVpGb09uTWNERms5YTJYMjkwcWhiaW1qbHdfbUNuY0s0SGVBNkktSlh2SGFILWF2cXc",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 2
+    },
+    {
       "id": "ponte-preta",
       "nome": "Ponte Preta",
       "data": "2026-12-21",
@@ -823,30 +835,6 @@
       "sujeito": true,
       "comissao": false,
       "outros": 1
-    },
-    {
-      "id": "ceara",
-      "nome": "Ceará",
-      "data": "2026-12-18",
-      "titulo": "Ceará sofre transfer ban por dívida com Santos; trio tem casos regularizados",
-      "fonte": "UOL",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPV2hCaWcxV0VQeUVmdWF6cy1tYzZ3UEhKX3EyQWhIMGV0QWNULUpQemZKa3l0QTFMQk1RS2F5M0tCbTRsNlFOb29vTkp0OF9INEpFYXlQX215dmZMblNQZEpSclNMSDRrRUhteE05NWtMdXdWeU52eVFkVEFRRzg5am1zYVNuaUtzWkFOUFVpZGNEeVhoWkVrUTI1clJ2NjNZN3pFWngzTjlsc2pyaUFsVTN0REtJRUlsLWxkMDBsY0hPLVhsT2p1ODVxZTZlRjNuWk1sbVVuY2lFenE2Z2VmVw",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 1
-    },
-    {
-      "id": "figueirense",
-      "nome": "Figueirense",
-      "data": "2026-12-15",
-      "titulo": "Sérgio Ramos dono do Figueirense? Grupo espanhol faz proposta por time catarinense",
-      "fonte": "Bolavip Brasil",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YdFhhMGl2SUF2dDVralBjRnduaDE4LTZMd1pOS1l4Q2RjZ0ItUVBiLS1GalgtNlFuSWZLMFpqbjNuenhJelhTVDVzWWY5UWwzOE94cjdOZ3plUnZWS0ZVLUt2ZG9VQzZ0ekNn",
-      "tipo": "negociacao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
     },
     {
       "id": "figueirense",
