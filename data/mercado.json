@@ -1,7 +1,7 @@
 {
   "fonte": "Google Notícias",
   "janela_dias": 21,
-  "atualizado_em": "2027-01-01T20:51:01-03:00",
+  "atualizado_em": "2027-01-02T03:44:51-03:00",
   "clubes": [
     "amazonas",
     "fortaleza",
@@ -69,18 +69,6 @@
       "outros": 0
     },
     {
-      "id": "fortaleza",
-      "nome": "Fortaleza",
-      "data": "2027-01-01",
-      "titulo": "Fortaleza não quita débito e recebe 7º transfer ban às vésperas da janela",
-      "fonte": "soufortaleza.com",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wSERNYXkwci1pcHV4aUJZN2w0X3l2ZVoyYW9YTjl6ZnZLU0dUVUJtRkxqX0VwbDR5a3Z0QWpSQUxhcTVFTlRTN2FpemF1UnFlRFJNZTAwMzJWbElQbHUzeEY2MmVERGFNTkZZWXBLdzRjWW1QUWFV",
-      "tipo": "punicao",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
       "id": "gremio",
       "nome": "Grêmio",
       "data": "2027-01-01",
@@ -88,6 +76,18 @@
       "fonte": "GZH",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWWw4VWF5MmRMeWRfRzNHZkdBeXZRcjBwQ01aZ3RMeDktcUJtbU9CMGx4amM2bGwtTWZ5X290UXh6U0pkbEwtaDIxd0h5cHVPM1E1bkVFNmZCQTJnWGIzdXZseHdqby11dGZuTUNUaGR6TWZUeEM0R3RVbmxhQlJLVXRXNGM2cDFKRjhXUE9EczFFX0FCanhfdGxpUWpzLTRYa0o4TncwTi1fYkdEbE8xLXpUZnpCYjhxaFJrNEFHVzVBaDZzejNVV09YeTg4YUU",
       "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 1
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "data": "2027-01-01",
+      "titulo": "Grêmio encaminha venda de atacante a gigante uruguaio",
+      "fonte": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRjlQY3JNS1lHblRlcXZELWJrbkVzYkZRcDNOMExiMld3Z2VCRUxXZ2doTzNHbW1aNFp2bDJNZHNFbnZFMm53M2JaR2lCWWQzUUJGdDU3S0J3SjlCUDQxNlhFRFZobzJiSTF1cndtSk8wcGpYN3kxSXlfZWRLbFFxbGlXNEtlUlUwaDE4U3hiU1pEWHJocGpUWnI4MEVEUEJKTFRHRUVqWXhiTFJvWjV5ZjFmZHdLZGVLZTlTQzkzNWRlT3g2ZDZvUnZBTTJUTk9PNkV5U3V3eTZTSlg3WEREd1Fn",
+      "tipo": "saida",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -100,18 +100,6 @@
       "fonte": "GZH",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSUV1UEwtWUw1Wl91Y2lUamdrbGV5R0xxbHRtWm0zaTdXb3luV2l6UWRNZFBJRVQxTWJpQlZOOWVPUEs2eXVRZllnLVRRMHhmQTJJWVF2dUgzOHJ2SklCOU5uMXVOREhSZm5GNUtDNzdNb0xJeldySjR1eEg2Ym5fX3FjY2IxbG95ektQdTNpZUpoMUxGTWIza3JvRVA3NEZxNjUyaGNpX1BJbmQ4NVNTT3FWdXlIQTUxSUc3Vk5vcWdmYnp2RmhqNXhpaU1Tal90MGRSUjhIR3hRNXlLdktiNmJLVFNaaDJEWGtUMnVSUFVIeFA4",
       "tipo": "chegada",
-      "sujeito": true,
-      "comissao": false,
-      "outros": 0
-    },
-    {
-      "id": "gremio",
-      "nome": "Grêmio",
-      "data": "2027-01-01",
-      "titulo": "Grêmio encaminha venda de atacante a gigante uruguaio",
-      "fonte": "GZH",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRjlQY3JNS1lHblRlcXZELWJrbkVzYkZRcDNOMExiMld3Z2VCRUxXZ2doTzNHbW1aNFp2bDJNZHNFbnZFMm53M2JaR2lCWWQzUUJGdDU3S0J3SjlCUDQxNlhFRFZobzJiSTF1cndtSk8wcGpYN3kxSXlfZWRLbFFxbGlXNEtlUlUwaDE4U3hiU1pEWHJocGpUWnI4MEVEUEJKTFRHRUVqWXhiTFJvWjV5ZjFmZHdLZGVLZTlTQzkzNWRlT3g2ZDZvUnZBTTJUTk9PNkV5U3V3eTZTSlg3WEREd1Fn",
-      "tipo": "saida",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -139,18 +127,6 @@
       "sujeito": true,
       "comissao": false,
       "outros": 0
-    },
-    {
-      "id": "atletico-go",
-      "nome": "Atlético-GO",
-      "data": "2026-12-31",
-      "titulo": "Vila Nova negocia contratação de lateral direito que estava no Atlético-GO",
-      "fonte": "O Popular",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbUxlejdaUGF3Q0w4VU55a2VZZE9GUG9wUGFCVFhJS2FDZnJ5amV2RDlEVmRIWDhPNHpSNzlsaFdEdGpQUnVhcW5nVDF4ZHpHYXVIcVBDYjAxSG1BeU9zOV9tNk4wTjA3cHluN2xpcWVXU25Md2NjamYxUUxYSEVITmZuTFVnWUJCNW1GWEMtTU9sc0JVOHV3WmJfNHBOYUNvVmkxM25FMy01cndfVFVqaTk1UXBJUlE",
-      "tipo": "negociacao",
-      "sujeito": false,
-      "comissao": false,
-      "outros": 4
     },
     {
       "id": "atletico-go",
@@ -198,7 +174,7 @@
       "tipo": "saida",
       "sujeito": true,
       "comissao": false,
-      "outros": 8
+      "outros": 11
     },
     {
       "id": "corinthians",
@@ -210,7 +186,7 @@
       "tipo": "saida",
       "sujeito": true,
       "comissao": false,
-      "outros": 8
+      "outros": 6
     },
     {
       "id": "corinthians",
@@ -330,7 +306,7 @@
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
-      "outros": 10
+      "outros": 15
     },
     {
       "id": "gremio",
@@ -363,6 +339,18 @@
       "titulo": "Inter acerta com ex-zagueiro campeão da Sul-Americana para coordenação da base",
       "fonte": "GZH",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQU1BIYWR1WEdNTXUxZ2lVOWhxRmYyZDNZOE4zWkxZVDBtVnZDMmhOV2xEMVZfSDVfRnVON0ZWODVRbnlpdGp5TWEtcDRrN3F1U1RZM0kwQ0R2eWk3WGhjLWpoMVZQRjZBblJyWE1fUnl0UmVPekkzT1kyTlpDbnVuSUpHUWxlNk5XcVBueXBJSnduSGhJaEJFMFZRemtDbzBBZmxSQ3A2QXJVMHJ5QWs1VkpYTHJLd1U3Y29oX3BKcThuYkY0a1dYWGlwczZJX0pKOUdaZlp0SlRMZzNIODIxbEpVTXhzcWV6UWVWWFRaT2g0cVFqZWJrQVN5cXVWT2xjQlE",
+      "tipo": "chegada",
+      "sujeito": true,
+      "comissao": false,
+      "outros": 0
+    },
+    {
+      "id": "internacional",
+      "nome": "Internacional",
+      "data": "2026-12-31",
+      "titulo": "Inter acerta contratação de comentarista para a temporada de 2027",
+      "fonte": "LANCE!",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVdkbDJ1RXo5MzVDN09pbGJQY182dEFXWm1ab3dEWVJwLUxlMDcyemhYbmQ5QUpFNVlyWF9EUUpRTm15RnRJWkZQeUx4Y2lqWVNEY2sxV3pVeWtNaThBMk1YT2llMy0tMUlLWGhtSGlrZXliQ3V5MUVENkVtRHNJN2dVWUEzTnpOLTh4VTJDNEZacmFKbkVWcWIySVNoYzFvWTI3Y09FYmc5dTZnNU43Xw",
       "tipo": "chegada",
       "sujeito": true,
       "comissao": false,
@@ -462,7 +450,7 @@
       "tipo": "saida",
       "sujeito": false,
       "comissao": false,
-      "outros": 1
+      "outros": 0
     },
     {
       "id": "ceara",
@@ -477,14 +465,14 @@
       "outros": 0
     },
     {
-      "id": "internacional",
-      "nome": "Internacional",
+      "id": "fortaleza",
+      "nome": "Fortaleza",
       "data": "2026-12-30",
-      "titulo": "Inter negocia com ponta-direita do Fortaleza",
-      "fonte": "GZH",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcFg4MkxodWtHZUx3ajQ5NnNNUktYUHBXdHBvSmR1dkJuRFpQM2h0QTFtNjRGOUF5UGJ6dmFvWGY5MXBnMWtPTWVSTk01OFFZdkNWY2JkTmdULWdGbzRfWUF4clY2TnNqQ2xLMzFqSUEzSGhoelFTZEtRQ2FjMFZZemduMDhzUlYxdFNqMDl6VHNHSm9pZXNuQVIydVRfUUZrUnN4UXpmek82VDhIaUF0U0hFYXNZaVhza0JGZGE4QUpkU0Vya0I1WU5ocWNuaFBEN1lVWg",
-      "tipo": "negociacao",
-      "sujeito": true,
+      "titulo": "Vitinho deixa o Fortaleza e acerta com clube da Série B",
+      "fonte": "soufortaleza.com",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iTHhsYUNrVi1lNlpaLUt6cmJNVUtIWHZEQTdud0VTWjRiX1JNSGF0U2dfNlpnbzk2VnR2SjA1TFYxMV9tQW1Va2RRY25ucW94VkV2b1ZuRDdoU19zSjN5RS1iYUZraHpKb2ZHd0x2MEZOSEE0TkVJYXNsRWRmdw",
+      "tipo": "saida",
+      "sujeito": false,
       "comissao": false,
       "outros": 0
     },
@@ -492,10 +480,10 @@
       "id": "internacional",
       "nome": "Internacional",
       "data": "2026-12-30",
-      "titulo": "Inter Miami tenta Bernabei, mas Internacional exige venda definitiva",
-      "fonte": "Terra",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQndad2h2OC1wMnFKRUlMVGJJUWpRandQOC1VMUxwVXF0U3BJbkFtcWNRNXN1TEZmcHVCRHJZcjhHLXpMY1Q5N21EQTUzZ0xlSmV5ZlhyNmNSNWdPNXJ4QXNBQ3lCTnYySmZKWndsVjBJNXZBRW5sNDhaRHFBdnZQNEZnME5kWndEbVpmZFA0LUx1SnVaMkdJU3UxdHhDWE1lVmV0MjMtT1dGdmhuZTRsVGtOTEx0YTBKX3pUbkVVRUVLajRyX0Y1ZldnalFLaHlVTnp0WEtSZjdNU09sNEY1MFBkY1BIN2cwaklLZjVsUUNnSlU",
-      "tipo": "saida",
+      "titulo": "Inter negocia com ponta-direita do Fortaleza",
+      "fonte": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcFg4MkxodWtHZUx3ajQ5NnNNUktYUHBXdHBvSmR1dkJuRFpQM2h0QTFtNjRGOUF5UGJ6dmFvWGY5MXBnMWtPTWVSTk01OFFZdkNWY2JkTmdULWdGbzRfWUF4clY2TnNqQ2xLMzFqSUEzSGhoelFTZEtRQ2FjMFZZemduMDhzUlYxdFNqMDl6VHNHSm9pZXNuQVIydVRfUUZrUnN4UXpmek82VDhIaUF0U0hFYXNZaVhza0JGZGE4QUpkU0Vya0I1WU5ocWNuaFBEN1lVWg",
+      "tipo": "negociacao",
       "sujeito": true,
       "comissao": false,
       "outros": 0
@@ -535,6 +523,18 @@
       "sujeito": true,
       "comissao": false,
       "outros": 0
+    },
+    {
+      "id": "atletico-go",
+      "nome": "Atlético-GO",
+      "data": "2026-12-29",
+      "titulo": "Vila Nova acerta contratação de lateral-direito do Atlético-GO para 2027",
+      "fonte": "Diário da Manhã",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUWJ2MFBEQUJlcm5nYWNxSXhUb0ZLRmJGVXRzWW9DX3Q5Z2M2a19fUzdzVnpMTWNzY1FXX3hkeTlUYUxMVUZZNDlOdXpUODNWcDdmdXM4Rkg2QWdFU1RNTVBleE9TbVNqeUFYdW51OW1oLXhPUjI3ZHdBMllsNDFFWGNaWFR6WkhBTGY2eTZhUGRyU2MtTDYwNENNQUNIYWRCcEc2RHNvbw",
+      "tipo": "saida",
+      "sujeito": false,
+      "comissao": false,
+      "outros": 4
     },
     {
       "id": "nautico",
@@ -618,7 +618,7 @@
       "tipo": "negociacao",
       "sujeito": true,
       "comissao": false,
-      "outros": 6
+      "outros": 5
     },
     {
       "id": "santos",
